@@ -1,0 +1,110 @@
+{
+  "homeViewports": {
+    "360x800": {
+      "canvas": true,
+      "overflowX": 0,
+      "overlaps": [],
+      "pinCount": 8
+    },
+    "375x812": {
+      "canvas": true,
+      "overflowX": 0,
+      "overlaps": [],
+      "pinCount": 8
+    },
+    "390x844": {
+      "canvas": true,
+      "overflowX": 0,
+      "overlaps": [],
+      "pinCount": 8
+    },
+    "430x932": {
+      "canvas": true,
+      "overflowX": 0,
+      "overlaps": [],
+      "pinCount": 8
+    },
+    "768x1024": {
+      "canvas": true,
+      "overflowX": 0,
+      "overlaps": [],
+      "pinCount": 8
+    },
+    "1440x900": {
+      "canvas": true,
+      "overflowX": 0,
+      "overlaps": [],
+      "pinCount": 8
+    },
+    "1920x1080": {
+      "canvas": true,
+      "overflowX": 0,
+      "overlaps": [],
+      "pinCount": 8
+    }
+  },
+  "pages": {
+    "home": {
+      "overflowX": 0,
+      "h1": "Sariaya, from Banahaw to Tayabas Bay"
+    },
+    "heritage": {
+      "overflowX": 0,
+      "h1": "Poblacion Heritage Zone"
+    },
+    "heritage-church": {
+      "overflowX": 0,
+      "h1": "Saint Francis of Assisi Parish Church"
+    },
+    "history": {
+      "overflowX": 0,
+      "h1": "How Sariaya moved inland"
+    },
+    "barangays": {
+      "overflowX": 0,
+      "h1": "43 barangays of Sariaya"
+    },
+    "barangay-castanas": {
+      "overflowX": 0,
+      "h1": "Casta\u00f1as"
+    },
+    "culture": {
+      "overflowX": 0,
+      "h1": "Agawan Festival"
+    },
+    "explore": {
+      "overflowX": 0,
+      "h1": "Beaches, Banahaw & day-trips"
+    },
+    "community": {
+      "overflowX": 0,
+      "h1": "Taga-Sariaya Portal"
+    },
+    "legislation": {
+      "overflowX": 0,
+      "h1": "Sangguniang Bayan information system"
+    },
+    "discover": {
+      "overflowX": 0,
+      "h1": "Look closer at Sariaya"
+    }
+  },
+  "fixes": {
+    "headerAfterScroll": {
+      "menuVisible": true,
+      "position": "fixed",
+      "searchVisible": true,
+      "top": 0
+    },
+    "coastPin": {
+      "h": 44,
+      "opacity": "1",
+      "title": "Where the town began, on black sand",
+      "w": 44,
+      "x": 142,
+      "y": 518
+    },
+    "searchFont": "16px",
+    "barangayInputFont": "16px"
+  }
+}

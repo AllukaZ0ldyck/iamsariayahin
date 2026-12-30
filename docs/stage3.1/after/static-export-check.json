@@ -1,0 +1,74 @@
+{
+  "staticHome": {
+    "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community",
+    "canvas": true,
+    "webgl": true,
+    "chips": [
+      "Town",
+      "Heritage",
+      "Agawan",
+      "Banahaw",
+      "Coast",
+      "Community"
+    ],
+    "pinCount": 8,
+    "perf": {
+      "calls": 204,
+      "frame": 482,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1702151
+    },
+    "layout": {
+      "byCategory": {
+        "commercial": 119,
+        "institutional": 56,
+        "residential": 718
+      },
+      "derivedBuildings": 380,
+      "osmBuildings": 513,
+      "osmByBarangay": {
+        "Barangay 1": 6,
+        "Barangay 2": 130,
+        "Barangay 3": 80,
+        "Barangay 4": 139,
+        "Barangay 5": 12,
+        "Barangay 6": 21,
+        "fringe": 125
+      },
+      "skippedLandmarks": 11,
+      "skippedOutside": 39,
+      "streets": 283
+    }
+  },
+  "afterNav": {
+    "sceneChip": "Heritage",
+    "pinCount": 8,
+    "perf": {
+      "calls": 101,
+      "frame": 665,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1699121
+    }
+  },
+  "routes": {
+    "/": 200,
+    "/heritage": 200,
+    "/history": 200,
+    "/barangays": 200,
+    "/culture": 200,
+    "/explore": 200,
+    "/community": 200,
+    "/legislation": 200,
+    "/discover": 200
+  },
+  "console": [
+    {
+      "level": "WARNING",
+      "message": "http://127.0.0.1:4173/_next/static/chunks/1xp37-pt7d4mu.js 0:1326 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\"",
+      "source": "console-api",
+      "timestamp": 1798609498989
+    }
+  ]
+}

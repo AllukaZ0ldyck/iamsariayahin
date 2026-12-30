@@ -1,0 +1,61 @@
+{
+  "chips": [
+    "Town",
+    "Heritage",
+    "Agawan",
+    "Banahaw",
+    "Coast",
+    "Community"
+  ],
+  "overviewPinsVisible": 8,
+  "churchPinPressed": "true",
+  "banahaw": {
+    "calls": 48,
+    "frame": 1563,
+    "geometries": 175,
+    "textures": 12,
+    "triangles": 1711995
+  },
+  "coast": {
+    "calls": 182,
+    "frame": 1734,
+    "geometries": 175,
+    "textures": 12,
+    "triangles": 1722781
+  },
+  "console": [
+    {
+      "level": "WARNING",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    }
+  ],
+  "cameras": {
+    "facade": {
+      "position": [
+        52.89187787586079,
+        48.78722381591797,
+        18.826822747479916
+      ],
+      "target": [
+        7.2138972909684735,
+        46.28722381591797,
+        0.9796355829377095
+      ],
+      "fov": 42
+    },
+    "side": {
+      "position": [
+        28.660506407563908,
+        50.78722381591797,
+        -35.47640585603322
+      ],
+      "target": [
+        2.7474345209945605,
+        42.78722381591797,
+        1.20482511297175
+      ],
+      "fov": 46
+    },
+    "facadeNote": "Screenshot-only camera, raised and pulled back so the tower dome and cross remain in frame. Scene navigation cameras were not changed."
+  }
+}

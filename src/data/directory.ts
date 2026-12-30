@@ -77,14 +77,47 @@ export const hotlines: Hotline[] = [
     id: "bfp",
     name: "Bureau of Fire Protection – Sariaya",
     agency: "BFP",
-    phone: "(042) 525-8756",
+    phone: "(042) 525-8756 / (042) 785-1240",
     tel: "+63425258756",
+    address: "General Luna Street corner Captain Aguas Street, Sariaya",
     confidence: "listed",
-    note: "Secondary public listing—verify with LGU or BFP before emergencies if possible; dial 911 when in doubt.",
+    note: "BFP Sariaya Fire Station’s public page (Nov 2026 posts) lists GTSi (042) 525-8756, PLDT (042) 785-1240, Globe/TM 0967 413 0263, and Smart/TNT 0960 375 7805. Dial 911 when in doubt.",
     sources: [
       {
-        label: "Public listing – Sariaya Fire Station",
-        url: "https://www.sariaya.gov.ph/contacts/",
+        label: "BFP R4A Sariaya Fire Station public page",
+        url: "https://www.govern1.com/PH/Sariaya/246922088512303/BFP-R4A-Sariaya-Fire-Station",
+      },
+    ],
+  },
+  {
+    id: "mdrrmo-listed",
+    name: "MDRRMO Sariaya (app listing)",
+    agency: "MDRRMO",
+    phone: "0919 911 2793 / 0938 166 6968",
+    tel: "+639199112793",
+    confidence: "listed",
+    note: "Published on the ResQRoute LGU disaster app as MDRRMO Sariaya numbers. Confirm with the municipal trunk line or PIO if they do not connect.",
+    sources: [
+      {
+        label: "ResQRoute – MDRRMO Sariaya hotlines",
+        url: "https://resqroute.xyz/",
+      },
+    ],
+  },
+  {
+    id: "tourism-office",
+    name: "Sariaya Tourism, Culture and the Arts Office",
+    agency: "Tourism",
+    phone: "(042) 322-4620",
+    tel: "+63423224620",
+    address: "Mabini Street, Poblacion 6, Sariaya, Quezon 4322",
+    hours: "Monday–Friday, 8:00 AM–5:00 PM",
+    confidence: "listed",
+    note: "Wikivoyage listing updated November 2026; email lgutourismsariaya@gmail.com.",
+    sources: [
+      {
+        label: "Wikivoyage – Sariaya",
+        url: "https://en.wikivoyage.org/wiki/Sariaya",
       },
     ],
   },
@@ -110,12 +143,28 @@ export const hotlines: Hotline[] = [
     agency: "Private hospital",
     phone: "0917 627 1482",
     tel: "+639176271482",
-    address: "General Luna corner Dalitiwan Street, Sariaya",
+    address: "General Luna Street, Barangay Poblacion 1, Sariaya",
     confidence: "listed",
     note: "Private facility listing—verify hours and admission policies.",
     sources: [
       {
-        label: "Public place listing – Greg Hospital Sariaya",
+        label: "Wikipedia – Sariaya healthcare",
+        url: "https://en.wikipedia.org/wiki/Sariaya",
+      },
+    ],
+  },
+  {
+    id: "ace-hospital",
+    name: "ACE Medical Center – Sariaya",
+    agency: "Private hospital",
+    phone: "+63 917 133 5033",
+    tel: "+639171335033",
+    address: "Maharlika Highway, Barangay Gibanga, Sariaya",
+    confidence: "listed",
+    note: "Wikivoyage listing updated December 2026. Wikipedia also names Soler General Hospital on Mabini Street, Poblacion 6.",
+    sources: [
+      {
+        label: "Wikivoyage – Sariaya",
         url: "https://en.wikivoyage.org/wiki/Sariaya",
       },
     ],
@@ -131,7 +180,8 @@ export const fareRows: FareRow[] = [
     route: "Lucena Grand Terminal ↔ Sariaya",
     mode: "Jeepney",
     fare: "₱25–₱35",
-    notes: "Jeepneys leave when full; Lucena is the provincial transfer hub.",
+    notes:
+      "Jeepneys leave when full; Lucena is the provincial transfer hub. Wikivoyage (May 2026) lists about ₱14 for some Lucena bus hops—confirm on the day.",
   },
   {
     id: "maharlika-corridor",
@@ -164,6 +214,21 @@ export const fareRows: FareRow[] = [
 ];
 
 export const localBusinesses: LocalBusiness[] = [
+  {
+    id: "agri-tiangge",
+    name: "Sariaya Agri-Trading Center tiangge",
+    category: "Farmers’ market / pasalubong",
+    description:
+      "Public tiangge opened 17 July 2026 for vegetables, fruit, Sariaya lambanog, and vinegar. Municipal notice: Fridays and Sundays from 7:00 AM.",
+    address: "Barangay Sampaloc 2, near the new municipal complex",
+    hours: "Friday and Sunday, from 7:00 AM",
+    sources: [
+      {
+        label: "Municipality of Sariaya – Agri-Trading Center tiangge",
+        url: "https://www.sariaya.gov.ph/2026/07/21/pagbubukas-ng-tiangge-sa-sariaya-agri-trading-center-facilities/",
+      },
+    ],
+  },
   {
     id: "sariaya-bread-house",
     name: "Sariaya Bread House",
@@ -214,45 +279,86 @@ export const localBusinesses: LocalBusiness[] = [
 
 export const bulletinItems: BulletinItem[] = [
   {
-    id: "sample-blood",
-    title: "Community blood donation drive (sample)",
-    category: "health",
-    summary:
-      "Placeholder for RHU or Red Cross partnership drives. Replace with the next verified schedule from the LGU.",
-    dateLabel: "Sample",
-    sample: true,
-  },
-  {
-    id: "sample-sports",
-    title: "Inter-barangay basketball league (sample)",
-    category: "sports",
-    summary:
-      "The town fiesta traditionally crowns a basketball final on the eve of 14 September. Use this slot for season schedules once posted by organizers.",
-    dateLabel: "Sample",
-    sample: true,
-  },
-  {
-    id: "sample-youth",
-    title: "Youth heritage walking volunteers (sample)",
-    category: "youth",
-    summary:
-      "Placeholder for SK or tourism-council volunteer calls to guide visitors along the poblacion heritage loop.",
-    dateLabel: "Sample",
-    sample: true,
-  },
-  {
-    id: "sample-livelihood",
-    title: "Bagsakan trading hours reminder (sample)",
+    id: "business-award-2026",
+    title: "Highest business retention award",
     category: "livelihood",
     summary:
-      "Placeholder for Sentrong Pamilihan / bagsakan advisories for farmers and traders in Tumbaga.",
-    dateLabel: "Sample",
-    sample: true,
+      "The municipal site reported that Sariaya won Highest Business Retention Rate and was a distinguished finalist for Most New Registered Businesses at the Quezon Business Excellence Awards on 9 November 2026.",
+    dateLabel: "9 November 2026",
+    sample: false,
+    href: "https://www.sariaya.gov.ph/2026/11/12/local-government-unit-with-highest-business-retention-rate/",
+    sourceLabel: "sariaya.gov.ph",
+  },
+  {
+    id: "fiesta-fashion-2026",
+    title: "Town Fiesta fashion and buli-niyog wear",
+    category: "announcement",
+    summary:
+      "Sariaya Town Fiesta 2026 featured a Cultural Fashion Show on 10 September and a Kasuotang Yari sa Buli at Niyog competition on 13 September at the Sports Complex.",
+    dateLabel: "September 2026",
+    sample: false,
+    href: "https://www.sariaya.gov.ph/2026/09/23/cultural-fashion-show-sariaya-town-fiesta-2026/",
+    sourceLabel: "sariaya.gov.ph",
+  },
+  {
+    id: "up-ait-qr-2026",
+    title: "QR codes planned for seven heritage houses",
+    category: "announcement",
+    summary:
+      "UP Asian Institute of Tourism visited Sariaya on 29–30 April 2026 and said it would help install QR codes on seven heritage houses to support a Rizal Street walking tour and a Heritage Tourism Plan with Herencia Sariaya and the LGU.",
+    dateLabel: "April–May 2026",
+    sample: false,
+    href: "https://ait.upd.edu.ph/2026/05/13/up-ait-conducts-rapid-tourism-assessment-and-stakeholder-consultation-in-sariaya-quezon/",
+    sourceLabel: "UP Asian Institute of Tourism",
+  },
+  {
+    id: "ambulances-2026",
+    title: "15 barangay ambulances blessed",
+    category: "health",
+    summary:
+      "On 21 December 2026 Mayor Marivic Gayeta led the blessing of 15 LGU-funded ambulances (about ₱27 million) for Castañas, Talaan Aplaya, Guisguis San Roque, Guisguis Talon, Bignay 1, Bignay 2, Manggalang Kiling, Sampaloc 1, Sampaloc Bogon, Mamala 1, Concepcion Pinagbakuran, Concepcion Banahaw, Gibanga, Pili, and Antipolo. Other barangays were told they would receive units the following year.",
+    dateLabel: "21 December 2026",
+    sample: false,
+    href: "https://www.manilatimes.net/2026/12/23/regions/15-sariaya-lgus-get-new-ambulances/2496064",
+    sourceLabel: "The Manila Times",
+  },
+  {
+    id: "agri-tiangge-2026",
+    title: "Agri-Trading Center tiangge opens",
+    category: "livelihood",
+    summary:
+      "The municipal site reported the opening of the tiangge at Sariaya Agri-Trading Center in Sampaloc 2 on 17 July 2026. Produce, lambanog, and vinegar are sold Fridays and Sundays from 7:00 AM.",
+    dateLabel: "17 July 2026",
+    sample: false,
+    href: "https://www.sariaya.gov.ph/2026/07/21/pagbubukas-ng-tiangge-sa-sariaya-agri-trading-center-facilities/",
+    sourceLabel: "sariaya.gov.ph",
+  },
+  {
+    id: "agawan-2026",
+    title: "Agawan 2026 without the house-decoration contest",
+    category: "announcement",
+    summary:
+      "Sariaya PIO, as reported by the Inquirer, said Agawan Festival 2026 would proceed while the house-decoration competition was cancelled during the energy emergency. Residents were still asked to keep simple harvest decorations.",
+    dateLabel: "April–May 2026",
+    sample: false,
+    href: "https://newsinfo.inquirer.net/2218292/sariaya-quezon-trims-agawan-festival-activities-amid-energy-crisis",
+    sourceLabel: "Inquirer / Sariaya PIO",
+  },
+  {
+    id: "earthquake-drill-2026",
+    title: "Second-quarter nationwide earthquake drill",
+    category: "announcement",
+    summary:
+      "The LGU joined the 18 June 2026 NSED with MDRRMO, BFP, MPS, and the Coast Guard, including Duck-Cover-Hold, evacuation, rope rescue, and a fire-suppression demo.",
+    dateLabel: "18 June 2026",
+    sample: false,
+    href: "https://www.sariaya.gov.ph/2026/06/18/%F0%9D%97%98%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%81%F0%9D%97%B5%F0%9D%97%BE%F0%9D%98%82%F0%9D%97%AE%F0%9D%97%B8%F0%9D%97%B2-%F0%9D%97%97%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%B9%F0%9D%97%B9/",
+    sourceLabel: "sariaya.gov.ph",
   },
 ];
 
 export const governmentNote =
-  "Mayor Marivic T. Gayeta and Vice Mayor Arlene M. Genove reflect 2025 election results reported with full precincts (partial unofficial tallies). Confirm the sitting Sangguniang Bayan roster on sariaya.gov.ph.";
+  "Mayor Marivic T. Gayeta and Vice Mayor Arlene M. Genove follow the 2025 local election. Wikipedia’s current infobox lists the 2025 Sangguniang Bayan; confirm the sitting roster on sariaya.gov.ph.";
 
 export const directorySources: Source[] = [
   {

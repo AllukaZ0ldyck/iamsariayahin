@@ -1,0 +1,74 @@
+{
+  "home": {
+    "performance": 60,
+    "accessibility": 96,
+    "simulated": {
+      "fcp_ms": 1356,
+      "lcp_ms": 1356,
+      "cls": 0,
+      "tbt_ms": 13240,
+      "tti_ms": 26035,
+      "si_ms": 11702
+    },
+    "observed": {
+      "fcp_ms": 2014,
+      "lcp_ms": 2014,
+      "cls": 0,
+      "load_ms": 1948
+    }
+  },
+  "heritage": {
+    "performance": 43,
+    "accessibility": 100,
+    "simulated": {
+      "fcp_ms": 1507,
+      "lcp_ms": 24808,
+      "cls": 0,
+      "tbt_ms": 3904,
+      "tti_ms": 26320,
+      "si_ms": 3844
+    },
+    "observed": {
+      "fcp_ms": 135,
+      "lcp_ms": 1992,
+      "cls": 0,
+      "load_ms": 130
+    }
+  },
+  "barangays": {
+    "performance": 43,
+    "accessibility": 94,
+    "simulated": {
+      "fcp_ms": 1503,
+      "lcp_ms": 9666,
+      "cls": 0,
+      "tbt_ms": 5706,
+      "tti_ms": 23661,
+      "si_ms": 3605
+    },
+    "observed": {
+      "fcp_ms": 142,
+      "lcp_ms": 207,
+      "cls": 0,
+      "load_ms": 120
+    }
+  },
+  "community": {
+    "performance": 44,
+    "accessibility": 96,
+    "simulated": {
+      "fcp_ms": 1655,
+      "lcp_ms": 21615,
+      "cls": 0,
+      "tbt_ms": 6744,
+      "tti_ms": 21615,
+      "si_ms": 2350
+    },
+    "observed": {
+      "fcp_ms": 109,
+      "lcp_ms": 207,
+      "cls": 0,
+      "load_ms": 135
+    }
+  }
+}

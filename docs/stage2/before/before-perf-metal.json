@@ -1,0 +1,58 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "scene": "Town",
+    "angle": "metal",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": {
+      "fps": 60.496975151332606,
+      "frames": 121,
+      "ms": 2000.099999997019
+    }
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "scene": "Banahaw",
+    "angle": "metal",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": {
+      "fps": 60.43352312456296,
+      "frames": 121,
+      "ms": 2002.2000000000007
+    }
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "scene": "Town",
+    "angle": "metal",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": {
+      "fps": 60.484878780214835,
+      "frames": 121,
+      "ms": 2000.5000000029795
+    }
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "scene": "Town",
+    "angle": "metal",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": {
+      "fps": 60.124223602840644,
+      "frames": 121,
+      "ms": 2012.4999999880783
+    }
+  }
+]

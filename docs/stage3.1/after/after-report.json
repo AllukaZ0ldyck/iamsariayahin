@@ -1,0 +1,48 @@
+{
+  "console": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    }
+  ],
+  "shots": [],
+  "scenes": {
+    "overview": {
+      "chips": [
+        "Town",
+        "Heritage",
+        "Agawan",
+        "Banahaw",
+        "Coast",
+        "Community"
+      ],
+      "pinsGuess": 11
+    },
+    "banahaw": {
+      "calls": 45,
+      "frame": 1491,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1696583
+    },
+    "coast": {
+      "calls": 183,
+      "frame": 1717,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1700611
+    }
+  }
+}

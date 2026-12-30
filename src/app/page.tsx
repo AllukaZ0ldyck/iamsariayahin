@@ -1,262 +1,145 @@
-import Link from "next/link";
-import {
-  Map,
-  Landmark,
-  PartyPopper,
-  PhoneCall,
-  Mountain,
-  Waves,
-} from "lucide-react";
-import { FadeIn } from "@/components/FadeIn";
-import {
-  townProfile,
-  heritageStops,
-  historyTimeline,
-} from "@/data/heritage";
-import { agawanOverview, calendarEvents } from "@/data/festivals";
+"use client";
 
-const modules = [
-  {
-    href: "/heritage",
-    title: "Walk the Heritage Zone",
-    description:
-      "Interactive map of the church, Art Deco mansions, and Juan Arellano’s municipal hall.",
-    icon: Landmark,
-  },
-  {
-    href: "/barangays",
-    title: "Find your barangay",
-    description:
-      "Search and filter all 43 barangays across poblacion, upland, plains, and coast.",
-    icon: Map,
-  },
-  {
-    href: "/culture",
-    title: "Count down to 15 May",
-    description:
-      "Agawan traditions—bagakay, kiping, pabitin—plus delicacies and the town calendar.",
-    icon: PartyPopper,
-  },
-  {
-    href: "/community",
-    title: "Call for help",
-    description:
-      "One-tap MDRRMO, PNP, BFP, RHU, and municipal hotlines for Taga-Sariaya.",
-    icon: PhoneCall,
-  },
-];
+import Link from "next/link";
+import { TownJourney } from "@/components/TownJourney";
+import { HistoryScrubber } from "@/components/HistoryScrubber";
+import { PhotoGallery } from "@/components/PhotoGallery";
+import { HomePulse } from "@/components/HomePulse";
+import { heritageStops } from "@/data/heritage";
+import { catalogIdForStop, visitPaths } from "@/lib/heritageLinks";
+import { useLanguage } from "@/lib/i18n";
 
 export default function HomePage() {
+  const { t } = useLanguage();
   const featured = heritageStops.filter((s) =>
-    ["church", "gala-rodriguez", "enriquez", "municipal-hall"].includes(s.id),
+    ["church", "gala-rodriguez", "enriquez", "villa-sariaya"].includes(s.id),
   );
-  const nextCulture = calendarEvents.find((e) => e.id === "agawan");
+
+  const doors = [
+    { href: "/heritage", title: t.walk, body: t.walkBody },
+    { href: "/culture", title: t.eat, body: t.eatBody },
+    { href: "/community", title: t.live, body: t.liveBody },
+    { href: "/barangays#map", title: "Barangay map", body: "Tap a barangay on the interactive atlas of all 43 communities." },
+    { href: "/history", title: "Town history", body: "Follow the chronology from Castañas to the Art Deco streets." },
+    { href: "/explore", title: t.planVisit, body: "Join resorts, heritage stops, food, and transport notes in one visit path." },
+  ];
 
   return (
     <div>
-      <section className="relative overflow-hidden border-b border-coconut/10 bg-[radial-gradient(circle_at_top_left,_#2f6b5233,_transparent_45%),radial-gradient(circle_at_80%_20%,_#c4622d22,_transparent_40%),linear-gradient(180deg,_#f6f1e7,_#ebe3d4)]">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1.3fr_0.9fr] lg:py-20">
-          <FadeIn>
-            <p className="text-sm font-semibold tracking-[0.2em] text-banahaw uppercase">
-              Project Kastanyas
-            </p>
-            <h1 className="mt-3 max-w-xl font-serif text-4xl leading-tight text-ink sm:text-5xl lg:text-6xl">
-              Heritage &amp; community for{" "}
-              <span className="text-terracotta">Sariaya, Quezon</span>
-            </h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-coconut sm:text-lg">
-              From Barangay Castañas on Tayabas Bay to the foothills of Mount
-              Banahaw—walk Art Deco corridors, explore 43 barangays, plan a
-              black-sand day trip, and keep civic hotlines one tap away.
-            </p>
-            <p className="mt-3 text-sm text-muted italic">
-              {townProfile.motto} · {townProfile.nicknames.join(" · ")}
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link
-                href="/heritage"
-                className="rounded-full bg-banahaw px-5 py-2.5 text-sm font-semibold text-parchment hover:bg-banahaw-soft"
-              >
-                Open heritage map
-              </Link>
-              <Link
-                href="/explore"
-                className="rounded-full border border-coconut/20 bg-card px-5 py-2.5 text-sm font-semibold text-coconut hover:bg-parchment-deep"
-              >
-                Build a day-trip
-              </Link>
-            </div>
-          </FadeIn>
+      <TownJourney />
 
-          <FadeIn delay={0.1} className="grid grid-cols-2 gap-3 self-end">
-            {[
-              {
-                label: "Population (2024)",
-                value: townProfile.population2024.toLocaleString(),
-              },
-              {
-                label: "Barangays",
-                value: String(townProfile.barangayCount),
-              },
-              {
-                label: "Present church",
-                value: "1748",
-              },
-              {
-                label: "Land area",
-                value: "See note",
-              },
-            ].map((stat) => (
-              <div
-                key={stat.label}
-                className="rounded-2xl border border-coconut/10 bg-card/90 p-4 shadow-sm backdrop-blur"
-              >
-                <p className="text-xs tracking-wide text-muted uppercase">
-                  {stat.label}
-                </p>
-                <p className="mt-1 font-serif text-2xl text-ink">{stat.value}</p>
-              </div>
-            ))}
-            <p className="col-span-2 text-xs text-muted">
-              Land area is reported as {townProfile.landAreaMunicipalHa.toLocaleString()}{" "}
-              ha by the municipal site / Wikipedia geography text, and{" "}
-              {townProfile.landAreaPsaKm2} km² by PSA / PhilAtlas. Both figures
-              are shown with sources on this site.
-            </p>
-          </FadeIn>
-        </div>
+      <section id="pulse" className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <HomePulse />
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-        <FadeIn>
-          <h2 className="font-serif text-3xl text-ink">Start here</h2>
-          <p className="mt-2 max-w-2xl text-coconut">
-            Four doorways for tourists and Taga-Sariaya alike.
-          </p>
-        </FadeIn>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2">
-          {modules.map((mod, i) => (
-            <FadeIn key={mod.href} delay={i * 0.05}>
-              <Link
-                href={mod.href}
-                className="flex h-full gap-4 rounded-2xl border border-coconut/10 bg-card p-5 shadow-sm transition hover:border-terracotta/40 hover:shadow-md"
-              >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-banahaw text-parchment">
-                  <mod.icon className="h-5 w-5" aria-hidden />
-                </span>
-                <span>
-                  <span className="block font-serif text-xl text-ink">
-                    {mod.title}
-                  </span>
-                  <span className="mt-1 block text-sm text-muted">
-                    {mod.description}
-                  </span>
-                </span>
-              </Link>
-            </FadeIn>
+      <section id="explore" className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
+        <p className="section-index">{t.startHere}</p>
+        <h2 className="mt-2 text-3xl text-ink">Ways into Sariaya</h2>
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {doors.map((door) => (
+            <Link
+              key={door.href}
+              href={door.href}
+              className="glass-card p-6 transition hover:-translate-y-0.5"
+            >
+              <p className="text-2xl font-semibold text-ink">{door.title}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted">{door.body}</p>
+            </Link>
           ))}
         </div>
       </section>
 
-      <section className="border-y border-coconut/10 bg-parchment-deep/40">
-        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="font-serif text-3xl text-ink">Featured heritage stops</h2>
-              <p className="mt-2 text-coconut">
-                Nationally significant mansions and the 1748 church at the heart
-                of the poblacion.
-              </p>
-            </div>
-            <Link
-              href="/heritage"
-              className="text-sm font-semibold text-terracotta hover:underline"
-            >
-              Full walking tour →
-            </Link>
+      <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="section-index">Photographs</p>
+            <h2 className="mt-2 text-3xl text-ink">{t.galleryTitle}</h2>
           </div>
-          <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-            {featured.map((stop) => (
-              <article
-                key={stop.id}
-                className="rounded-2xl border border-coconut/10 bg-card p-4 shadow-sm"
-              >
-                <p className="text-xs font-semibold tracking-wide text-terracotta uppercase">
-                  {stop.year}
-                </p>
-                <h3 className="mt-1 font-serif text-lg text-ink">
-                  {stop.shortName}
-                </h3>
-                <p className="mt-2 line-clamp-3 text-sm text-muted">
-                  {stop.summary}
-                </p>
-              </article>
-            ))}
-          </div>
+          <Link href="/discover" className="text-sm font-semibold text-terracotta hover:underline">
+            {t.fullGallery} →
+          </Link>
+        </div>
+        <div className="mt-8">
+          <PhotoGallery limit={7} featured />
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-2">
-        <FadeIn>
-          <h2 className="font-serif text-3xl text-ink">A short history</h2>
-          <ol className="mt-6 space-y-4">
-            {historyTimeline.slice(0, 4).map((item) => (
-              <li key={item.year} className="border-l-2 border-banahaw pl-4">
-                <p className="text-xs font-semibold tracking-wide text-terracotta uppercase">
-                  {item.year}
-                </p>
-                <p className="font-semibold text-ink">{item.title}</p>
-                <p className="mt-1 text-sm text-muted">{item.body}</p>
-              </li>
-            ))}
-          </ol>
-          <Link
-            href="/heritage"
-            className="mt-6 inline-block text-sm font-semibold text-banahaw hover:underline"
-          >
-            Read the heritage notes →
-          </Link>
-        </FadeIn>
-
-        <FadeIn delay={0.08}>
-          <div className="rounded-2xl border border-coconut/10 bg-card p-6 shadow-sm">
-            <div className="flex items-center gap-2 text-terracotta">
-              <PartyPopper className="h-5 w-5" aria-hidden />
-              <p className="text-sm font-semibold tracking-wide uppercase">
-                Next cultural highlight
-              </p>
-            </div>
-            <h3 className="mt-2 font-serif text-2xl text-ink">
-              {agawanOverview.name}
-            </h3>
-            <p className="mt-1 text-sm text-muted">{agawanOverview.dateLabel}</p>
-            <p className="mt-3 text-sm leading-relaxed text-coconut">
-              {nextCulture?.summary ?? agawanOverview.summary}
-            </p>
-            <div className="mt-6 grid grid-cols-2 gap-3 text-sm">
-              <Link
-                href="/culture"
-                className="rounded-xl bg-terracotta px-4 py-3 text-center font-semibold text-white hover:bg-terracotta-deep"
-              >
-                Culture calendar
-              </Link>
-              <Link
-                href="/explore"
-                className="rounded-xl bg-banahaw px-4 py-3 text-center font-semibold text-parchment hover:bg-banahaw-soft"
-              >
-                Eco-tourism
-              </Link>
-            </div>
-            <div className="mt-6 flex gap-4 text-xs text-muted">
-              <span className="inline-flex items-center gap-1">
-                <Mountain className="h-3.5 w-3.5" aria-hidden /> Banahaw foothills
-              </span>
-              <span className="inline-flex items-center gap-1">
-                <Waves className="h-3.5 w-3.5" aria-hidden /> Tayabas Bay coast
-              </span>
-            </div>
+      <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="section-index">Fabric</p>
+            <h2 className="mt-2 text-3xl text-ink">Featured heritage stops</h2>
           </div>
-        </FadeIn>
+          <Link href="/heritage" className="text-sm font-semibold text-terracotta hover:underline">
+            Full walking tour →
+          </Link>
+        </div>
+        <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          {featured.map((stop) => {
+            const catalogId = catalogIdForStop(stop.id);
+            return (
+            <Link
+              key={stop.id}
+              href={catalogId ? `/heritage/${catalogId}` : "/heritage"}
+              className="group overflow-hidden rounded-2xl bg-ink"
+            >
+              {stop.image ? (
+                <img
+                  src={stop.image.src}
+                  alt={stop.image.alt}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.04]"
+                />
+              ) : null}
+              <div className="bg-white p-4">
+                <p className="font-mono-metric text-[10px] text-terracotta">{stop.year}</p>
+                <h3 className="mt-1 text-lg text-ink">{stop.shortName}</h3>
+                <p className="mt-1 line-clamp-2 text-xs text-muted">{stop.summary}</p>
+              </div>
+            </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="section-index">Visit</p>
+            <h2 className="mt-2 text-3xl text-ink">A path through the town</h2>
+          </div>
+          <Link href="/explore#itinerary" className="text-sm font-semibold text-terracotta hover:underline">
+            Build a day trip →
+          </Link>
+        </div>
+        <ol className="mt-6 divide-y divide-hairline border-y border-hairline">
+          {visitPaths.map((path, index) => (
+            <li key={path.href + path.label}>
+              <Link
+                href={path.href}
+                className="grid gap-2 py-4 transition hover:text-terracotta sm:grid-cols-[3rem_1fr_auto] sm:items-baseline"
+              >
+                <span className="font-mono-metric text-xs text-terracotta">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span>
+                  <span className="block font-semibold text-ink">{path.label}</span>
+                  <span className="mt-1 block text-sm text-muted">{path.detail}</span>
+                </span>
+                <span className="text-sm font-semibold text-terracotta">Open →</span>
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+        <div className="mb-4 flex justify-end">
+          <Link href="/history" className="text-sm font-semibold text-terracotta hover:underline">
+            Full town chronology →
+          </Link>
+        </div>
+        <HistoryScrubber />
       </section>
     </div>
   );

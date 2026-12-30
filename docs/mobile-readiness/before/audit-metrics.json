@@ -1,0 +1,2081 @@
+{
+  "pages": {
+    "home": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [
+        {
+          "cls": "scene-chip ",
+          "left": 367,
+          "right": 434,
+          "tag": "button",
+          "text": "Coast",
+          "width": 66
+        },
+        {
+          "cls": "scene-chip ",
+          "left": 442,
+          "right": 543,
+          "tag": "button",
+          "text": "Community",
+          "width": 101
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 395,
+          "right": 426,
+          "tag": "button",
+          "text": "1999",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 430,
+          "right": 461,
+          "tag": "button",
+          "text": "2008",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 465,
+          "right": 497,
+          "tag": "button",
+          "text": "2025",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 501,
+          "right": 532,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 536,
+          "right": 567,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        },
+        {
+          "h": 36,
+          "name": "Play town journey",
+          "tag": "BUTTON",
+          "w": 36
+        },
+        {
+          "h": 36,
+          "name": "Town",
+          "tag": "BUTTON",
+          "w": 62
+        },
+        {
+          "h": 36,
+          "name": "Heritage",
+          "tag": "BUTTON",
+          "w": 83
+        },
+        {
+          "h": 36,
+          "name": "Agawan",
+          "tag": "BUTTON",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Banahaw",
+          "tag": "BUTTON",
+          "w": 86
+        },
+        {
+          "h": 36,
+          "name": "Coast",
+          "tag": "BUTTON",
+          "w": 66
+        },
+        {
+          "h": 36,
+          "name": "Community",
+          "tag": "BUTTON",
+          "w": 101
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    },
+    "heritage": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "Poblacion Heritage Zone",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [
+        {
+          "cls": "leaflet-tile-container leaflet-zoom-animated",
+          "left": 17,
+          "right": 1617,
+          "tag": "div",
+          "text": "",
+          "width": 1600
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -217,
+          "right": 39,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 295,
+          "right": 551,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -217,
+          "right": 39,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 295,
+          "right": 551,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile-container leaflet-zoom-animated",
+          "left": 17,
+          "right": 1617,
+          "tag": "div",
+          "text": "",
+          "width": 1600
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -164,
+          "right": 92,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 348,
+          "right": 604,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -164,
+          "right": 92,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 348,
+          "right": 604,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -164,
+          "right": 92,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 348,
+          "right": 604,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "Map",
+          "tag": "A",
+          "w": 56
+        },
+        {
+          "h": 36,
+          "name": "Passport",
+          "tag": "A",
+          "w": 84
+        },
+        {
+          "h": 36,
+          "name": "Catalog",
+          "tag": "A",
+          "w": 79
+        },
+        {
+          "h": 20,
+          "name": "Town chronology",
+          "tag": "A",
+          "w": 116
+        },
+        {
+          "h": 20,
+          "name": "Barangay atlas",
+          "tag": "A",
+          "w": 99
+        },
+        {
+          "h": 20,
+          "name": "Heritage day trip",
+          "tag": "A",
+          "w": 113
+        }
+      ],
+      "title": "Heritage Walking Tour & Map \u00b7 iamSariayahin"
+    },
+    "heritage-church": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "This address is not on the site",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        }
+      ],
+      "title": "Cultural property \u00b7 iamSariayahin"
+    },
+    "history": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "How Sariaya moved inland",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "1599",
+          "tag": "A",
+          "w": 57
+        },
+        {
+          "h": 36,
+          "name": "Art Deco",
+          "tag": "A",
+          "w": 84
+        },
+        {
+          "h": 36,
+          "name": "Recent",
+          "tag": "A",
+          "w": 73
+        },
+        {
+          "h": 20,
+          "name": "Town",
+          "tag": "A",
+          "w": 36
+        },
+        {
+          "h": 36,
+          "name": "c. 1580s\u20131599",
+          "tag": "A",
+          "w": 117
+        },
+        {
+          "h": 36,
+          "name": "1631",
+          "tag": "A",
+          "w": 55
+        },
+        {
+          "h": 36,
+          "name": "1641\u20131743",
+          "tag": "A",
+          "w": 90
+        },
+        {
+          "h": 36,
+          "name": "1748",
+          "tag": "A",
+          "w": 57
+        },
+        {
+          "h": 36,
+          "name": "1902\u20131907",
+          "tag": "A",
+          "w": 96
+        },
+        {
+          "h": 36,
+          "name": "1920s\u20131930s",
+          "tag": "A",
+          "w": 110
+        },
+        {
+          "h": 36,
+          "name": "1999",
+          "tag": "A",
+          "w": 57
+        }
+      ],
+      "title": "History of Sariaya \u00b7 iamSariayahin"
+    },
+    "barangays": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "43 barangays of Sariaya",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [
+        {
+          "cls": "leaflet-tile-container leaflet-zoom-animated",
+          "left": 17,
+          "right": 1617,
+          "tag": "div",
+          "text": "",
+          "width": 1600
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -119,
+          "right": 137,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 137,
+          "right": 393,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -119,
+          "right": 137,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 137,
+          "right": 393,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": -119,
+          "right": 137,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "leaflet-tile leaflet-tile-loaded",
+          "left": 137,
+          "right": 393,
+          "tag": "img",
+          "text": "",
+          "width": 256
+        },
+        {
+          "cls": "[object SVGAnimatedString]",
+          "left": -19,
+          "right": 408,
+          "tag": "svg",
+          "text": "",
+          "width": 427
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "Map",
+          "tag": "A",
+          "w": 56
+        },
+        {
+          "h": 36,
+          "name": "Compare",
+          "tag": "A",
+          "w": 88
+        },
+        {
+          "h": 36,
+          "name": "Explorer",
+          "tag": "A",
+          "w": 81
+        }
+      ],
+      "title": "Barangay & Geography Explorer \u00b7 iamSariayahin"
+    },
+    "barangay-castanas": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "Casta\u00f1as",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 20,
+          "name": "Town",
+          "tag": "A",
+          "w": 36
+        },
+        {
+          "h": 20,
+          "name": "Barangays",
+          "tag": "A",
+          "w": 72
+        }
+      ],
+      "title": "Casta\u00f1as \u00b7 iamSariayahin"
+    },
+    "culture": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "Agawan Festival",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "Countdown",
+          "tag": "A",
+          "w": 103
+        },
+        {
+          "h": 36,
+          "name": "Agawan",
+          "tag": "A",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Calendar",
+          "tag": "A",
+          "w": 85
+        }
+      ],
+      "title": "Agawan Festival & Cultural Calendar \u00b7 iamSariayahin"
+    },
+    "explore": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "Beaches, Banahaw & day-trips",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "Zones",
+          "tag": "A",
+          "w": 67
+        },
+        {
+          "h": 36,
+          "name": "Resorts",
+          "tag": "A",
+          "w": 76
+        },
+        {
+          "h": 36,
+          "name": "Day trip",
+          "tag": "A",
+          "w": 77
+        },
+        {
+          "h": 20,
+          "name": "Heritage walk",
+          "tag": "A",
+          "w": 92
+        },
+        {
+          "h": 20,
+          "name": "Food and festivals",
+          "tag": "A",
+          "w": 122
+        },
+        {
+          "h": 20,
+          "name": "Fares",
+          "tag": "A",
+          "w": 37
+        }
+      ],
+      "title": "Eco-Tourism & Beach Resorts \u00b7 iamSariayahin"
+    },
+    "community": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "Taga-Sariaya Portal",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [
+        {
+          "cls": "scene-chip shrink-0",
+          "left": 350,
+          "right": 427,
+          "tag": "a",
+          "text": "Tourism",
+          "width": 77
+        },
+        {
+          "cls": "scene-chip shrink-0",
+          "left": 439,
+          "right": 508,
+          "tag": "a",
+          "text": "Health",
+          "width": 70
+        },
+        {
+          "cls": "scene-chip shrink-0",
+          "left": 520,
+          "right": 583,
+          "tag": "a",
+          "text": "Fares",
+          "width": 63
+        },
+        {
+          "cls": "scene-chip shrink-0",
+          "left": 595,
+          "right": 679,
+          "tag": "a",
+          "text": "Business",
+          "width": 84
+        },
+        {
+          "cls": "scene-chip shrink-0",
+          "left": 691,
+          "right": 766,
+          "tag": "a",
+          "text": "Bulletin",
+          "width": 75
+        },
+        {
+          "cls": "min-w-full text-left text-sm",
+          "left": 17,
+          "right": 418,
+          "tag": "table",
+          "text": "Route\tMode\tFare\tNotes\nLucena Grand Termi",
+          "width": 401
+        },
+        {
+          "cls": "bg-banahaw text-parchment",
+          "left": 17,
+          "right": 418,
+          "tag": "thead",
+          "text": "Route\tMode\tFare\tNotes",
+          "width": 401
+        },
+        {
+          "cls": "",
+          "left": 17,
+          "right": 418,
+          "tag": "tr",
+          "text": "Route\tMode\tFare\tNotes",
+          "width": 401
+        },
+        {
+          "cls": "px-4 py-3 font-medium",
+          "left": 309,
+          "right": 418,
+          "tag": "th",
+          "text": "Notes",
+          "width": 109
+        },
+        {
+          "cls": "",
+          "left": 17,
+          "right": 418,
+          "tag": "tbody",
+          "text": "Lucena Grand Terminal \u2194 Sariaya\tJeepney\t",
+          "width": 401
+        },
+        {
+          "cls": "border-t border-hairline odd:bg-parchment/40",
+          "left": 17,
+          "right": 418,
+          "tag": "tr",
+          "text": "Lucena Grand Terminal \u2194 Sariaya\tJeepney\t",
+          "width": 401
+        },
+        {
+          "cls": "px-4 py-3 text-muted",
+          "left": 309,
+          "right": 418,
+          "tag": "td",
+          "text": "Jeepneys leave when full; Lucena is the ",
+          "width": 109
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "Emergency",
+          "tag": "A",
+          "w": 100
+        },
+        {
+          "h": 36,
+          "name": "Hall",
+          "tag": "A",
+          "w": 52
+        },
+        {
+          "h": 36,
+          "name": "Officials",
+          "tag": "A",
+          "w": 81
+        },
+        {
+          "h": 36,
+          "name": "Tourism",
+          "tag": "A",
+          "w": 77
+        },
+        {
+          "h": 36,
+          "name": "Health",
+          "tag": "A",
+          "w": 70
+        },
+        {
+          "h": 36,
+          "name": "Fares",
+          "tag": "A",
+          "w": 63
+        },
+        {
+          "h": 36,
+          "name": "Business",
+          "tag": "A",
+          "w": 84
+        },
+        {
+          "h": 36,
+          "name": "Bulletin",
+          "tag": "A",
+          "w": 75
+        }
+      ],
+      "title": "Taga-Sariaya Community Hub \u00b7 iamSariayahin"
+    },
+    "legislation": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "Sangguniang Bayan information system",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [
+        {
+          "cls": "scene-chip shrink-0",
+          "left": 370,
+          "right": 459,
+          "tag": "a",
+          "text": "Truck ban",
+          "width": 88
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "Catalog",
+          "tag": "A",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Audit",
+          "tag": "A",
+          "w": 62
+        },
+        {
+          "h": 36,
+          "name": "Sessions",
+          "tag": "A",
+          "w": 84
+        },
+        {
+          "h": 36,
+          "name": "SB",
+          "tag": "A",
+          "w": 46
+        },
+        {
+          "h": 36,
+          "name": "Truck ban",
+          "tag": "A",
+          "w": 88
+        }
+      ],
+      "title": "Legislative Information System \u00b7 iamSariayahin"
+    },
+    "discover": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "Look closer at Sariaya",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 36,
+          "name": "Photos",
+          "tag": "A",
+          "w": 73
+        },
+        {
+          "h": 36,
+          "name": "Quiz",
+          "tag": "A",
+          "w": 57
+        },
+        {
+          "h": 36,
+          "name": "Census",
+          "tag": "A",
+          "w": 75
+        },
+        {
+          "h": 36,
+          "name": "All views40",
+          "tag": "BUTTON",
+          "w": 98
+        },
+        {
+          "h": 36,
+          "name": "Heritage24",
+          "tag": "BUTTON",
+          "w": 99
+        },
+        {
+          "h": 36,
+          "name": "Town7",
+          "tag": "BUTTON",
+          "w": 72
+        },
+        {
+          "h": 36,
+          "name": "Coast1",
+          "tag": "BUTTON",
+          "w": 76
+        },
+        {
+          "h": 36,
+          "name": "Culture2",
+          "tag": "BUTTON",
+          "w": 85
+        },
+        {
+          "h": 36,
+          "name": "Food3",
+          "tag": "BUTTON",
+          "w": 72
+        },
+        {
+          "h": 36,
+          "name": "Barangays3",
+          "tag": "BUTTON",
+          "w": 104
+        }
+      ],
+      "title": "Discover Sariaya \u00b7 iamSariayahin"
+    },
+    "not-found": {
+      "canvas": false,
+      "clipped": [],
+      "h1": "This address is not on the site",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        }
+      ],
+      "title": "Page not found \u00b7 iamSariayahin"
+    }
+  },
+  "homeViewports": {
+    "360x800": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        360,
+        800
+      ],
+      "offenders": [
+        {
+          "cls": "scene-chip ",
+          "left": 367,
+          "right": 434,
+          "tag": "button",
+          "text": "Coast",
+          "width": 66
+        },
+        {
+          "cls": "scene-chip ",
+          "left": 442,
+          "right": 543,
+          "tag": "button",
+          "text": "Community",
+          "width": 101
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 319,
+          "right": 391,
+          "tag": "button",
+          "text": "1920s\u20131930s",
+          "width": 72
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 395,
+          "right": 426,
+          "tag": "button",
+          "text": "1999",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 430,
+          "right": 461,
+          "tag": "button",
+          "text": "2008",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 465,
+          "right": 497,
+          "tag": "button",
+          "text": "2025",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 501,
+          "right": 532,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 536,
+          "right": 567,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        },
+        {
+          "h": 36,
+          "name": "Play town journey",
+          "tag": "BUTTON",
+          "w": 36
+        },
+        {
+          "h": 36,
+          "name": "Town",
+          "tag": "BUTTON",
+          "w": 62
+        },
+        {
+          "h": 36,
+          "name": "Heritage",
+          "tag": "BUTTON",
+          "w": 83
+        },
+        {
+          "h": 36,
+          "name": "Agawan",
+          "tag": "BUTTON",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Banahaw",
+          "tag": "BUTTON",
+          "w": 86
+        },
+        {
+          "h": 36,
+          "name": "Coast",
+          "tag": "BUTTON",
+          "w": 66
+        },
+        {
+          "h": 36,
+          "name": "Community",
+          "tag": "BUTTON",
+          "w": 101
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    },
+    "375x812": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        375,
+        812
+      ],
+      "offenders": [
+        {
+          "cls": "scene-chip ",
+          "left": 367,
+          "right": 434,
+          "tag": "button",
+          "text": "Coast",
+          "width": 66
+        },
+        {
+          "cls": "scene-chip ",
+          "left": 442,
+          "right": 543,
+          "tag": "button",
+          "text": "Community",
+          "width": 101
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 319,
+          "right": 391,
+          "tag": "button",
+          "text": "1920s\u20131930s",
+          "width": 72
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 395,
+          "right": 426,
+          "tag": "button",
+          "text": "1999",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 430,
+          "right": 461,
+          "tag": "button",
+          "text": "2008",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 465,
+          "right": 497,
+          "tag": "button",
+          "text": "2025",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 501,
+          "right": 532,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 536,
+          "right": 567,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        },
+        {
+          "h": 36,
+          "name": "Play town journey",
+          "tag": "BUTTON",
+          "w": 36
+        },
+        {
+          "h": 36,
+          "name": "Town",
+          "tag": "BUTTON",
+          "w": 62
+        },
+        {
+          "h": 36,
+          "name": "Heritage",
+          "tag": "BUTTON",
+          "w": 83
+        },
+        {
+          "h": 36,
+          "name": "Agawan",
+          "tag": "BUTTON",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Banahaw",
+          "tag": "BUTTON",
+          "w": 86
+        },
+        {
+          "h": 36,
+          "name": "Coast",
+          "tag": "BUTTON",
+          "w": 66
+        },
+        {
+          "h": 36,
+          "name": "Community",
+          "tag": "BUTTON",
+          "w": 101
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    },
+    "390x844": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        390,
+        844
+      ],
+      "offenders": [
+        {
+          "cls": "scene-chip ",
+          "left": 367,
+          "right": 434,
+          "tag": "button",
+          "text": "Coast",
+          "width": 66
+        },
+        {
+          "cls": "scene-chip ",
+          "left": 442,
+          "right": 543,
+          "tag": "button",
+          "text": "Community",
+          "width": 101
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 395,
+          "right": 426,
+          "tag": "button",
+          "text": "1999",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 430,
+          "right": 461,
+          "tag": "button",
+          "text": "2008",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 465,
+          "right": 497,
+          "tag": "button",
+          "text": "2025",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 501,
+          "right": 532,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 536,
+          "right": 567,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        },
+        {
+          "h": 36,
+          "name": "Play town journey",
+          "tag": "BUTTON",
+          "w": 36
+        },
+        {
+          "h": 36,
+          "name": "Town",
+          "tag": "BUTTON",
+          "w": 62
+        },
+        {
+          "h": 36,
+          "name": "Heritage",
+          "tag": "BUTTON",
+          "w": 83
+        },
+        {
+          "h": 36,
+          "name": "Agawan",
+          "tag": "BUTTON",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Banahaw",
+          "tag": "BUTTON",
+          "w": 86
+        },
+        {
+          "h": 36,
+          "name": "Coast",
+          "tag": "BUTTON",
+          "w": 66
+        },
+        {
+          "h": 36,
+          "name": "Community",
+          "tag": "BUTTON",
+          "w": 101
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    },
+    "430x932": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        430,
+        932
+      ],
+      "offenders": [
+        {
+          "cls": "scene-chip ",
+          "left": 367,
+          "right": 434,
+          "tag": "button",
+          "text": "Coast",
+          "width": 66
+        },
+        {
+          "cls": "scene-chip ",
+          "left": 442,
+          "right": 543,
+          "tag": "button",
+          "text": "Community",
+          "width": 101
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 430,
+          "right": 461,
+          "tag": "button",
+          "text": "2008",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 465,
+          "right": 497,
+          "tag": "button",
+          "text": "2025",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 501,
+          "right": 532,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        },
+        {
+          "cls": "shrink-0 px-1 text-left font-mono-metric text-[10px] transition text-muted hover",
+          "left": 536,
+          "right": 567,
+          "tag": "button",
+          "text": "2026",
+          "width": 31
+        }
+      ],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 30,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 42
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        },
+        {
+          "h": 36,
+          "name": "Play town journey",
+          "tag": "BUTTON",
+          "w": 36
+        },
+        {
+          "h": 36,
+          "name": "Town",
+          "tag": "BUTTON",
+          "w": 62
+        },
+        {
+          "h": 36,
+          "name": "Heritage",
+          "tag": "BUTTON",
+          "w": 83
+        },
+        {
+          "h": 36,
+          "name": "Agawan",
+          "tag": "BUTTON",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Banahaw",
+          "tag": "BUTTON",
+          "w": 86
+        },
+        {
+          "h": 36,
+          "name": "Coast",
+          "tag": "BUTTON",
+          "w": 66
+        },
+        {
+          "h": 36,
+          "name": "Community",
+          "tag": "BUTTON",
+          "w": 101
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    },
+    "768x1024": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        768,
+        1024
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 34,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 116
+        },
+        {
+          "h": 42,
+          "name": "Plan a visit",
+          "tag": "A",
+          "w": 104
+        },
+        {
+          "h": 40,
+          "name": "Toggle menu",
+          "tag": "BUTTON",
+          "w": 40
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        },
+        {
+          "h": 36,
+          "name": "Play town journey",
+          "tag": "BUTTON",
+          "w": 36
+        },
+        {
+          "h": 36,
+          "name": "Town",
+          "tag": "BUTTON",
+          "w": 62
+        },
+        {
+          "h": 36,
+          "name": "Heritage",
+          "tag": "BUTTON",
+          "w": 83
+        },
+        {
+          "h": 36,
+          "name": "Agawan",
+          "tag": "BUTTON",
+          "w": 79
+        },
+        {
+          "h": 36,
+          "name": "Banahaw",
+          "tag": "BUTTON",
+          "w": 86
+        },
+        {
+          "h": 36,
+          "name": "Coast",
+          "tag": "BUTTON",
+          "w": 66
+        },
+        {
+          "h": 36,
+          "name": "Community",
+          "tag": "BUTTON",
+          "w": 101
+        },
+        {
+          "h": 42,
+          "name": "All places",
+          "tag": "A",
+          "w": 121
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    },
+    "1440x900": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        1440,
+        900
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 32,
+          "name": "Town",
+          "tag": "A",
+          "w": 48
+        },
+        {
+          "h": 32,
+          "name": "Heritage",
+          "tag": "A",
+          "w": 70
+        },
+        {
+          "h": 32,
+          "name": "History",
+          "tag": "A",
+          "w": 60
+        },
+        {
+          "h": 32,
+          "name": "Barangays",
+          "tag": "A",
+          "w": 81
+        },
+        {
+          "h": 32,
+          "name": "Culture",
+          "tag": "A",
+          "w": 61
+        },
+        {
+          "h": 32,
+          "name": "Explore",
+          "tag": "A",
+          "w": 63
+        },
+        {
+          "h": 32,
+          "name": "Community",
+          "tag": "A",
+          "w": 88
+        },
+        {
+          "h": 32,
+          "name": "Laws",
+          "tag": "A",
+          "w": 47
+        },
+        {
+          "h": 32,
+          "name": "Discover",
+          "tag": "A",
+          "w": 70
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 34,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 116
+        },
+        {
+          "h": 42,
+          "name": "Plan a visit",
+          "tag": "A",
+          "w": 104
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    },
+    "1920x1080": {
+      "canvas": true,
+      "clipped": [],
+      "h1": "Sariaya, from Banahaw to Tayabas Bay",
+      "inner": [
+        1920,
+        1080
+      ],
+      "offenders": [],
+      "overflowX": 0,
+      "small": [
+        {
+          "h": 40,
+          "name": "S\niamSariayahin\nSARIAYA \u00b7 QUEZON",
+          "tag": "A",
+          "w": 151
+        },
+        {
+          "h": 32,
+          "name": "Town",
+          "tag": "A",
+          "w": 48
+        },
+        {
+          "h": 32,
+          "name": "Heritage",
+          "tag": "A",
+          "w": 70
+        },
+        {
+          "h": 32,
+          "name": "History",
+          "tag": "A",
+          "w": 60
+        },
+        {
+          "h": 32,
+          "name": "Barangays",
+          "tag": "A",
+          "w": 81
+        },
+        {
+          "h": 32,
+          "name": "Culture",
+          "tag": "A",
+          "w": 61
+        },
+        {
+          "h": 32,
+          "name": "Explore",
+          "tag": "A",
+          "w": 63
+        },
+        {
+          "h": 32,
+          "name": "Community",
+          "tag": "A",
+          "w": 88
+        },
+        {
+          "h": 32,
+          "name": "Laws",
+          "tag": "A",
+          "w": 47
+        },
+        {
+          "h": 32,
+          "name": "Discover",
+          "tag": "A",
+          "w": 70
+        },
+        {
+          "h": 30,
+          "name": "Language",
+          "tag": "BUTTON",
+          "w": 39
+        },
+        {
+          "h": 34,
+          "name": "Search Sariaya",
+          "tag": "BUTTON",
+          "w": 116
+        },
+        {
+          "h": 42,
+          "name": "Plan a visit",
+          "tag": "A",
+          "w": 104
+        },
+        {
+          "h": 44,
+          "name": "Look closer",
+          "tag": "A",
+          "w": 113
+        },
+        {
+          "h": 44,
+          "name": "Heritage map",
+          "tag": "A",
+          "w": 129
+        }
+      ],
+      "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community"
+    }
+  }
+}

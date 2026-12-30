@@ -1,0 +1,62 @@
+{
+  "/": {
+    "status": 200,
+    "bytes": 50724,
+    "hasTitle": true
+  },
+  "/heritage.html": {
+    "status": 200,
+    "bytes": 83170,
+    "hasTitle": true
+  },
+  "/history.html": {
+    "status": 200,
+    "bytes": 108761,
+    "hasTitle": true
+  },
+  "/barangays.html": {
+    "status": 200,
+    "bytes": 97649,
+    "hasTitle": true
+  },
+  "/culture.html": {
+    "status": 200,
+    "bytes": 49098,
+    "hasTitle": true
+  },
+  "/explore.html": {
+    "status": 200,
+    "bytes": 89799,
+    "hasTitle": true
+  },
+  "/community.html": {
+    "status": 200,
+    "bytes": 118275,
+    "hasTitle": true
+  },
+  "/legislation.html": {
+    "status": 200,
+    "bytes": 102927,
+    "hasTitle": true
+  },
+  "/discover.html": {
+    "status": 200,
+    "bytes": 83531,
+    "hasTitle": true
+  },
+  "/heritage/saint-francis-of-assisi-parish-church.html": {
+    "status": 200,
+    "bytes": 59163,
+    "hasTitle": true
+  },
+  "/barangays/castanas.html": {
+    "status": 200,
+    "bytes": 77637,
+    "hasTitle": true
+  },
+  "/legislation/mo-2025-01-6362.html": {
+    "status": 200,
+    "bytes": 40604,
+    "hasTitle": true
+  }
+}

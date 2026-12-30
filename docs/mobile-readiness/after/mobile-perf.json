@@ -1,0 +1,99 @@
+{
+  "measurements": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "scene": "Town overview",
+      "fps": {
+        "fps": 60.2049955218532,
+        "frames": 121,
+        "ms": 2009.8000000029806
+      },
+      "perf": {
+        "calls": 166,
+        "frame": 485,
+        "geometries": 166,
+        "textures": 10,
+        "triangles": 473934
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "scene": "Heritage",
+      "fps": {
+        "fps": 60.288988540020114,
+        "frames": 121,
+        "ms": 2007.0000000029795
+      },
+      "perf": {
+        "calls": 62,
+        "frame": 727,
+        "geometries": 166,
+        "textures": 10,
+        "triangles": 471004
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "scene": "Coast",
+      "fps": {
+        "fps": 60.33107299579159,
+        "frames": 121,
+        "ms": 2005.5999999940395
+      },
+      "perf": {
+        "calls": 93,
+        "frame": 969,
+        "geometries": 166,
+        "textures": 10,
+        "triangles": 471770
+      },
+      "coastPin": {
+        "opacity": "1",
+        "x": 142,
+        "y": 518
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "scene": "Town overview",
+      "fps": {
+        "fps": 60.49786769801633,
+        "frames": 122,
+        "ms": 2016.6000000029799
+      },
+      "perf": {
+        "calls": 200,
+        "frame": 423,
+        "geometries": 172,
+        "textures": 12,
+        "triangles": 1734717
+      }
+    }
+  ],
+  "paint": {
+    "domContentLoaded": 18.700000002980232,
+    "load": 2023.7000000029802,
+    "paints": {
+      "first-contentful-paint": 136,
+      "first-paint": 136
+    }
+  },
+  "fareTable": {
+    "heading": "Transportation and fares",
+    "overflowX": "auto",
+    "tableW": 401,
+    "wrapW": 356
+  }
+}

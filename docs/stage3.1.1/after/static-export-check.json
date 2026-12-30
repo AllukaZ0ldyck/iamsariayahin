@@ -1,0 +1,91 @@
+{
+  "staticHome": {
+    "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community",
+    "canvas": true,
+    "webgl": true,
+    "chips": [
+      "Town",
+      "Heritage",
+      "Agawan",
+      "Banahaw",
+      "Coast",
+      "Community"
+    ],
+    "pinCount": 8,
+    "perf": {
+      "calls": 206,
+      "frame": 482,
+      "geometries": 180,
+      "textures": 12,
+      "triangles": 1712117
+    },
+    "layout": {
+      "byCategory": {
+        "commercial": 122,
+        "institutional": 56,
+        "residential": 715
+      },
+      "byRoof": {
+        "flat": 179,
+        "gable": 182,
+        "hip": 284,
+        "low": 215,
+        "shed": 33
+      },
+      "derivedBuildings": 380,
+      "derivedByCategory": {
+        "commercial": 35,
+        "institutional": 0,
+        "residential": 345
+      },
+      "osmBuildings": 513,
+      "osmByBarangay": {
+        "Barangay 1": 6,
+        "Barangay 2": 130,
+        "Barangay 3": 80,
+        "Barangay 4": 139,
+        "Barangay 5": 12,
+        "Barangay 6": 21,
+        "fringe": 125
+      },
+      "osmByCategory": {
+        "commercial": 87,
+        "institutional": 56,
+        "residential": 370
+      },
+      "skippedLandmarks": 11,
+      "skippedOutside": 39,
+      "streets": 283
+    }
+  },
+  "afterNav": {
+    "sceneChip": "Heritage",
+    "pinCount": 8,
+    "perf": {
+      "calls": 103,
+      "frame": 677,
+      "geometries": 180,
+      "textures": 12,
+      "triangles": 1709087
+    }
+  },
+  "routes": {
+    "/": 200,
+    "/heritage": 200,
+    "/history": 200,
+    "/barangays": 200,
+    "/culture": 200,
+    "/explore": 200,
+    "/community": 200,
+    "/legislation": 200,
+    "/discover": 200
+  },
+  "console": [
+    {
+      "level": "WARNING",
+      "message": "http://127.0.0.1:4173/_next/static/chunks/1xp37-pt7d4mu.js 0:1326 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\"",
+      "source": "console-api",
+      "timestamp": 1798610183924
+    }
+  ]
+}

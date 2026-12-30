@@ -1,0 +1,20 @@
+{
+  "viewport": [1440, 900],
+  "sampleMs": 3000,
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "town": {
+    "fps": 60.26302646929878,
+    "perf": { "calls": 118, "triangles": 582122, "geometries": 90, "textures": 12 },
+    "memory": { "usedJSHeapSize": 54857449, "totalJSHeapSize": 80315025 }
+  },
+  "banahaw": {
+    "fps": 60.0750107870089,
+    "perf": { "calls": 46, "triangles": 578864, "geometries": 90, "textures": 12 },
+    "memory": { "usedJSHeapSize": 57408000, "totalJSHeapSize": 81650676 }
+  },
+  "backToTown": {
+    "fps": 60.152874709146076,
+    "perf": { "calls": 118, "triangles": 582122, "geometries": 90, "textures": 12 },
+    "memory": { "usedJSHeapSize": 45124395, "totalJSHeapSize": 76575483 }
+  }
+}

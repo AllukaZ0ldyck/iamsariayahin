@@ -1,0 +1,942 @@
+{
+  "console": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "INFO",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools\" \"font-weight:bold\""
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "INFO",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"[HMR] connected\""
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content."
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x10400b12000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content."
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x10400b0f000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x10400b0f000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x10400b0f000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "INFO",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools\" \"font-weight:bold\""
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "INFO",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"[HMR] connected\""
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content."
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13c00b01200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content."
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13c00b1ec00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13c00b1ec00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13c00b1ec00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "INFO",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"[HMR] connected\""
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13400b03000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13400b13e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13400b13e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/ - [.WebGL-0x13400b13e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    }
+  ],
+  "shots": [
+    {
+      "file": "before-overview-1440x900.png",
+      "scene": "overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 869,
+          "y": 339
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 964,
+          "y": 459
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 960,
+          "y": 345
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 868,
+          "y": 403
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 932,
+          "y": 403
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1014,
+          "y": 193
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 835,
+          "y": 650
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1131,
+          "y": 390
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "file": "before-banahaw-1440x900.png",
+      "scene": "banahaw",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 8425,
+          "y": -5317
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 4816,
+          "y": -3526
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 2650,
+          "y": -2377
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 2972,
+          "y": -1250
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 1449,
+          "y": -410
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 906,
+          "y": 216
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 998,
+          "y": 225
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": -20636,
+          "y": -8618
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "file": "before-poblacion-1440x900.png",
+      "scene": "poblacion",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 678,
+          "y": 339
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 758,
+          "y": 371
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 896,
+          "y": 370
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 667,
+          "y": 426
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 945,
+          "y": 565
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 850,
+          "y": -157
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 638,
+          "y": -386
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 1769,
+          "y": 317
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "file": "before-tayabasBay-1440x900.png",
+      "scene": "tayabasBay",
+      "viewport": [
+        1440,
+        900
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 524,
+          "y": 310
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 546,
+          "y": 316
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 581,
+          "y": 313
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 531,
+          "y": 319
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 597,
+          "y": 323
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 525,
+          "y": 161
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 906,
+          "y": 514
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 808,
+          "y": 306
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "file": "before-overview-1920x1080.png",
+      "scene": "overview",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1178,
+          "y": 421
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1263,
+          "y": 528
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1280,
+          "y": 433
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1167,
+          "y": 486
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1230,
+          "y": 473
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1338,
+          "y": 232
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1123,
+          "y": 780
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1479,
+          "y": 468
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "file": "before-banahaw-1920x1080.png",
+      "scene": "banahaw",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 10229,
+          "y": -6381
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 5898,
+          "y": -4231
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 3300,
+          "y": -2852
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 3685,
+          "y": -1500
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 1857,
+          "y": -492
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 1207,
+          "y": 259
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 1317,
+          "y": 270
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": -24644,
+          "y": -10341
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "file": "before-overview-390x844.png",
+      "scene": "overview",
+      "viewport": [
+        390,
+        844
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 142,
+          "y": 477
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 272,
+          "y": 563
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 204,
+          "y": 445
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 163,
+          "y": 544
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 225,
+          "y": 511
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 211,
+          "y": 375
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 243,
+          "y": 648
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 302,
+          "y": 493
+        }
+      ],
+      "overlaps": []
+    },
+    {
+      "file": "before-banahaw-390x844.png",
+      "scene": "banahaw",
+      "viewport": [
+        390,
+        844
+      ],
+      "pins": [
+        {
+          "h": 44,
+          "id": "journey-pin-church",
+          "label": "1. Saint Francis of Assisi Parish",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": -21,
+          "y": 1310
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-plaza",
+          "label": "2. Town plaza & Glorietta",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 132,
+          "y": 1431
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-enriquez",
+          "label": "3. Enriquez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 433,
+          "y": 1490
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-municipio",
+          "label": "4. Old municipal hall",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": -161,
+          "y": 2187
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-gala",
+          "label": "5. Gala-Rodriguez House",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": -1286,
+          "y": -4319
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-banahaw",
+          "label": "6. Mount Banahaw",
+          "opacity": "1",
+          "visible": true,
+          "w": 44,
+          "x": 197,
+          "y": 456
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-castanas",
+          "label": "7. Casta\u00f1as & Tayabas Bay",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 80,
+          "y": 377
+        },
+        {
+          "h": 44,
+          "id": "journey-pin-market",
+          "label": "8. Public market & Maharlika",
+          "opacity": "0",
+          "visible": false,
+          "w": 44,
+          "x": 1707,
+          "y": 1121
+        }
+      ],
+      "overlaps": []
+    }
+  ]
+}

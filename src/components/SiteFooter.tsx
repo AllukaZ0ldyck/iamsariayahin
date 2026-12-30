@@ -12,26 +12,33 @@ const citations = [
     label: "Quezon provincial hotlines",
     href: "https://quezon.gov.ph/eservices/",
   },
+  { label: "Sariaya PIO on Facebook", href: "https://www.facebook.com/SariayaPIO" },
+  { label: "Visit Sariaya on Facebook", href: "https://www.facebook.com/VisitSariaya" },
+  { label: "Instagram @visitsariaya", href: "https://www.instagram.com/visitsariaya/" },
 ];
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto border-t border-coconut/10 bg-banahaw text-parchment">
+    <footer className="mt-auto border-t border-hairline bg-ink text-white">
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-[1.4fr_1fr]">
         <div>
-          <p className="font-serif text-2xl">Project Kastanyas</p>
-          <p className="mt-2 max-w-md text-sm text-parchment/85">
-            A community &amp; heritage companion for the Municipality of
-            Sariaya, Quezon—named for Barangay Castañas, where the town&apos;s
-            documented Christian settlement began on Tayabas Bay.
+          <p className="font-mono-metric text-[10px] tracking-[0.2em] text-white/50">
+            SARIAYA · QUEZON
           </p>
-          <p className="mt-4 text-xs text-parchment/70">
-            Figures current as checked November 2026. Uncertain contacts and
-            fares are labeled on each page.
+          <p className="mt-2 text-2xl font-semibold">iamSariayahin</p>
+          <p className="mt-2 max-w-md text-sm text-white/80">
+            A community and heritage companion for the Municipality of Sariaya,
+            Quezon—from Barangay Castañas on Tayabas Bay to the foothills of
+            Mount Banahaw.
+          </p>
+          <p className="mt-4 text-xs text-white/60">
+            Figures checked through December 2026, including 2025 election
+            results and 2026 LGU, university, and news reports. Uncertain
+            contacts and fares are labeled on each page.
           </p>
         </div>
         <div>
-          <p className="text-sm font-semibold uppercase tracking-wider text-parchment/70">
+          <p className="text-sm font-semibold tracking-wider text-white/60 uppercase">
             Primary sources
           </p>
           <ul className="mt-3 space-y-2 text-sm">
@@ -41,7 +48,7 @@ export function SiteFooter() {
                   href={c.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="underline decoration-parchment/40 underline-offset-2 hover:decoration-parchment"
+                  className="underline decoration-white/30 underline-offset-2 hover:decoration-white"
                 >
                   {c.label}
                 </a>
@@ -50,13 +57,28 @@ export function SiteFooter() {
           </ul>
           <div className="mt-6 flex flex-wrap gap-3 text-sm">
             <Link href="/heritage" className="hover:underline">
-              Heritage Map
+              Heritage
+            </Link>
+            <Link href="/history" className="hover:underline">
+              History
+            </Link>
+            <Link href="/barangays" className="hover:underline">
+              Barangays
+            </Link>
+            <Link href="/explore" className="hover:underline">
+              Visit
             </Link>
             <Link href="/community" className="hover:underline">
-              Emergency Hub
+              Community
+            </Link>
+            <Link href="/legislation" className="hover:underline">
+              Legislation
             </Link>
             <Link href="/culture" className="hover:underline">
               Agawan
+            </Link>
+            <Link href="/discover" className="hover:underline">
+              Discover
             </Link>
           </div>
         </div>

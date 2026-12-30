@@ -4,6 +4,7 @@ import type {
   FestivalTradition,
   Source,
 } from "@/types/content";
+import { galleryPhoto } from "@/data/gallery";
 
 const festivalSources: Source[] = [
   {
@@ -17,6 +18,22 @@ const festivalSources: Source[] = [
   {
     label: "URC – Agawan Festival 2024",
     url: "https://www.urcflour.com/stories/whatsnew/urc-supports-agawan-festival-2024-20240509-lfrm2",
+  },
+  {
+    label: "Inquirer – Agawan 2026 activities trimmed",
+    url: "https://newsinfo.inquirer.net/2218292/sariaya-quezon-trims-agawan-festival-activities-amid-energy-crisis",
+  },
+  {
+    label: "Sentinel Times – Araw ng Magsasaka 2026",
+    url: "https://www.sentineltimes.net/2026/05/sariaya-pledges-continued-support-for.html",
+  },
+  {
+    label: "Sentinel Times – Valse de Sariaya",
+    url: "https://www.sentineltimes.net/2026/03/sariaya-launches-valse-de-sariaya-marks.html",
+  },
+  {
+    label: "Municipality of Sariaya – Town Fiesta 2026 fashion show",
+    url: "https://www.sariaya.gov.ph/2026/09/23/cultural-fashion-show-sariaya-town-fiesta-2026/",
   },
 ];
 
@@ -41,6 +58,14 @@ export const agawanOverview = {
     "Street dancing competitions",
     "Pinagong-eating contests (recent program piece highlighted in 2024 partnership coverage)",
     "Agawan sa Bagakay scramble",
+    "Araw ng Magsasaka (13 May 2026) at Sariaya Municipal Park, with farm aid and Palarong Lahi",
+    "URC Flour Sugod Bakery partnership for Agawan 2026",
+  ],
+  yearNotes: [
+    {
+      year: 2026,
+      text: "The festival pushed through, but the house-decoration competition was cancelled. PIO asked residents to keep simple harvest decorations. Mayor Marivic Gayeta had also suspended sports tournaments from 6 April 2026 during the energy emergency.",
+    },
   ],
   sources: festivalSources,
 };
@@ -74,6 +99,15 @@ export const agawanTraditions: FestivalTradition[] = [
 
 export const calendarEvents: CalendarEvent[] = [
   {
+    id: "valse-de-sariaya",
+    name: "Valse de Sariaya workshop",
+    month: 3,
+    recurring: false,
+    summary:
+      "In March 2026 the municipal government launched Valse de Sariaya, described as the town’s first locally developed folk dance rooted in local history. Dr. Ruben de Gracia and Joe Anthony Basco led the work with Hiyas Kalilayan Cultural Group and students from public and private schools.",
+    location: "Sariaya schools and cultural workshops",
+  },
+  {
     id: "holy-week",
     name: "Holy Week & Pabasa",
     month: 3,
@@ -103,13 +137,32 @@ export const calendarEvents: CalendarEvent[] = [
     location: "Poblacion & St. Francis of Assisi Parish",
   },
   {
+    id: "fiesta-2026-fashion",
+    name: "Town Fiesta cultural fashion & buli-niyog wear",
+    month: 9,
+    recurring: false,
+    summary:
+      "Sariaya Town Fiesta 2026 included a Cultural Fashion Show on 10 September and a Kasuotang Yari sa Buli at Niyog competition on 13 September, both at Sariaya Sports Complex.",
+    location: "Sariaya Sports Complex",
+  },
+  {
     id: "belenismo",
     name: "Belenismo / Belen Festival",
     month: 12,
     recurring: true,
     summary:
-      "December nativity-scene competition at Sariaya Plaza Park. Entries must use natural materials—especially coconut-tree products—showcasing the town’s copra identity in Christmas form.",
+      "December nativity-scene competition at Sariaya Plaza Park. Entries must use natural materials—especially coconut-tree products—showcasing the town’s copra identity in Christmas form. Displays have stayed up into early January in past years; night viewing is the usual recommendation.",
     location: "Sariaya Plaza Park",
+  },
+  {
+    id: "christmas-switch-on",
+    name: "Christmas switch-on, Parol Festival & bazaar",
+    month: 11,
+    day: 24,
+    recurring: false,
+    summary:
+      "The 2026 Christmas switch-on, Parol Festival, and Christmas bazaar were scheduled for 24 November 2026 at 5:00 PM at the New Municipal Complex.",
+    location: "New Municipal Complex, Sampaloc 2",
   },
 ];
 
@@ -121,6 +174,7 @@ export const delicacies: Delicacy[] = [
       "Turtle-shaped sweet bread (pagong = turtle), dense and slightly salty-sweet, traditionally associated with wood-fired baking and carabao’s or coconut milk. Locals dip it in black coffee as a creamer stand-in. A signature pasalubong of Sariaya.",
     whereToFind:
       "Sariaya Bread House (Maharlika Highway corner Rizal Street, beside the Natalio Enriquez House)—bakery since 1982, roughly 4 AM–5 PM. Also sold at neighborhood panaderias near the public market.",
+    image: galleryPhoto("pinagong") ?? undefined,
     sources: [
       {
         label: "Wikivoyage – Sariaya",
@@ -181,10 +235,25 @@ export const delicacies: Delicacy[] = [
     whereToFind:
       "Local distillers and selected stores; ask residents for reputable sources. Not for minors.",
     note: "Adults only. Drink responsibly.",
+    image: galleryPhoto("lambanog") ?? undefined,
     sources: [
       {
         label: "UP foodways research – Lambanog",
         url: "https://www.slideshare.net/slideshow/foodways-of-sariaya/4572832",
+      },
+    ],
+  },
+  {
+    id: "broas",
+    name: "Broas",
+    summary:
+      "Light, meringue-like cookies sold as pasalubong, often packed in large metal cans beside pinagong.",
+    whereToFind:
+      "Sariaya Bread House on Maharlika Highway corner Rizal Street, beside the Natalio Enriquez House.",
+    sources: [
+      {
+        label: "Wikivoyage – Sariaya Bread House",
+        url: "https://en.wikivoyage.org/wiki/Sariaya",
       },
     ],
   },

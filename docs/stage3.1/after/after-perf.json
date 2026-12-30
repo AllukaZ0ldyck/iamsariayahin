@@ -1,0 +1,137 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "scene": "Town overview",
+    "fps": {
+      "fps": 60.40938592084863,
+      "frames": 121,
+      "ms": 2003.0000000089422
+    },
+    "perf": {
+      "calls": 204,
+      "frame": 674,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1702151
+    },
+    "memory": {
+      "totalJSHeapSize": 94499359,
+      "usedJSHeapSize": 60342791
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "layout": {
+      "byCategory": {
+        "commercial": 119,
+        "institutional": 56,
+        "residential": 718
+      },
+      "derivedBuildings": 380,
+      "osmBuildings": 513,
+      "osmByBarangay": {
+        "Barangay 1": 6,
+        "Barangay 2": 130,
+        "Barangay 3": 80,
+        "Barangay 4": 139,
+        "Barangay 5": 12,
+        "Barangay 6": 21,
+        "fringe": 125
+      },
+      "skippedLandmarks": 11,
+      "skippedOutside": 39,
+      "streets": 283
+    }
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "scene": "Poblacion",
+    "fps": {
+      "fps": 60.14813341922867,
+      "frames": 121,
+      "ms": 2011.7000000089392
+    },
+    "perf": {
+      "calls": 101,
+      "frame": 1028,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1699121
+    },
+    "memory": {
+      "totalJSHeapSize": 96077742,
+      "usedJSHeapSize": 73240362
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "layout": {
+      "byCategory": {
+        "commercial": 119,
+        "institutional": 56,
+        "residential": 718
+      },
+      "derivedBuildings": 380,
+      "osmBuildings": 513,
+      "osmByBarangay": {
+        "Barangay 1": 6,
+        "Barangay 2": 130,
+        "Barangay 3": 80,
+        "Barangay 4": 139,
+        "Barangay 5": 12,
+        "Barangay 6": 21,
+        "fringe": 125
+      },
+      "skippedLandmarks": 11,
+      "skippedOutside": 39,
+      "streets": 283
+    }
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "scene": "Town overview",
+    "fps": {
+      "fps": 60.50686901741788,
+      "frames": 122,
+      "ms": 2016.3000000029806
+    },
+    "perf": {
+      "calls": 172,
+      "frame": 672,
+      "geometries": 172,
+      "textures": 11,
+      "triangles": 460602
+    },
+    "memory": {
+      "totalJSHeapSize": 80153466,
+      "usedJSHeapSize": 44916826
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "layout": {
+      "byCategory": {
+        "commercial": 105,
+        "institutional": 55,
+        "residential": 485
+      },
+      "derivedBuildings": 150,
+      "osmBuildings": 495,
+      "osmByBarangay": {
+        "Barangay 1": 6,
+        "Barangay 2": 126,
+        "Barangay 3": 80,
+        "Barangay 4": 133,
+        "Barangay 5": 12,
+        "Barangay 6": 20,
+        "fringe": 118
+      },
+      "skippedLandmarks": 11,
+      "skippedOutside": 37,
+      "streets": 283
+    }
+  }
+]

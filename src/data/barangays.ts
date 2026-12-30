@@ -1,6 +1,25 @@
 import type { Barangay, BarangayZone, Source } from "@/types/content";
+import factsJson from "@/data/barangayFacts.json";
 import { churchCenter } from "@/data/heritage";
 import { haversineKm, formatKm } from "@/lib/geo";
+
+const facts = factsJson as Record<
+  string,
+  Omit<
+    Barangay,
+    | "slug"
+    | "name"
+    | "zone"
+    | "classification"
+    | "landAreaHa"
+    | "population2020"
+    | "livelihood"
+    | "landmarks"
+    | "coastal"
+    | "notes"
+    | "sources"
+  >
+>;
 
 const wikiSource: Source = {
   label: "Wikipedia – Sariaya (barangay table)",
@@ -15,53 +34,6 @@ const municipalSource: Source = {
 const philAtlasSource: Source = {
   label: "PhilAtlas – Sariaya",
   url: "https://www.philatlas.com/luzon/r04a/quezon/sariaya.html",
-};
-
-/** Approximate centroids for crow-flies distance from the church. */
-const centroids: Record<string, { lat: number; lng: number }> = {
-  "barangay-1": { lat: 13.9638, lng: 121.5232 },
-  "barangay-2": { lat: 13.9642, lng: 121.5245 },
-  "barangay-3": { lat: 13.9628, lng: 121.5228 },
-  "barangay-4": { lat: 13.9645, lng: 121.5255 },
-  "barangay-5": { lat: 13.9622, lng: 121.5248 },
-  "barangay-6": { lat: 13.9632, lng: 121.5222 },
-  antipolo: { lat: 13.98, lng: 121.5 },
-  balubal: { lat: 13.97, lng: 121.51 },
-  "bignay-1": { lat: 13.85, lng: 121.48 },
-  "bignay-2": { lat: 13.845, lng: 121.475 },
-  bucal: { lat: 13.95, lng: 121.49 },
-  canda: { lat: 13.955, lng: 121.5 },
-  castanas: { lat: 13.86, lng: 121.46 },
-  "concepcion-1": { lat: 13.99, lng: 121.52 },
-  "concepcion-banahaw": { lat: 14.02, lng: 121.5 },
-  "concepcion-palasan": { lat: 13.985, lng: 121.51 },
-  "concepcion-pinagbakuran": { lat: 13.995, lng: 121.505 },
-  gibanga: { lat: 13.945, lng: 121.515 },
-  "guisguis-san-roque": { lat: 13.855, lng: 121.49 },
-  "guisguis-talon": { lat: 13.85, lng: 121.495 },
-  "janagdong-1": { lat: 13.96, lng: 121.5 },
-  "janagdong-2": { lat: 13.958, lng: 121.495 },
-  limbon: { lat: 13.94, lng: 121.505 },
-  "lutucan-1": { lat: 13.97, lng: 121.54 },
-  "lutucan-bata": { lat: 13.968, lng: 121.535 },
-  "lutucan-malabag": { lat: 13.972, lng: 121.538 },
-  "mamala-1": { lat: 13.99, lng: 121.49 },
-  "mamala-2": { lat: 13.985, lng: 121.495 },
-  "manggalang-1": { lat: 13.93, lng: 121.48 },
-  "manggalang-bantilan": { lat: 13.925, lng: 121.475 },
-  "manggalang-kiling": { lat: 13.88, lng: 121.47 },
-  "manggalang-tulo-tulo": { lat: 13.92, lng: 121.485 },
-  montecillo: { lat: 13.975, lng: 121.505 },
-  morong: { lat: 13.965, lng: 121.49 },
-  pili: { lat: 13.95, lng: 121.52 },
-  "sampaloc-1": { lat: 14.0, lng: 121.515 },
-  "sampaloc-2": { lat: 13.995, lng: 121.52 },
-  "sampaloc-bogon": { lat: 14.03, lng: 121.505 },
-  "sampaloc-santo-cristo": { lat: 13.99, lng: 121.53 },
-  "talaan-aplaya": { lat: 13.86, lng: 121.5 },
-  "talaan-pantoc": { lat: 13.88, lng: 121.505 },
-  "tumbaga-1": { lat: 13.955, lng: 121.51 },
-  "tumbaga-2": { lat: 13.952, lng: 121.508 },
 };
 
 const coastalSlugs = new Set([
@@ -126,6 +98,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 490.6,
     population2020: 1888,
+    landmarks: ["LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "balubal",
@@ -141,7 +114,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 630.8,
     population2020: 6105,
-    landmarks: ["Coastal resort strip (Tayabas Bay)"],
+    landmarks: ["Coastal resort strip (Tayabas Bay)", "LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "bignay-2",
@@ -149,7 +122,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 728.9,
     population2020: 3857,
-    landmarks: ["Monte Vista Beach Resort", "Villa del Prado Resort"],
+    landmarks: ["Monte Vista Beach Resort", "Villa del Prado Resort", "LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "bucal",
@@ -171,7 +144,10 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 876.1,
     population2020: 7120,
-    landmarks: ["Historic first Christian settlement on Tayabas Bay"],
+    landmarks: [
+      "Historic first Christian settlement on Tayabas Bay",
+      "LGU ambulance unit blessed 21 December 2026",
+    ],
     notes:
       "Documented as the seaside Tagalog settlement where Augustinian and later Franciscan missions began.",
   },
@@ -188,7 +164,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 1345.0,
     population2020: 3411,
-    landmarks: ["Mount Banahaw foothills"],
+    landmarks: ["Mount Banahaw foothills", "LGU ambulance unit blessed 21 December 2026"],
     notes:
       "Among the highest barangays; municipal descriptions cite elevations approaching 1,200 m in this zone.",
   },
@@ -205,6 +181,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 714.9,
     population2020: 3050,
+    landmarks: ["LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "gibanga",
@@ -212,6 +189,10 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 546.7,
     population2020: 3752,
+    landmarks: [
+      "ACE Medical Center – Sariaya",
+      "LGU ambulance unit blessed 21 December 2026",
+    ],
   },
   {
     slug: "guisguis-san-roque",
@@ -219,7 +200,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 448.54,
     population2020: 2645,
-    landmarks: ["Coastal barangay along Tayabas Bay"],
+    landmarks: ["Coastal barangay along Tayabas Bay", "LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "guisguis-talon",
@@ -227,7 +208,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 530.65,
     population2020: 4376,
-    landmarks: ["Paraiso Beach Resort", "Dalampasigan Beach Resort"],
+    landmarks: ["Paraiso Beach Resort", "Dalampasigan Beach Resort", "LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "janagdong-1",
@@ -277,6 +258,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 441.07,
     population2020: 3187,
+    landmarks: ["LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "mamala-2",
@@ -306,7 +288,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 616.85,
     population2020: 3125,
-    landmarks: ["Listed among the municipal coastal barangays"],
+    landmarks: ["Listed among the municipal coastal barangays", "LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "manggalang-tulo-tulo",
@@ -335,6 +317,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 448.54,
     population2020: 4196,
+    landmarks: ["LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "barangay-1",
@@ -390,6 +373,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 1037.26,
     population2020: 2603,
+    landmarks: ["LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "sampaloc-2",
@@ -397,7 +381,10 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 1023.24,
     population2020: 6862,
-    landmarks: ["Area of the newer municipal hall complex"],
+    landmarks: [
+      "Area of the newer municipal hall complex",
+      "Sariaya Agri-Trading Center tiangge (opened July 2026)",
+    ],
   },
   {
     slug: "sampaloc-bogon",
@@ -405,8 +392,9 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 1675.03,
     population2020: 1255,
-    landmarks: ["Largest barangay by land area; Banahaw foothills"],
-    notes: "Least populous barangay in several census snapshots.",
+    landmarks: ["Largest barangay by land area; Banahaw foothills", "LGU ambulance unit blessed 21 December 2026"],
+    notes:
+      "Largest barangay on the municipal land-area table. Wikipedia’s topography places part of the town’s 1,200 m high ground here, shared with Concepcion Banahaw.",
   },
   {
     slug: "sampaloc-santo-cristo",
@@ -422,7 +410,7 @@ const raw: RawBarangay[] = [
     classification: "Rural",
     landAreaHa: 553.67,
     population2020: 3011,
-    landmarks: ["CasadoR Beach Resort area", "Coastal access via Eco-Tourism Road"],
+    landmarks: ["CasadoR Beach Resort area", "Coastal access via Eco-Tourism Road", "LGU ambulance unit blessed 21 December 2026"],
   },
   {
     slug: "talaan-pantoc",
@@ -439,6 +427,7 @@ const raw: RawBarangay[] = [
     population2020: 4903,
     landmarks: [
       "Sentrong Pamilihan ng Produktong Agrikultura sa Quezon (bagsakan)",
+      "Tumbaga church ruins / Lumangbayan site",
     ],
     notes:
       "Associated with the historic Lumangbayan / Tumbaga town site destroyed in the 18th century disasters.",
@@ -466,6 +455,22 @@ export const zoneDisclaimer =
 
 export const barangays: Barangay[] = raw.map((item) => {
   const zone = zoneFor(item.slug, item.classification);
+  const profile = facts[item.slug];
+  if (!profile) {
+    throw new Error(`Missing barangay profile for ${item.slug}`);
+  }
+  const sources: Source[] = [
+    { label: `PhilAtlas – ${item.name}`, url: profile.philatlasUrl },
+    wikiSource,
+    municipalSource,
+    philAtlasSource,
+  ];
+  if (profile.places.some((place) => place.source === "OpenStreetMap")) {
+    sources.push({
+      label: "OpenStreetMap contributors",
+      url: "https://www.openstreetmap.org/copyright",
+    });
+  }
   return {
     slug: item.slug,
     name: item.name,
@@ -477,7 +482,8 @@ export const barangays: Barangay[] = raw.map((item) => {
     landmarks: item.landmarks ?? [],
     coastal: coastalSlugs.has(item.slug),
     notes: item.notes,
-    sources: [wikiSource, municipalSource, philAtlasSource],
+    sources,
+    ...profile,
   };
 });
 
@@ -486,13 +492,13 @@ export function getBarangay(slug: string) {
 }
 
 export function distanceFromTownProper(slug: string) {
-  const point = centroids[slug];
+  const point = facts[slug]?.coordinates;
   if (!point) return null;
   const km = haversineKm(churchCenter, point);
   return {
     km,
     label: formatKm(km),
-    note: "Straight-line (as the crow flies) from St. Francis of Assisi Parish Church — road distance is longer.",
+    note: "Straight-line from St. Francis of Assisi Parish Church to the PhilAtlas reference point. Road distance is longer.",
   };
 }
 

@@ -1,0 +1,20 @@
+{
+  "staticHome": {
+    "canvas": true,
+    "perf": {
+      "calls": 116,
+      "frame": 423,
+      "geometries": 86,
+      "textures": 12,
+      "triangles": 390502
+    },
+    "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community",
+    "webgl": true
+  },
+  "afterNav": {
+    "canvas": true,
+    "scene": "Town"
+  },
+  "pinCount": 8,
+  "pinCard": false
+}

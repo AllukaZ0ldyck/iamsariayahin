@@ -1,0 +1,238 @@
+{
+  "Town": [
+    {
+      "close": false,
+      "h": 44,
+      "id": "church",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 120,
+      "y": 455
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "plaza",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 250,
+      "y": 541
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "enriquez",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 182,
+      "y": 422
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "municipio",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 141,
+      "y": 522
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "gala",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 203,
+      "y": 489
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "banahaw",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 189,
+      "y": 353
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "castanas",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 221,
+      "y": 626
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "market",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 280,
+      "y": 471
+    }
+  ],
+  "Heritage": [
+    {
+      "close": false,
+      "h": 44,
+      "id": "church",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 42,
+      "y": 473
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "plaza",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 107,
+      "y": 498
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "enriquez",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 177,
+      "y": 498
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "municipio",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 56,
+      "y": 547
+    },
+    {
+      "close": false,
+      "h": 44,
+      "id": "gala",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 202,
+      "y": 591
+    }
+  ],
+  "Agawan": [
+    {
+      "close": false,
+      "h": 44,
+      "id": "church",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 40,
+      "y": 425
+    },
+    {
+      "close": true,
+      "h": 44,
+      "id": "plaza",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 173,
+      "y": 492
+    }
+  ],
+  "Banahaw": [
+    {
+      "close": false,
+      "h": 44,
+      "id": "banahaw",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 174,
+      "y": 449
+    }
+  ],
+  "Coast": [],
+  "Community": [
+    {
+      "close": false,
+      "h": 44,
+      "id": "market",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "vis": true,
+      "w": 44,
+      "x": 173,
+      "y": 511
+    }
+  ],
+  "headerAfterScroll": {
+    "headerBottom": -751,
+    "headerTop": -815,
+    "menuVisible": false,
+    "position": "absolute",
+    "scrollY": 815
+  },
+  "faresHeading": [
+    "Emergency contacts",
+    "Municipal government",
+    "Public officials",
+    "Tourism office",
+    "Hospitals and schools",
+    "Transportation and fares",
+    "Fare estimator",
+    "Local businesses",
+    "Community announcements",
+    "Share a photograph or local note",
+    "Continue from here"
+  ],
+  "itinerary": "Build your Sariaya day-trip\n\nPick a vibe to generate a timed itinerary. Pilgrimage plans stay respectful and do not script ritual.\n\nHeritage & Food\n\nAncestral houses, church, pinagong, and the market."
+}

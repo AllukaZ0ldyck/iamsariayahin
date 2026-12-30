@@ -1,0 +1,47 @@
+{
+  "staticHome": {
+    "canvas": true,
+    "chips": [
+      "Town",
+      "Heritage",
+      "Agawan",
+      "Banahaw",
+      "Coast",
+      "Community"
+    ],
+    "perf": {
+      "calls": 206,
+      "frame": 483,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1693128
+    },
+    "pins": 0,
+    "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community",
+    "webgl": true,
+    "pinCount": 7
+  },
+  "afterNav": {
+    "canvas": true,
+    "perf": {
+      "calls": 47,
+      "frame": 709,
+      "geometries": 178,
+      "textures": 13,
+      "triangles": 1687560
+    },
+    "scene": "Banahaw"
+  },
+  "pinCount": 7,
+  "routes": {
+    "/": 200,
+    "/heritage": 200,
+    "/history": 200,
+    "/barangays": 200,
+    "/culture": 200,
+    "/explore": 200,
+    "/community": 200,
+    "/legislation": 200,
+    "/discover": 200
+  }
+}

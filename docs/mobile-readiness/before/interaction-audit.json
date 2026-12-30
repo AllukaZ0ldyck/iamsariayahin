@@ -1,0 +1,354 @@
+{
+  "language": {
+    "doors": [
+      "Ways into Sariaya",
+      "Lakarin ang heritage zone",
+      "Simbahan, Art Deco na bahay, passport, at mapa ng yamang kultura.",
+      "Kumain at magpista"
+    ],
+    "h1": "Sariaya, from Banahaw to Tayabas Bay",
+    "htmlLang": "tl",
+    "langBtn": "EN"
+  },
+  "hotspot": {
+    "pressed": "true",
+    "title": "Saint Francis of Assisi Parish"
+  },
+  "Coast": "Where the town began, on black sand",
+  "Banahaw": "Sacred mountain, living watershed",
+  "Heritage": "Art Deco capital of Southern Luzon",
+  "Community": "Market, tiangge, and town services",
+  "Agawan": "Happy Pandemonium on the plaza",
+  "touchSwipeOnCanvas": {
+    "start": 0,
+    "end": 201,
+    "scrolled": true
+  },
+  "touchSwipeOnStory": {
+    "end": 105
+  },
+  "touchAction": {
+    "canvas": "auto",
+    "grab": "auto"
+  },
+  "menuItems": [
+    {
+      "h": 36,
+      "text": "Town",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Heritage",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "History",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Barangays",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Culture",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Explore",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Community",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Laws",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Discover",
+      "w": 332
+    },
+    {
+      "h": 36,
+      "text": "Plan a visit",
+      "w": 332
+    }
+  ],
+  "searchInputFont": {
+    "fontSize": "14px",
+    "h": 44
+  },
+  "formFonts": {
+    "/heritage": [
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "Search a house, street, or school\u2026",
+        "tag": "INPUT",
+        "type": null
+      }
+    ],
+    "/barangays": [
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "14px",
+        "h": 42,
+        "name": "Search a barangay, school, or landmark\u2026",
+        "tag": "INPUT",
+        "type": null
+      }
+    ],
+    "/legislation": [
+      {
+        "fontSize": "14px",
+        "h": 40,
+        "name": "Search number, title, hog, truck ban, Sampaloc\u2026",
+        "tag": "INPUT",
+        "type": null
+      }
+    ],
+    "/explore": [
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "14px",
+        "h": 13,
+        "name": "",
+        "tag": "INPUT",
+        "type": "checkbox"
+      }
+    ],
+    "/community": [
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      }
+    ],
+    "/discover": [
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "14px",
+        "h": 38,
+        "name": "",
+        "tag": "SELECT",
+        "type": null
+      },
+      {
+        "fontSize": "16px",
+        "h": 16,
+        "name": "Census year",
+        "tag": "INPUT",
+        "type": "range"
+      }
+    ]
+  },
+  "heritageDetail": {
+    "h1": "Saint Francis of Assisi Parish Church",
+    "overflow": 0,
+    "title": "Saint Francis of Assisi Parish Church \u00b7 iamSariayahin"
+  },
+  "heritageMarkers": {
+    "count": 6,
+    "size": [
+      26,
+      26
+    ]
+  },
+  "barangayPins": {
+    "count": 43,
+    "label": "Antipolo",
+    "size": [
+      18,
+      18
+    ]
+  },
+  "barangayPanel": "Antipolo",
+  "fareTable": [
+    {
+      "overflow": true,
+      "tableW": 401,
+      "wrapOverflowX": "auto",
+      "wrapW": 356
+    }
+  ],
+  "legislationDetail": {
+    "h1": "AN ORDINANCE APPROVING THE TRANSFER OF THE SEAT OF GOVERNMENT OF THE MUNICIPALITY OF SARIAYA, QUEZON TO THE NEW MUNICIPAL GOVERNMENT CENTER SITUATED IN BARANGAY",
+    "overflow": 0,
+    "title": "2025-01 \u00b7 AN ORDINANCE APPROVING THE TRANSFER OF THE SEAT OF GOVERNMENT OF THE MUNICIPALITY OF SARIAYA, QUEZON TO THE NEW MUNICIPAL GOVERNMENT CENTER SITUATED IN BARANGAY \u00b7 iamSariayahin"
+  },
+  "cultureMenu": [
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Town"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Heritage"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "History"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Barangays"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Culture"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Explore"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Community"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Laws"
+    },
+    {
+      "cls": "block rounded-xl px-3 py-2 text-sm text-coconut hover:bg-parchment-deep",
+      "current": null,
+      "text": "Discover"
+    },
+    {
+      "cls": "mt-1 block rounded-xl bg-terracotta px-3 py-2 text-sm font-semibold text-white",
+      "current": null,
+      "text": "Plan a visit"
+    }
+  ],
+  "home360pins": [
+    {
+      "bottom": 476,
+      "id": "journey-pin-church",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "y": 432
+    },
+    {
+      "bottom": 562,
+      "id": "journey-pin-plaza",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "y": 518
+    },
+    {
+      "bottom": 443,
+      "id": "journey-pin-enriquez",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "y": 399
+    },
+    {
+      "bottom": 543,
+      "id": "journey-pin-municipio",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "y": 499
+    },
+    {
+      "bottom": 508,
+      "id": "journey-pin-gala",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "y": 464
+    },
+    {
+      "bottom": 374,
+      "id": "journey-pin-banahaw",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": true,
+      "y": 330
+    },
+    {
+      "bottom": 634,
+      "id": "journey-pin-castanas",
+      "opacity": "1",
+      "overlapControls": true,
+      "overlapStory": false,
+      "y": 590
+    },
+    {
+      "bottom": 488,
+      "id": "journey-pin-market",
+      "opacity": "1",
+      "overlapControls": false,
+      "overlapStory": false,
+      "y": 444
+    }
+  ]
+}

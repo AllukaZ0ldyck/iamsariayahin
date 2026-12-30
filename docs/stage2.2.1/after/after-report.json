@@ -1,0 +1,29 @@
+{
+  "console": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "INFO",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools\" \"font-weight:bold\""
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "INFO",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"[HMR] connected\""
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "level": "WARNING",
+      "message": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js 760:27 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    }
+  ],
+  "shots": []
+}

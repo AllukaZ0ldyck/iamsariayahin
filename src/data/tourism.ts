@@ -14,7 +14,7 @@ export const resorts: Resort[] = [
     amenities: ["Beach access", "Pools", "Day tour & overnight options"],
     directions:
       "From Maharlika Highway, take the Quezon Eco-Tourism Road (Route 422) south toward Tayabas Bay; follow resort signs into Bignay 2.",
-    phone: "+63 963 637 1129",
+    phone: "+63 963 637 1129 / +63 918 460 4837 / +63 976 635 6877",
     note: "Part of the Monte Vista brand known from Pansol, Laguna. Black volcanic sand beaches.",
     sources: [
       {
@@ -31,7 +31,7 @@ export const resorts: Resort[] = [
     amenities: ["Beachfront", "Cottages / overnight stays"],
     directions:
       "Follow Eco-Tourism Road signs into Bignay; Villa del Prado is among the established Bignay resort cluster.",
-    phone: "+63 922 898 1899",
+    phone: "+63 922 898 1899 / (042) 525-6311",
     sources: [
       {
         label: "Wikivoyage – Sariaya",
@@ -115,6 +115,23 @@ export const resorts: Resort[] = [
     ],
   },
   {
+    id: "balai-sadyaya",
+    name: "Balai Sadyaya Resort",
+    barangay: "Balubal",
+    tags: ["day-tour", "overnight"],
+    amenities: ["Restaurant 9 AM–10 PM"],
+    directions:
+      "Kamagong Road, Balubal—an inland resort listing, not on the Tayabas Bay black-sand strip.",
+    phone: "+63 922 833 6367 / (042) 651-2359",
+    note: "Wikivoyage listing updated August 2026.",
+    sources: [
+      {
+        label: "Wikivoyage – Sariaya",
+        url: "https://en.wikivoyage.org/wiki/Sariaya",
+      },
+    ],
+  },
+  {
     id: "beachwood",
     name: "Beachwood Resort",
     barangay: "Coastal Sariaya (verify barangay on booking)",
@@ -193,41 +210,78 @@ export const itineraryTemplates: ItineraryTemplate[] = [
         title: "St. Francis of Assisi Church & Plaza",
         detail:
           "Start at the 1748 church and Rizal plaza. Note the Santo Cristo de Burgos shrine and the 1924 Glorietta.",
+        location: "General Luna Street, Poblacion",
+        href: "/heritage/saint-francis-of-assisi-parish-church",
+        hrefLabel: "Church profile",
+        links: [
+          { href: "/heritage/sariaya-glorietta", label: "Glorietta" },
+          { href: "/heritage/dr-jose-rizal-monument", label: "Rizal monument" },
+          { href: "/history#1748", label: "1748 church chronology" },
+        ],
       },
       {
         time: "9:00 AM",
         title: "Natalio Enriquez House viewpoint",
         detail:
           "View the 1931 Luna de San Pedro twin-turret mansion from the street. Interior visits depend on the owner.",
+        location: "General Luna Street corner Rizal Street",
+        href: "/heritage/gov-natalio-enriquez-house",
+        hrefLabel: "Enriquez House profile",
+        links: [
+          { href: "/history#2008", label: "2008 Heritage House markers" },
+        ],
       },
       {
         time: "9:30 AM",
         title: "Gala-Rodriguez House (by appointment)",
         detail:
           "Juan Nakpil’s 1935 Art Deco mansion—prearrange a guided tour before you go.",
+        location: "Bonifacio Street / Rizal and Bonifacio Streets",
+        href: "/heritage/gala-rodriguez-nhi-heritage-house",
+        hrefLabel: "Gala-Rodriguez profile",
       },
       {
         time: "11:00 AM",
         title: "Pinagong at Sariaya Bread House",
         detail:
           "Maharlika corner Rizal—dip turtle-shaped pinagong in coffee. Add broas for pasalubong.",
+        location: "Maharlika Highway corner Rizal Street, beside Enriquez House",
+        href: "/culture",
+        hrefLabel: "Delicacy notes",
+        links: [
+          {
+            href: "/heritage/gov-natalio-enriquez-house",
+            label: "Nearby Enriquez House",
+          },
+        ],
       },
       {
         time: "12:00 NN",
         title: "Public market lunch & stroll",
         detail:
           "Sample tamales or kakanin if available; walk past the Arellano Art Deco municipal hall.",
+        location: "Valderas / Rizal Street area, then Mabini Street",
+        href: "/heritage/municipio-de-sariaya",
+        hrefLabel: "Old municipal hall profile",
+        links: [{ href: "/community", label: "Market and town services" }],
       },
       {
         time: "2:00 PM",
         title: "Villa Sariaya / heritage corridor",
         detail:
           "If owners allow, visit Don Catalino Rodriguez’s bahay-na-bato; otherwise continue the street-level photo walk.",
+        location: "Daliz Street / Rizal corner Daliz corner Quezon Avenue",
+        href: "/heritage/don-catalino-rodriguez-house",
+        hrefLabel: "Villa Sariaya profile",
+        links: [{ href: "/heritage", label: "Walking-tour map" }],
       },
       {
         time: "4:00 PM",
         title: "Jeepney back via Lucena Grand Terminal",
         detail: "Catch a Lucena-bound jeep along Maharlika for Manila or provincial transfers.",
+        location: "Maharlika Highway, poblacion",
+        href: "/community#fares",
+        hrefLabel: "Fare notes",
       },
     ],
   },
@@ -241,33 +295,53 @@ export const itineraryTemplates: ItineraryTemplate[] = [
         time: "8:30 AM",
         title: "Quick church blessing & coffee",
         detail: "Short stop at the plaza corridor, then pinagong to go.",
+        location: "Poblacion heritage zone",
+        href: "/heritage/saint-francis-of-assisi-parish-church",
+        hrefLabel: "Church profile",
+        links: [{ href: "/culture", label: "Pinagong notes" }],
       },
       {
         time: "10:00 AM",
         title: "Drive or tricycle to Eco-Tourism Road",
         detail:
           "Leave Maharlika Highway for Route 422 toward Guisguis, Bignay, or Talaan Aplaya.",
+        location: "Maharlika Highway to Route 422",
+        href: "/explore#resorts",
+        hrefLabel: "Resort directory",
+        links: [
+          { href: "/barangays/guisguis-talon", label: "Guisguis Talon" },
+          { href: "/barangays/bignay-2", label: "Bignay 2" },
+          { href: "/barangays/talaan-aplaya", label: "Talaan Aplaya" },
+        ],
       },
       {
         time: "11:00 AM",
         title: "Day-tour resort check-in",
         detail:
           "Pick Monte Vista, Paraiso, Villa del Prado, CasadoR, or another listed resort. Expect black sand and cottage/pool tags.",
+        location: "Coastal barangays on Tayabas Bay",
+        href: "/explore#resorts",
+        hrefLabel: "Listed resorts",
       },
       {
         time: "12:30 PM",
         title: "Lunch by the bay",
         detail: "Resort restaurant or packed lunch—confirm kitchen hours when booking.",
+        location: "Tayabas Bay resort strip",
       },
       {
         time: "3:00 PM",
         title: "Swim, hammock, sunset prep",
         detail: "Tayabas Bay afternoons are for rest; bring reef-safe sunscreen and cash.",
+        location: "Tayabas Bay",
       },
       {
         time: "5:30 PM",
         title: "Return to highway",
         detail: "Allow buffer for Eco-Tourism Road traffic before catching a jeep or private ride north.",
+        location: "Eco-Tourism Road to Maharlika Highway",
+        href: "/community#fares",
+        hrefLabel: "Fare notes",
       },
     ],
   },
@@ -282,35 +356,55 @@ export const itineraryTemplates: ItineraryTemplate[] = [
         title: "Early Mass or quiet prayer at the church",
         detail:
           "Begin with the Santo Cristo de Burgos shrine. Dress modestly for any pilgrimage stop later.",
+        location: "Saint Francis of Assisi Parish Church, Poblacion",
+        href: "/heritage/saint-francis-of-assisi-parish-church",
+        hrefLabel: "Church profile",
       },
       {
         time: "8:00 AM",
         title: "Confirm permits & guide",
         detail:
           "Coordinate with LGU / protected-area contacts and a local guide. Do not enter closed sanctuary zones.",
+        location: "Poblacion / municipal contacts",
+        href: "/explore",
+        hrefLabel: "Banahaw visitor notes",
+        links: [{ href: "/community", label: "Tourism office contacts" }],
       },
       {
         time: "9:30 AM",
         title: "Foothill barangay approach",
         detail:
           "Travel toward Concepcion Banahaw or Sampaloc Bogon foothills only on allowed roads and with local advice.",
+        location: "Concepcion Banahaw or Sampaloc Bogon",
+        href: "/barangays/concepcion-banahaw",
+        hrefLabel: "Concepcion Banahaw profile",
+        links: [
+          { href: "/barangays/sampaloc-bogon", label: "Sampaloc Bogon" },
+        ],
       },
       {
         time: "11:00 AM",
         title: "Guided nature / viewpoint walk",
         detail:
           "Stay on permitted paths. This itinerary intentionally omits summit timings and GPS tracks.",
+        location: "Permitted Banahaw foothill paths",
+        href: "/explore",
+        hrefLabel: "Eco-guidelines",
       },
       {
         time: "1:00 PM",
         title: "Simple packed lunch",
         detail: "Pack out every scrap. Protect springs and forest litter.",
+        location: "Foothill stop, as advised by the guide",
       },
       {
         time: "3:00 PM",
         title: "Return to poblacion",
         detail:
           "Descend while daylight remains. Optional quiet thanksgiving stop at the church before departure.",
+        location: "Poblacion",
+        href: "/heritage/saint-francis-of-assisi-parish-church",
+        hrefLabel: "Church profile",
       },
     ],
   },

@@ -2,12 +2,17 @@ import type { Metadata } from "next";
 import { FadeIn } from "@/components/FadeIn";
 import { ResortDirectory } from "@/components/ResortDirectory";
 import { ItineraryBuilder } from "@/components/ItineraryBuilder";
+import { TourismZones } from "@/components/TourismZones";
+import { transportNotes } from "@/data/civic";
 import {
   banahawOverview,
   beachIntro,
   ecoGuidelines,
 } from "@/data/tourism";
 import { Leaf, ShieldAlert } from "lucide-react";
+import { InteractiveNotes } from "@/components/InteractiveNotes";
+import { RelatedLinks } from "@/components/internal/RelatedLinks";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Eco-Tourism & Beach Resorts",
@@ -17,10 +22,11 @@ export const metadata: Metadata = {
 
 export default function ExplorePage() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div className="editorial-page section-shell section-explore mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <FadeIn>
+        <div className="section-masthead">
         <p className="text-sm font-semibold tracking-[0.18em] text-terracotta uppercase">
-          Eco-Tourism &amp; Trip Planner
+          Tourism and travel guide
         </p>
         <h1 className="mt-2 font-serif text-4xl text-ink sm:text-5xl">
           Beaches, Banahaw &amp; day-trips
@@ -28,9 +34,45 @@ export default function ExplorePage() {
         <p className="mt-4 max-w-3xl text-base leading-relaxed text-coconut">
           {beachIntro.body}
         </p>
+        <p className="mt-4 flex flex-wrap gap-3 text-sm">
+          <Link href="/heritage" className="font-semibold text-terracotta hover:underline">
+            Heritage walk
+          </Link>
+          <Link href="/culture" className="font-semibold text-terracotta hover:underline">
+            Food and festivals
+          </Link>
+          <Link href="/community#fares" className="font-semibold text-terracotta hover:underline">
+            Fares
+          </Link>
+        </p>
+        </div>
       </FadeIn>
 
+      <section id="zones" className="mt-12">
+        <h2 className="font-serif text-3xl text-ink">Three tourism landscapes</h2>
+        <p className="mt-2 text-sm text-muted">
+          Local tourism language groups Sariaya as Kapatagan, Karagatan, and
+          Kabundukan—plains, sea, and mountain.
+        </p>
+        <div className="mt-6">
+          <TourismZones />
+        </div>
+      </section>
+
       <section className="mt-12">
+        <h2 className="font-serif text-3xl text-ink">Getting in and around</h2>
+        <div className="mt-4">
+          <InteractiveNotes
+            items={transportNotes.map((note, index) => ({
+              id: `transport-${index}`,
+              title: note.title,
+              body: note.body,
+            }))}
+          />
+        </div>
+      </section>
+
+      <section id="resorts" className="mt-12">
         <h2 className="font-serif text-3xl text-ink">Resort directory</h2>
         <p className="mt-2 text-sm text-muted">
           Contact numbers from public listings—confirm rates and availability
@@ -39,6 +81,11 @@ export default function ExplorePage() {
         <div className="mt-6">
           <ResortDirectory />
         </div>
+        <p className="mt-4 text-xs text-muted">
+          Resort cards stay typographic unless a licensed photograph names that
+          property. The Tayabas Bay shoreline picture is not reused as a stand-in
+          for each listing.
+        </p>
       </section>
 
       <section className="mt-16 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
@@ -99,7 +146,7 @@ export default function ExplorePage() {
         </aside>
       </section>
 
-      <section className="mt-16">
+      <section id="itinerary" className="mt-16">
         <h2 className="font-serif text-3xl text-ink">
           Build your Sariaya day-trip
         </h2>
@@ -111,6 +158,18 @@ export default function ExplorePage() {
           <ItineraryBuilder />
         </div>
       </section>
+
+      <RelatedLinks
+        title="Connect the visit"
+        links={[
+          { href: "/heritage", label: "Heritage walking tour", detail: "Poblacion" },
+          { href: "/culture", label: "Agawan and delicacies", detail: "Culture" },
+          { href: "/history", label: "Town chronology", detail: "History" },
+          { href: "/barangays", label: "Coastal and upland barangays", detail: "Atlas" },
+          { href: "/community#fares", label: "Jeepney and tricycle fares", detail: "Transport" },
+          { href: "/community", label: "Tourism office contacts", detail: "Community" },
+        ]}
+      />
     </div>
   );
 }

@@ -1,0 +1,52 @@
+{
+  "staticHome": {
+    "canvas": true,
+    "chips": [
+      "Town",
+      "Heritage",
+      "Agawan",
+      "Banahaw",
+      "Coast",
+      "Community"
+    ],
+    "perf": {
+      "calls": 203,
+      "frame": 132,
+      "geometries": 175,
+      "textures": 12,
+      "triangles": 1725465
+    },
+    "pinCount": 8,
+    "title": "iamSariayahin \u2014 Sariaya, Quezon Heritage & Community",
+    "webgl": true
+  },
+  "afterNav": {
+    "churchPin": true,
+    "perf": {
+      "calls": 100,
+      "frame": 242,
+      "geometries": 175,
+      "textures": 12,
+      "triangles": 1722435
+    },
+    "pinCount": 8,
+    "sceneChip": "Heritage"
+  },
+  "routes": {
+    "/": 200,
+    "/heritage.html": 200,
+    "/history.html": 200,
+    "/barangays.html": 200,
+    "/culture.html": 200,
+    "/explore.html": 200,
+    "/community.html": 200,
+    "/legislation.html": 200,
+    "/discover.html": 200
+  },
+  "console": [
+    {
+      "level": "WARNING",
+      "message": "http://127.0.0.1:4173/_next/static/chunks/1elwtrux30rzn.js 0:1326 \"THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.\""
+    }
+  ]
+}

@@ -1,0 +1,4490 @@
+{
+  "antipolo": {
+    "psgc": "0405645001",
+    "coordinates": {
+      "lat": 13.9163,
+      "lng": 121.5622
+    },
+    "elevationM": 32.4,
+    "population2015": 1866,
+    "populationChangePct": 1.18,
+    "annualGrowthPct": 0.25,
+    "populationSharePct": 1.17,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1266
+      },
+      {
+        "year": 1995,
+        "population": 1349
+      },
+      {
+        "year": 2000,
+        "population": 1581
+      },
+      {
+        "year": 2007,
+        "population": 1789
+      },
+      {
+        "year": 2010,
+        "population": 1744
+      },
+      {
+        "year": 2015,
+        "population": 1866
+      },
+      {
+        "year": 2020,
+        "population": 1888
+      }
+    ],
+    "households2015": 445,
+    "averageHouseholdSize2015": 4.19,
+    "households1990": 249,
+    "medianAge2015": 23.51,
+    "youthDependency2015": 52.52,
+    "oldAgeDependency2015": 6.83,
+    "areaRank": 27,
+    "populationRank": 36,
+    "densityPerKm2": 385,
+    "neighbors": [
+      {
+        "name": "Bucal",
+        "slug": "bucal"
+      },
+      {
+        "name": "Morong",
+        "slug": "morong"
+      },
+      {
+        "name": "Talaan Pantoc",
+        "slug": "talaan-pantoc"
+      },
+      {
+        "name": "Ilayang Talim, Lucena",
+        "slug": null
+      },
+      {
+        "name": "Ibabang Talim, Lucena",
+        "slug": null
+      },
+      {
+        "name": "Salinas, Lucena",
+        "slug": null
+      },
+      {
+        "name": "Ransohan, Lucena",
+        "slug": null
+      }
+    ],
+    "places": [
+      {
+        "name": "Antipolo Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Antipolo counted 1,888 people in the 2020 census, 1.17% of Sariaya. That was an increase of 1.18% from 1,866 in 2015, or 0.25% a year. PhilAtlas estimates a reference point at 32.4 m above sea level. In 2015 there were 445 households, about 4.19 people each, and the median age was 23.51. Households grew from 249 in 1990 to 445 in 2015. On the municipal land-area table it covers 490.6 hectares, 27th by area and 36th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/antipolo.html",
+    "image": null,
+    "gallery": []
+  },
+  "balubal": {
+    "psgc": "0405645002",
+    "coordinates": {
+      "lat": 13.9655,
+      "lng": 121.5348
+    },
+    "elevationM": 192.0,
+    "population2015": 5020,
+    "populationChangePct": 5.66,
+    "annualGrowthPct": 1.17,
+    "populationSharePct": 3.28,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2490
+      },
+      {
+        "year": 1995,
+        "population": 2769
+      },
+      {
+        "year": 2000,
+        "population": 3390
+      },
+      {
+        "year": 2007,
+        "population": 3987
+      },
+      {
+        "year": 2010,
+        "population": 4633
+      },
+      {
+        "year": 2015,
+        "population": 5020
+      },
+      {
+        "year": 2020,
+        "population": 5304
+      }
+    ],
+    "households2015": 1120,
+    "averageHouseholdSize2015": 4.48,
+    "households1990": 491,
+    "medianAge2015": 25.56,
+    "youthDependency2015": 49.16,
+    "oldAgeDependency2015": 7.92,
+    "areaRank": 19,
+    "populationRank": 9,
+    "densityPerKm2": 946,
+    "neighbors": [
+      {
+        "name": "Barangay 4 (Poblacion)",
+        "slug": "barangay-4"
+      },
+      {
+        "name": "Gibanga",
+        "slug": "gibanga"
+      },
+      {
+        "name": "Calumpang, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Barangay 3 (Poblacion)",
+        "slug": "barangay-3"
+      },
+      {
+        "name": "Mamala 1",
+        "slug": "mamala-1"
+      },
+      {
+        "name": "Mamala 2",
+        "slug": "mamala-2"
+      },
+      {
+        "name": "Gibanga, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      }
+    ],
+    "places": [
+      {
+        "name": "Balubal Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Balubal Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Balai Sadyaya Resort",
+        "kind": "Lodging",
+        "source": "Landmark notes on this site",
+        "note": "Listed along Kamagong Road in Balubal."
+      },
+      {
+        "name": "Forest House",
+        "kind": "Lodging",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Balubal counted 5,304 people in the 2020 census, 3.28% of Sariaya. That was an increase of 5.66% from 5,020 in 2015, or 1.17% a year. PhilAtlas estimates a reference point at 192.0 m above sea level. In 2015 there were 1,120 households, about 4.48 people each, and the median age was 25.56. Households grew from 491 in 1990 to 1,120 in 2015. On the municipal land-area table it covers 560.68 hectares, 19th by area and 9th by 2020 population. Balai Sadyaya is listed along Kamagong Road in this barangay.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/balubal.html",
+    "image": null,
+    "gallery": []
+  },
+  "barangay-1": {
+    "psgc": "0405645046",
+    "coordinates": {
+      "lat": 13.9626,
+      "lng": 121.5222
+    },
+    "elevationM": 199.5,
+    "population2015": 1806,
+    "populationChangePct": 3.38,
+    "annualGrowthPct": 0.7,
+    "populationSharePct": 1.15,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1230
+      },
+      {
+        "year": 1995,
+        "population": 1522
+      },
+      {
+        "year": 2000,
+        "population": 1700
+      },
+      {
+        "year": 2007,
+        "population": 2017
+      },
+      {
+        "year": 2010,
+        "population": 1544
+      },
+      {
+        "year": 2015,
+        "population": 1806
+      },
+      {
+        "year": 2020,
+        "population": 1867
+      }
+    ],
+    "households2015": 422,
+    "averageHouseholdSize2015": 4.28,
+    "households1990": 242,
+    "medianAge2015": 28.58,
+    "youthDependency2015": 38.51,
+    "oldAgeDependency2015": 9.77,
+    "areaRank": 40,
+    "populationRank": 37,
+    "densityPerKm2": 21965,
+    "neighbors": [
+      {
+        "name": "Barangay 5 (Poblacion)",
+        "slug": "barangay-5"
+      },
+      {
+        "name": "Barangay 2 (Poblacion)",
+        "slug": "barangay-2"
+      },
+      {
+        "name": "Barangay 6 (Poblacion)",
+        "slug": "barangay-6"
+      },
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      },
+      {
+        "name": "Tumbaga 1",
+        "slug": "tumbaga-1"
+      }
+    ],
+    "places": [
+      {
+        "name": "Poblacion 1 Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Greg Hospital–Sariaya",
+        "kind": "Health",
+        "source": "Wikipedia – Sariaya healthcare",
+        "note": "Wikipedia places Greg Hospital on General Luna Street, Barangay Poblacion 1."
+      }
+    ],
+    "summary": "Barangay 1 (Poblacion) counted 1,867 people in the 2020 census, 1.15% of Sariaya. That was an increase of 3.38% from 1,806 in 2015, or 0.70% a year. PhilAtlas estimates a reference point at 199.5 m above sea level. In 2015 there were 422 households, about 4.28 people each, and the median age was 28.58. Households grew from 242 in 1990 to 422 in 2015. On the municipal land-area table it covers 8.5 hectares, 40th by area and 37th by 2020 population. Wikipedia places Greg Hospital on General Luna Street in Poblacion 1. A 2013 photograph shows Greg Hospital, which Wikipedia places on General Luna Street in this barangay.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/barangay-1.html",
+    "image": {
+      "src": "/images/barangays/greg-hospital.jpg",
+      "alt": "Greg Hospital on General Luna Street in Sariaya",
+      "credit": "Ramon FVelasquez",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya,Quezonjf9733_23.JPG",
+      "scope": "place",
+      "caption": "Greg Hospital on General Luna Street. Wikipedia places the hospital in Barangay Poblacion 1."
+    },
+    "gallery": [
+      {
+        "src": "/images/barangays/agawan.jpg",
+        "alt": "Kiping and bagakay hanging for the Agawan Festival in Sariaya",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagakay_of_Agawan_Festival.jpeg",
+        "scope": "festival",
+        "caption": "Bagakay and kiping for the Agawan Festival, held in the poblacion every 15 May. The church dome is in the frame. Barangays from across town join the scramble."
+      }
+    ]
+  },
+  "barangay-2": {
+    "psgc": "0405645033",
+    "coordinates": {
+      "lat": 13.9645,
+      "lng": 121.5253
+    },
+    "elevationM": 209.9,
+    "population2015": 1380,
+    "populationChangePct": -12.61,
+    "annualGrowthPct": -2.8,
+    "populationSharePct": 0.75,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1926
+      },
+      {
+        "year": 1995,
+        "population": 1671
+      },
+      {
+        "year": 2000,
+        "population": 1699
+      },
+      {
+        "year": 2007,
+        "population": 1797
+      },
+      {
+        "year": 2010,
+        "population": 1347
+      },
+      {
+        "year": 2015,
+        "population": 1380
+      },
+      {
+        "year": 2020,
+        "population": 1206
+      }
+    ],
+    "households2015": 320,
+    "averageHouseholdSize2015": 4.25,
+    "households1990": 384,
+    "medianAge2015": 28.86,
+    "youthDependency2015": 38.41,
+    "oldAgeDependency2015": 13.91,
+    "areaRank": 39,
+    "populationRank": 41,
+    "densityPerKm2": 8317,
+    "neighbors": [
+      {
+        "name": "Barangay 5 (Poblacion)",
+        "slug": "barangay-5"
+      },
+      {
+        "name": "Barangay 1 (Poblacion)",
+        "slug": "barangay-1"
+      },
+      {
+        "name": "Barangay 6 (Poblacion)",
+        "slug": "barangay-6"
+      },
+      {
+        "name": "Barangay 3 (Poblacion)",
+        "slug": "barangay-3"
+      },
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Mamala 2",
+        "slug": "mamala-2"
+      }
+    ],
+    "places": [
+      {
+        "name": "Last Supper",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Natalio Enriquez House",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Poblacion 2 Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "St. Francis of Assisi Parish Multi-Purpose Building",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Colegio de Santo Cristo de Burgos",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Kwansim Language Center",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Saint Therese of the Child Jesus",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya Institute",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "St. Joseph Academy of Sariaya, Quezon",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya Bread House",
+        "kind": "Market",
+        "source": "Wikivoyage – Sariaya",
+        "note": "Maharlika Highway corner Rizal Street, beside the Natalio Enriquez house."
+      },
+      {
+        "name": "Police Community Precinct",
+        "kind": "Safety",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Parish of Saint Joseph",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Saint Francis of Assisi Parish Church",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "United Church of Christ of the Philippines",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Saint Francis of Assisi Devotional Park",
+        "kind": "Park",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Barangay 2 (Poblacion) counted 1,206 people in the 2020 census, 0.75% of Sariaya. That was a decrease of 12.61% from 1,380 in 2015, or -2.80% a year. PhilAtlas estimates a reference point at 209.9 m above sea level. In 2015 there were 320 households, about 4.25 people each, and the median age was 28.86. Households grew from 384 in 1990 to 320 in 2015. On the municipal land-area table it covers 14.5 hectares, 39th by area and 41st by 2020 population. Wikipedia places Saint Francis of Assisi Parish Church, shrine of Santo Cristo de Burgos, in Poblacion II. The church, the town plaza, and the Governor Natalio Enriquez house all fall inside this outline.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/barangay-2.html",
+    "image": {
+      "src": "/images/barangays/church.jpg",
+      "alt": "Saint Francis of Assisi Parish Church on the national road in Sariaya",
+      "credit": "Patrickroque01",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Francis_of_Assisi_Parish_Church_Sariaya_(National_Road,_Sariaya,_Quezon;_10-08-2022).jpg",
+      "scope": "place",
+      "caption": "The 1748 parish church. Wikipedia places it in Poblacion II."
+    },
+    "gallery": [
+      {
+        "src": "/images/barangays/glorietta.jpg",
+        "alt": "Sariaya Glorietta in the town plaza",
+        "credit": "Joelaldor",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:03_Sariaya_Glorietta.JPG",
+        "scope": "place",
+        "caption": "Glorietta in the town plaza, dated 1924 by the photographer. The plaza point falls inside the Barangay 2 outline."
+      },
+      {
+        "src": "/images/barangays/agawan.jpg",
+        "alt": "Kiping and bagakay hanging for the Agawan Festival in Sariaya",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagakay_of_Agawan_Festival.jpeg",
+        "scope": "festival",
+        "caption": "Bagakay and kiping for the Agawan Festival, held in the poblacion every 15 May. The church dome is in the frame. Barangays from across town join the scramble."
+      }
+    ]
+  },
+  "barangay-3": {
+    "psgc": "0405645034",
+    "coordinates": {
+      "lat": 13.9658,
+      "lng": 121.5281
+    },
+    "elevationM": 214.4,
+    "population2015": 1108,
+    "populationChangePct": 6.86,
+    "annualGrowthPct": 1.41,
+    "populationSharePct": 0.73,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1394
+      },
+      {
+        "year": 1995,
+        "population": 1248
+      },
+      {
+        "year": 2000,
+        "population": 1380
+      },
+      {
+        "year": 2007,
+        "population": 1480
+      },
+      {
+        "year": 2010,
+        "population": 1228
+      },
+      {
+        "year": 2015,
+        "population": 1108
+      },
+      {
+        "year": 2020,
+        "population": 1184
+      }
+    ],
+    "households2015": 266,
+    "averageHouseholdSize2015": 4.17,
+    "households1990": 252,
+    "medianAge2015": 27.59,
+    "youthDependency2015": 44.4,
+    "oldAgeDependency2015": 12.77,
+    "areaRank": 42,
+    "populationRank": 42,
+    "densityPerKm2": 16914,
+    "neighbors": [
+      {
+        "name": "Barangay 5 (Poblacion)",
+        "slug": "barangay-5"
+      },
+      {
+        "name": "Barangay 4 (Poblacion)",
+        "slug": "barangay-4"
+      },
+      {
+        "name": "Balubal",
+        "slug": "balubal"
+      },
+      {
+        "name": "Barangay 2 (Poblacion)",
+        "slug": "barangay-2"
+      },
+      {
+        "name": "Barangay 6 (Poblacion)",
+        "slug": "barangay-6"
+      },
+      {
+        "name": "Mamala 2",
+        "slug": "mamala-2"
+      }
+    ],
+    "places": [
+      {
+        "name": "Poblacion 3 Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "College of Science, Technology, and Communications",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Dog and Cat Bite Treatment Center",
+        "kind": "Health",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "MMC Laboratory",
+        "kind": "Health",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Pamilihang Bayan ng Sariaya",
+        "kind": "Market",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya New Fish Section Building",
+        "kind": "Market",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya Fire Station",
+        "kind": "Safety",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Ang Dating Daan - Sariaya",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Barangay 3 (Poblacion) counted 1,184 people in the 2020 census, 0.73% of Sariaya. That was an increase of 6.86% from 1,108 in 2015, or 1.41% a year. PhilAtlas estimates a reference point at 214.4 m above sea level. In 2015 there were 266 households, about 4.17 people each, and the median age was 27.59. Households grew from 252 in 1990 to 266 in 2015. On the municipal land-area table it covers 7.0 hectares, 42nd by area and 42nd by 2020 population. OpenStreetMap places the public market, Pamilihang Bayan ng Sariaya, and the municipal fire station inside this outline.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/barangay-3.html",
+    "image": null,
+    "gallery": [
+      {
+        "src": "/images/barangays/agawan.jpg",
+        "alt": "Kiping and bagakay hanging for the Agawan Festival in Sariaya",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagakay_of_Agawan_Festival.jpeg",
+        "scope": "festival",
+        "caption": "Bagakay and kiping for the Agawan Festival, held in the poblacion every 15 May. The church dome is in the frame. Barangays from across town join the scramble."
+      }
+    ]
+  },
+  "barangay-4": {
+    "psgc": "0405645035",
+    "coordinates": {
+      "lat": 13.9628,
+      "lng": 121.5289
+    },
+    "elevationM": 195.0,
+    "population2015": 3386,
+    "populationChangePct": 4.7,
+    "annualGrowthPct": 0.97,
+    "populationSharePct": 2.19,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2720
+      },
+      {
+        "year": 1995,
+        "population": 2814
+      },
+      {
+        "year": 2000,
+        "population": 3234
+      },
+      {
+        "year": 2007,
+        "population": 3361
+      },
+      {
+        "year": 2010,
+        "population": 3317
+      },
+      {
+        "year": 2015,
+        "population": 3386
+      },
+      {
+        "year": 2020,
+        "population": 3545
+      }
+    ],
+    "households2015": 667,
+    "averageHouseholdSize2015": 5.07,
+    "households1990": 544,
+    "medianAge2015": 25.79,
+    "youthDependency2015": 48.13,
+    "oldAgeDependency2015": 9.79,
+    "areaRank": 38,
+    "populationRank": 20,
+    "densityPerKm2": 21355,
+    "neighbors": [
+      {
+        "name": "Barangay 5 (Poblacion)",
+        "slug": "barangay-5"
+      },
+      {
+        "name": "Balubal",
+        "slug": "balubal"
+      },
+      {
+        "name": "Barangay 3 (Poblacion)",
+        "slug": "barangay-3"
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      }
+    ],
+    "places": [
+      {
+        "name": "CSTC Complex",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Poblacion 4 Multipurpose Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sanggunian Kabataan Poblacion 4",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya BHW Multi-purpose Bldg",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya East District Office",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Urban Poor",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Colegio de Santo Cristo de Burgos",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Holy Spirit Learning Center",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Jose Rizal Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Manuel L. Quezon Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya Conservative Baptist Christian School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya East Central Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Poblacion 4 Health Center",
+        "kind": "Health",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya RHU Birthing Home",
+        "kind": "Health",
+        "source": "OpenStreetMap",
+        "note": "The place name points here. The mapped coordinate falls inside the Balubal outline. Atlas boundaries are a guide, not a surveyed lot line."
+      },
+      {
+        "name": "Sariaya Rural Health Unit",
+        "kind": "Health",
+        "source": "DOH Calabarzon RHU list",
+        "note": "Marichi Subdivision, Barangay 4."
+      },
+      {
+        "name": "Jesus the Anointed One Church",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Kingdom Hall of Jehovah's Witnesses",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya Bethel Temple",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "The Potter's House",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Barangay 4 (Poblacion) counted 3,545 people in the 2020 census, 2.19% of Sariaya. That was an increase of 4.70% from 3,386 in 2015, or 0.97% a year. PhilAtlas estimates a reference point at 195.0 m above sea level. In 2015 there were 667 households, about 5.07 people each, and the median age was 25.79. Households grew from 544 in 1990 to 667 in 2015. On the municipal land-area table it covers 16.6 hectares, 38th by area and 20th by 2020 population. The Department of Health Calabarzon list places the Sariaya Rural Health Unit in Marichi Subdivision, Barangay 4.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/barangay-4.html",
+    "image": null,
+    "gallery": [
+      {
+        "src": "/images/barangays/agawan.jpg",
+        "alt": "Kiping and bagakay hanging for the Agawan Festival in Sariaya",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagakay_of_Agawan_Festival.jpeg",
+        "scope": "festival",
+        "caption": "Bagakay and kiping for the Agawan Festival, held in the poblacion every 15 May. The church dome is in the frame. Barangays from across town join the scramble."
+      }
+    ]
+  },
+  "barangay-5": {
+    "psgc": "0405645036",
+    "coordinates": {
+      "lat": 13.9616,
+      "lng": 121.5258
+    },
+    "elevationM": 192.5,
+    "population2015": 1258,
+    "populationChangePct": -17.57,
+    "annualGrowthPct": -3.98,
+    "populationSharePct": 0.64,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1673
+      },
+      {
+        "year": 1995,
+        "population": 1533
+      },
+      {
+        "year": 2000,
+        "population": 1361
+      },
+      {
+        "year": 2007,
+        "population": 1251
+      },
+      {
+        "year": 2010,
+        "population": 1310
+      },
+      {
+        "year": 2015,
+        "population": 1258
+      },
+      {
+        "year": 2020,
+        "population": 1037
+      }
+    ],
+    "households2015": 281,
+    "averageHouseholdSize2015": 4.48,
+    "households1990": 323,
+    "medianAge2015": 31.7,
+    "youthDependency2015": 37.29,
+    "oldAgeDependency2015": 13.55,
+    "areaRank": 41,
+    "populationRank": 43,
+    "densityPerKm2": 13827,
+    "neighbors": [
+      {
+        "name": "Barangay 4 (Poblacion)",
+        "slug": "barangay-4"
+      },
+      {
+        "name": "Barangay 2 (Poblacion)",
+        "slug": "barangay-2"
+      },
+      {
+        "name": "Barangay 1 (Poblacion)",
+        "slug": "barangay-1"
+      },
+      {
+        "name": "Barangay 6 (Poblacion)",
+        "slug": "barangay-6"
+      },
+      {
+        "name": "Barangay 3 (Poblacion)",
+        "slug": "barangay-3"
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      }
+    ],
+    "places": [
+      {
+        "name": "Arguelles Ancestral House",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Don Catalino Rodriguez House (Villa Sariaya)",
+        "kind": "Heritage",
+        "source": "Heritage coordinates on this site",
+        "note": "The mapped point for Villa Sariaya falls inside the Barangay 5 outline."
+      },
+      {
+        "name": "Max Bernard Solis Library",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Poblacion 5 Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya Learning Centre for Development",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Barangay 5 (Poblacion) counted 1,037 people in the 2020 census, 0.64% of Sariaya. That was a decrease of 17.57% from 1,258 in 2015, or -3.98% a year. PhilAtlas estimates a reference point at 192.5 m above sea level. In 2015 there were 281 households, about 4.48 people each, and the median age was 31.7. Households grew from 323 in 1990 to 281 in 2015. On the municipal land-area table it covers 7.5 hectares, 41st by area and 43rd by 2020 population. The mapped point for Don Catalino Rodriguez’s house, Villa Sariaya, falls inside this outline.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/barangay-5.html",
+    "image": null,
+    "gallery": [
+      {
+        "src": "/images/barangays/agawan.jpg",
+        "alt": "Kiping and bagakay hanging for the Agawan Festival in Sariaya",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagakay_of_Agawan_Festival.jpeg",
+        "scope": "festival",
+        "caption": "Bagakay and kiping for the Agawan Festival, held in the poblacion every 15 May. The church dome is in the frame. Barangays from across town join the scramble."
+      }
+    ]
+  },
+  "barangay-6": {
+    "psgc": "0405645037",
+    "coordinates": {
+      "lat": 13.9606,
+      "lng": 121.5247
+    },
+    "elevationM": 187.2,
+    "population2015": 1200,
+    "populationChangePct": 0.58,
+    "annualGrowthPct": 0.12,
+    "populationSharePct": 0.75,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1176
+      },
+      {
+        "year": 1995,
+        "population": 1189
+      },
+      {
+        "year": 2000,
+        "population": 1135
+      },
+      {
+        "year": 2007,
+        "population": 1104
+      },
+      {
+        "year": 2010,
+        "population": 1294
+      },
+      {
+        "year": 2015,
+        "population": 1200
+      },
+      {
+        "year": 2020,
+        "population": 1207
+      }
+    ],
+    "households2015": 276,
+    "averageHouseholdSize2015": 4.35,
+    "households1990": 241,
+    "medianAge2015": 28.74,
+    "youthDependency2015": 32.13,
+    "oldAgeDependency2015": 12.8,
+    "areaRank": 43,
+    "populationRank": 40,
+    "densityPerKm2": 20117,
+    "neighbors": [
+      {
+        "name": "Barangay 5 (Poblacion)",
+        "slug": "barangay-5"
+      },
+      {
+        "name": "Barangay 2 (Poblacion)",
+        "slug": "barangay-2"
+      },
+      {
+        "name": "Barangay 1 (Poblacion)",
+        "slug": "barangay-1"
+      },
+      {
+        "name": "Barangay 3 (Poblacion)",
+        "slug": "barangay-3"
+      }
+    ],
+    "places": [
+      {
+        "name": "Gala-Rodriguez Ancestral House",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Gala-Rodriguez House",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Rizal Monument",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Roman Reynoso Ruins",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Poblacion 6 Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "SBH Reception Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sariaya Municipal Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Poblacion 6 Barangay Health Center",
+        "kind": "Health",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Soler",
+        "kind": "Health",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Soler General Hospital",
+        "kind": "Health",
+        "source": "Wikipedia – Sariaya healthcare",
+        "note": "Wikipedia places Soler General Hospital on Mabini Street, Barangay Poblacion 6."
+      },
+      {
+        "name": "Sariaya Police Station",
+        "kind": "Safety",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Barangay 6 (Poblacion) counted 1,207 people in the 2020 census, 0.75% of Sariaya. That was an increase of 0.58% from 1,200 in 2015, or 0.12% a year. PhilAtlas estimates a reference point at 187.2 m above sea level. In 2015 there were 276 households, about 4.35 people each, and the median age was 28.74. Households grew from 241 in 1990 to 276 in 2015. On the municipal land-area table it covers 6.0 hectares, 43rd by area and 40th by 2020 population. The municipal government publishes its address as the Municipal Building, Poblacion 6. The old Art Deco municipal hall and the Gala-Rodriguez house also fall inside this outline.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/barangay-6.html",
+    "image": null,
+    "gallery": [
+      {
+        "src": "/images/barangays/agawan.jpg",
+        "alt": "Kiping and bagakay hanging for the Agawan Festival in Sariaya",
+        "credit": "Wikimedia Commons contributor",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagakay_of_Agawan_Festival.jpeg",
+        "scope": "festival",
+        "caption": "Bagakay and kiping for the Agawan Festival, held in the poblacion every 15 May. The church dome is in the frame. Barangays from across town join the scramble."
+      }
+    ]
+  },
+  "bignay-1": {
+    "psgc": "0405645006",
+    "coordinates": {
+      "lat": 13.8639,
+      "lng": 121.4887
+    },
+    "elevationM": 16.1,
+    "population2015": 4954,
+    "populationChangePct": 23.23,
+    "annualGrowthPct": 4.5,
+    "populationSharePct": 3.77,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2853
+      },
+      {
+        "year": 1995,
+        "population": 3144
+      },
+      {
+        "year": 2000,
+        "population": 4064
+      },
+      {
+        "year": 2007,
+        "population": 3976
+      },
+      {
+        "year": 2010,
+        "population": 4501
+      },
+      {
+        "year": 2015,
+        "population": 4954
+      },
+      {
+        "year": 2020,
+        "population": 6105
+      }
+    ],
+    "households2015": 1133,
+    "averageHouseholdSize2015": 4.37,
+    "households1990": 539,
+    "medianAge2015": 23.3,
+    "youthDependency2015": 52.7,
+    "oldAgeDependency2015": 5.53,
+    "areaRank": 15,
+    "populationRank": 6,
+    "densityPerKm2": 968,
+    "neighbors": [
+      {
+        "name": "Guisguis Talon",
+        "slug": "guisguis-talon"
+      },
+      {
+        "name": "Montecillo",
+        "slug": "montecillo"
+      },
+      {
+        "name": "Bignay 2",
+        "slug": "bignay-2"
+      },
+      {
+        "name": "Lutucan Bata",
+        "slug": "lutucan-bata"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bignay I Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Bignay 1 counted 6,105 people in the 2020 census, 3.77% of Sariaya. That was an increase of 23.23% from 4,954 in 2015, or 4.50% a year. PhilAtlas estimates a reference point at 16.1 m above sea level. In 2015 there were 1,133 households, about 4.37 people each, and the median age was 23.3. Households grew from 539 in 1990 to 1,133 in 2015. On the municipal land-area table it covers 630.8 hectares, 15th by area and 6th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/bignay-1.html",
+    "image": {
+      "src": "/images/barangays/sariaya-beach.jpg",
+      "alt": "Tayabas Bay beach in Sariaya, shown with Bignay 1 because the file does not name a barangay",
+      "credit": "Wikimedia Commons contributor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya_Beach.jpeg",
+      "scope": "coast",
+      "caption": "Tayabas Bay in Sariaya. The Commons file does not name the barangay, so this is a coast photograph, not a confirmed view of this barangay."
+    },
+    "gallery": []
+  },
+  "bignay-2": {
+    "psgc": "0405645007",
+    "coordinates": {
+      "lat": 13.8433,
+      "lng": 121.4669
+    },
+    "elevationM": 11.8,
+    "population2015": 3525,
+    "populationChangePct": 9.42,
+    "annualGrowthPct": 1.91,
+    "populationSharePct": 2.38,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2225
+      },
+      {
+        "year": 1995,
+        "population": 2685
+      },
+      {
+        "year": 2000,
+        "population": 2978
+      },
+      {
+        "year": 2007,
+        "population": 3125
+      },
+      {
+        "year": 2010,
+        "population": 3284
+      },
+      {
+        "year": 2015,
+        "population": 3525
+      },
+      {
+        "year": 2020,
+        "population": 3857
+      }
+    ],
+    "households2015": 787,
+    "averageHouseholdSize2015": 4.48,
+    "households1990": 406,
+    "medianAge2015": 23.43,
+    "youthDependency2015": 52.59,
+    "oldAgeDependency2015": 7.49,
+    "areaRank": 10,
+    "populationRank": 18,
+    "densityPerKm2": 529,
+    "neighbors": [
+      {
+        "name": "Manggalang 1",
+        "slug": "manggalang-1"
+      },
+      {
+        "name": "Montecillo",
+        "slug": "montecillo"
+      },
+      {
+        "name": "Bignay 1",
+        "slug": "bignay-1"
+      },
+      {
+        "name": "Manggalang Kiling",
+        "slug": "manggalang-kiling"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bignay National High School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Bignay Ⅱ Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "NEWSIM Training Academy",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Blue Bay Waters",
+        "kind": "Lodging",
+        "source": "Waypoints resort list",
+        "note": "Listed in the Bignay 2 coastal cluster. Confirm the exact gate when booking."
+      },
+      {
+        "name": "Monte Vista Beach Resort",
+        "kind": "Lodging",
+        "source": "Wikivoyage – Sariaya",
+        "note": "Black-sand beach resort on the Eco-Tourism Road strip."
+      },
+      {
+        "name": "RGM Beachhausen",
+        "kind": "Lodging",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Villa del Prado Resort",
+        "kind": "Lodging",
+        "source": "Wikivoyage – Sariaya",
+        "note": "Listed with the Bignay 2 resort cluster."
+      }
+    ],
+    "summary": "Bignay 2 counted 3,857 people in the 2020 census, 2.38% of Sariaya. That was an increase of 9.42% from 3,525 in 2015, or 1.91% a year. PhilAtlas estimates a reference point at 11.8 m above sea level. In 2015 there were 787 households, about 4.48 people each, and the median age was 23.43. Households grew from 406 in 1990 to 787 in 2015. On the municipal land-area table it covers 728.9 hectares, 10th by area and 18th by 2020 population. Travel guides cluster Monte Vista, Villa del Prado, and Blue Bay Waters on this part of the Tayabas Bay strip, off the Quezon Eco-Tourism Road (Route 422).",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/bignay-2.html",
+    "image": {
+      "src": "/images/barangays/sariaya-beach.jpg",
+      "alt": "Tayabas Bay beach in Sariaya, shown with Bignay 2 because the file does not name a barangay",
+      "credit": "Wikimedia Commons contributor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya_Beach.jpeg",
+      "scope": "coast",
+      "caption": "Tayabas Bay in Sariaya. The Commons file does not name the barangay, so this is a coast photograph, not a confirmed view of this barangay."
+    },
+    "gallery": []
+  },
+  "bucal": {
+    "psgc": "0405645009",
+    "coordinates": {
+      "lat": 13.9209,
+      "lng": 121.5367
+    },
+    "elevationM": 61.1,
+    "population2015": 3206,
+    "populationChangePct": 6.3,
+    "annualGrowthPct": 1.29,
+    "populationSharePct": 2.11,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2031
+      },
+      {
+        "year": 1995,
+        "population": 2422
+      },
+      {
+        "year": 2000,
+        "population": 2788
+      },
+      {
+        "year": 2007,
+        "population": 2765
+      },
+      {
+        "year": 2010,
+        "population": 2970
+      },
+      {
+        "year": 2015,
+        "population": 3206
+      },
+      {
+        "year": 2020,
+        "population": 3408
+      }
+    ],
+    "households2015": 788,
+    "averageHouseholdSize2015": 4.07,
+    "households1990": 418,
+    "medianAge2015": 25.76,
+    "youthDependency2015": 44.21,
+    "oldAgeDependency2015": 6.73,
+    "areaRank": 23,
+    "populationRank": 22,
+    "densityPerKm2": 657,
+    "neighbors": [
+      {
+        "name": "Antipolo",
+        "slug": "antipolo"
+      },
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Morong",
+        "slug": "morong"
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      },
+      {
+        "name": "Talaan Pantoc",
+        "slug": "talaan-pantoc"
+      },
+      {
+        "name": "Tumbaga 1",
+        "slug": "tumbaga-1"
+      },
+      {
+        "name": "Limbon",
+        "slug": "limbon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bucal Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Lokal ng Bucal",
+        "kind": "Worship",
+        "source": "OpenStreetMap",
+        "note": "The place name points here. The mapped coordinate falls inside the Talaan Pantoc outline. Atlas boundaries are a guide, not a surveyed lot line."
+      }
+    ],
+    "summary": "Bucal counted 3,408 people in the 2020 census, 2.11% of Sariaya. That was an increase of 6.30% from 3,206 in 2015, or 1.29% a year. PhilAtlas estimates a reference point at 61.1 m above sea level. In 2015 there were 788 households, about 4.07 people each, and the median age was 25.76. Households grew from 418 in 1990 to 788 in 2015. On the municipal land-area table it covers 518.63 hectares, 23rd by area and 22nd by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/bucal.html",
+    "image": null,
+    "gallery": []
+  },
+  "canda": {
+    "psgc": "0405645010",
+    "coordinates": {
+      "lat": 13.9032,
+      "lng": 121.5277
+    },
+    "elevationM": 43.1,
+    "population2015": 3214,
+    "populationChangePct": -5.04,
+    "annualGrowthPct": -1.08,
+    "populationSharePct": 1.89,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2002
+      },
+      {
+        "year": 1995,
+        "population": 2118
+      },
+      {
+        "year": 2000,
+        "population": 2494
+      },
+      {
+        "year": 2007,
+        "population": 2676
+      },
+      {
+        "year": 2010,
+        "population": 3059
+      },
+      {
+        "year": 2015,
+        "population": 3214
+      },
+      {
+        "year": 2020,
+        "population": 3052
+      }
+    ],
+    "households2015": 728,
+    "averageHouseholdSize2015": 4.41,
+    "households1990": 388,
+    "medianAge2015": 24.76,
+    "youthDependency2015": 50.88,
+    "oldAgeDependency2015": 6.82,
+    "areaRank": 18,
+    "populationRank": 27,
+    "densityPerKm2": 518,
+    "neighbors": [
+      {
+        "name": "Janagdong 2",
+        "slug": "janagdong-2"
+      },
+      {
+        "name": "Bucal",
+        "slug": "bucal"
+      },
+      {
+        "name": "Janagdong 1",
+        "slug": "janagdong-1"
+      },
+      {
+        "name": "Tumbaga 1",
+        "slug": "tumbaga-1"
+      },
+      {
+        "name": "Tumbaga 2",
+        "slug": "tumbaga-2"
+      },
+      {
+        "name": "Guisguis San Roque",
+        "slug": "guisguis-san-roque"
+      },
+      {
+        "name": "Castañas",
+        "slug": "castanas"
+      },
+      {
+        "name": "Limbon",
+        "slug": "limbon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Canda Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Canda National High School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Canda counted 3,052 people in the 2020 census, 1.89% of Sariaya. That was a decrease of 5.04% from 3,214 in 2015, or -1.08% a year. PhilAtlas estimates a reference point at 43.1 m above sea level. In 2015 there were 728 households, about 4.41 people each, and the median age was 24.76. Households grew from 388 in 1990 to 728 in 2015. On the municipal land-area table it covers 588.71 hectares, 18th by area and 27th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/canda.html",
+    "image": null,
+    "gallery": []
+  },
+  "castanas": {
+    "psgc": "0405645011",
+    "coordinates": {
+      "lat": 13.877,
+      "lng": 121.5451
+    },
+    "elevationM": 7.3,
+    "population2015": 6113,
+    "populationChangePct": 16.47,
+    "annualGrowthPct": 3.26,
+    "populationSharePct": 4.4,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 3819
+      },
+      {
+        "year": 1995,
+        "population": 4668
+      },
+      {
+        "year": 2000,
+        "population": 5252
+      },
+      {
+        "year": 2007,
+        "population": 5459
+      },
+      {
+        "year": 2010,
+        "population": 5653
+      },
+      {
+        "year": 2015,
+        "population": 6113
+      },
+      {
+        "year": 2020,
+        "population": 7120
+      }
+    ],
+    "households2015": 1447,
+    "averageHouseholdSize2015": 4.22,
+    "households1990": 769,
+    "medianAge2015": 24.67,
+    "youthDependency2015": 55.39,
+    "oldAgeDependency2015": 8.02,
+    "areaRank": 8,
+    "populationRank": 3,
+    "densityPerKm2": 813,
+    "neighbors": [
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Guisguis San Roque",
+        "slug": "guisguis-san-roque"
+      },
+      {
+        "name": "Limbon",
+        "slug": "limbon"
+      },
+      {
+        "name": "Talaan Aplaya",
+        "slug": "talaan-aplaya"
+      }
+    ],
+    "places": [
+      {
+        "name": "Castañas Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap",
+        "note": "The place name points here. The mapped coordinate falls inside the Limbon outline. Atlas boundaries are a guide, not a surveyed lot line."
+      }
+    ],
+    "summary": "Castañas counted 7,120 people in the 2020 census, 4.4% of Sariaya. That was an increase of 16.47% from 6,113 in 2015, or 3.26% a year. PhilAtlas estimates a reference point at 7.3 m above sea level. In 2015 there were 1,447 households, about 4.22 people each, and the median age was 24.67. Households grew from 769 in 1990 to 1,447 in 2015. On the municipal land-area table it covers 876.1 hectares, 8th by area and 3rd by 2020 population. Municipal and Wikipedia histories place the first Christian settlement here on Tayabas Bay. Augustinian missionaries arrived first, then Franciscans with Fr. Miguel de Linares on 17 April 1599, before Moro raids pushed the town inland.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/castanas.html",
+    "image": {
+      "src": "/images/barangays/sariaya-beach.jpg",
+      "alt": "Tayabas Bay beach in Sariaya, shown with Castañas because the file does not name a barangay",
+      "credit": "Wikimedia Commons contributor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya_Beach.jpeg",
+      "scope": "coast",
+      "caption": "Tayabas Bay in Sariaya. The Commons file does not name the barangay, so this is a coast photograph, not a confirmed view of this barangay."
+    },
+    "gallery": []
+  },
+  "concepcion-banahaw": {
+    "psgc": "0405645012",
+    "coordinates": {
+      "lat": 13.9978,
+      "lng": 121.4741
+    },
+    "elevationM": 447.7,
+    "population2015": 2878,
+    "populationChangePct": 18.52,
+    "annualGrowthPct": 3.64,
+    "populationSharePct": 2.11,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2319
+      },
+      {
+        "year": 1995,
+        "population": 2495
+      },
+      {
+        "year": 2000,
+        "population": 2773
+      },
+      {
+        "year": 2007,
+        "population": 2768
+      },
+      {
+        "year": 2010,
+        "population": 3008
+      },
+      {
+        "year": 2015,
+        "population": 2878
+      },
+      {
+        "year": 2020,
+        "population": 3411
+      }
+    ],
+    "households2015": 678,
+    "averageHouseholdSize2015": 4.24,
+    "households1990": 430,
+    "medianAge2015": 23.19,
+    "youthDependency2015": 61.42,
+    "oldAgeDependency2015": 7.08,
+    "areaRank": 2,
+    "populationRank": 21,
+    "densityPerKm2": 254,
+    "neighbors": [
+      {
+        "name": "Lita (Poblacion), Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Igang, Lucban",
+        "slug": null
+      },
+      {
+        "name": "Concepcion 1",
+        "slug": "concepcion-1"
+      },
+      {
+        "name": "Mangilag Norte, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Mayabobo, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Masalukot IV, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Masalukot V, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Concepcion Pinagbakuran",
+        "slug": "concepcion-pinagbakuran"
+      },
+      {
+        "name": "Sampaloc Bogon",
+        "slug": "sampaloc-bogon"
+      },
+      {
+        "name": "Silangan Lazaan, Nagcarlan, Laguna",
+        "slug": null
+      }
+    ],
+    "places": [
+      {
+        "name": "Concepcion Banahaw Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Governor Anacleto C. Alcala National High School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Concepcion Banahaw counted 3,411 people in the 2020 census, 2.11% of Sariaya. That was an increase of 18.52% from 2,878 in 2015, or 3.64% a year. PhilAtlas estimates a reference point at 447.7 m above sea level. In 2015 there were 678 households, about 4.24 people each, and the median age was 23.19. Households grew from 430 in 1990 to 678 in 2015. On the municipal land-area table it covers 1,345.0 hectares, 2nd by area and 21st by 2020 population. Wikipedia’s topography puts Sariaya’s highest ground, about 1,200 m (3,800 ft), in Concepcion Banahaw and Sampaloc Bogon. PhilAtlas’s reference point for this barangay sits lower, at 447.7 m.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/concepcion-banahaw.html",
+    "image": {
+      "src": "/images/barangays/banahaw-range.jpg",
+      "alt": "Mount Banahaw and Mount San Cristobal protected landscape",
+      "credit": "Floro granada",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Banahaw_and_Mount_San_Cristobal.jpg",
+      "scope": "range",
+      "caption": "Mount Banahaw and Mount San Cristobal. This is the protected landscape, not a street view inside the barangay. Wikipedia places the town’s highest ground, about 1,200 m, in Concepcion Banahaw and Sampaloc Bogon."
+    },
+    "gallery": []
+  },
+  "concepcion-1": {
+    "psgc": "0405645013",
+    "coordinates": {
+      "lat": 13.9421,
+      "lng": 121.4707
+    },
+    "elevationM": 130.9,
+    "population2015": 5197,
+    "populationChangePct": 10.91,
+    "annualGrowthPct": 2.2,
+    "populationSharePct": 3.56,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2757
+      },
+      {
+        "year": 1995,
+        "population": 3284
+      },
+      {
+        "year": 2000,
+        "population": 3836
+      },
+      {
+        "year": 2007,
+        "population": 4271
+      },
+      {
+        "year": 2010,
+        "population": 4894
+      },
+      {
+        "year": 2015,
+        "population": 5197
+      },
+      {
+        "year": 2020,
+        "population": 5764
+      }
+    ],
+    "households2015": 1333,
+    "averageHouseholdSize2015": 3.9,
+    "households1990": 553,
+    "medianAge2015": 25.62,
+    "youthDependency2015": 49.43,
+    "oldAgeDependency2015": 6.83,
+    "areaRank": 9,
+    "populationRank": 8,
+    "densityPerKm2": 697,
+    "neighbors": [
+      {
+        "name": "Mangilag Sur, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Mangilag Norte, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Mayabobo, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Sampaloc Santo Cristo",
+        "slug": "sampaloc-santo-cristo"
+      },
+      {
+        "name": "Concepcion Palasan",
+        "slug": "concepcion-palasan"
+      },
+      {
+        "name": "Concepcion Banahaw",
+        "slug": "concepcion-banahaw"
+      },
+      {
+        "name": "Concepcion Pinagbakuran",
+        "slug": "concepcion-pinagbakuran"
+      }
+    ],
+    "places": [
+      {
+        "name": "Walang Tamad sa Quezon",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Emiliano Gala Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Our Lady of Guadalupe Parish",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Concepcion 1 counted 5,764 people in the 2020 census, 3.56% of Sariaya. That was an increase of 10.91% from 5,197 in 2015, or 2.20% a year. PhilAtlas estimates a reference point at 130.9 m above sea level. In 2015 there were 1,333 households, about 3.9 people each, and the median age was 25.62. Households grew from 553 in 1990 to 1,333 in 2015. On the municipal land-area table it covers 827.0 hectares, 9th by area and 8th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/concepcion-no-1.html",
+    "image": null,
+    "gallery": []
+  },
+  "concepcion-palasan": {
+    "psgc": "0405645014",
+    "coordinates": {
+      "lat": 13.9221,
+      "lng": 121.4624
+    },
+    "elevationM": 82.7,
+    "population2015": 6462,
+    "populationChangePct": 18.85,
+    "annualGrowthPct": 3.7,
+    "populationSharePct": 4.74,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 4043
+      },
+      {
+        "year": 1995,
+        "population": 4288
+      },
+      {
+        "year": 2000,
+        "population": 4880
+      },
+      {
+        "year": 2007,
+        "population": 5648
+      },
+      {
+        "year": 2010,
+        "population": 6475
+      },
+      {
+        "year": 2015,
+        "population": 6462
+      },
+      {
+        "year": 2020,
+        "population": 7680
+      }
+    ],
+    "households2015": 1577,
+    "averageHouseholdSize2015": 4.09,
+    "households1990": 770,
+    "medianAge2015": 24.58,
+    "youthDependency2015": 51.09,
+    "oldAgeDependency2015": 7.41,
+    "areaRank": 6,
+    "populationRank": 2,
+    "densityPerKm2": 818,
+    "neighbors": [
+      {
+        "name": "Manggalang 1",
+        "slug": "manggalang-1"
+      },
+      {
+        "name": "Montecillo",
+        "slug": "montecillo"
+      },
+      {
+        "name": "Mangilag Sur, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Concepcion 1",
+        "slug": "concepcion-1"
+      },
+      {
+        "name": "Sampaloc Santo Cristo",
+        "slug": "sampaloc-santo-cristo"
+      },
+      {
+        "name": "San Andres, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Lutucan 1",
+        "slug": "lutucan-1"
+      },
+      {
+        "name": "Lutucan Malabag",
+        "slug": "lutucan-malabag"
+      }
+    ],
+    "places": [
+      {
+        "name": "Concepcion Palasan Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Concepcion Ibaba Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Concepcion Palasan counted 7,680 people in the 2020 census, 4.74% of Sariaya. That was an increase of 18.85% from 6,462 in 2015, or 3.70% a year. PhilAtlas estimates a reference point at 82.7 m above sea level. In 2015 there were 1,577 households, about 4.09 people each, and the median age was 24.58. Households grew from 770 in 1990 to 1,577 in 2015. On the municipal land-area table it covers 939.14 hectares, 6th by area and 2nd by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/concepcion-palasan.html",
+    "image": null,
+    "gallery": []
+  },
+  "concepcion-pinagbakuran": {
+    "psgc": "0405645003",
+    "coordinates": {
+      "lat": 14.0009,
+      "lng": 121.4869
+    },
+    "elevationM": 502.7,
+    "population2015": 2822,
+    "populationChangePct": 8.08,
+    "annualGrowthPct": 1.65,
+    "populationSharePct": 1.88,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1950
+      },
+      {
+        "year": 1995,
+        "population": 2310
+      },
+      {
+        "year": 2000,
+        "population": 2445
+      },
+      {
+        "year": 2007,
+        "population": 2590
+      },
+      {
+        "year": 2010,
+        "population": 2746
+      },
+      {
+        "year": 2015,
+        "population": 2822
+      },
+      {
+        "year": 2020,
+        "population": 3050
+      }
+    ],
+    "households2015": 664,
+    "averageHouseholdSize2015": 4.23,
+    "households1990": 376,
+    "medianAge2015": 28.39,
+    "youthDependency2015": 39.5,
+    "oldAgeDependency2015": 6.79,
+    "areaRank": 11,
+    "populationRank": 28,
+    "densityPerKm2": 427,
+    "neighbors": [
+      {
+        "name": "Lita (Poblacion), Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Concepcion 1",
+        "slug": "concepcion-1"
+      },
+      {
+        "name": "Sampaloc Santo Cristo",
+        "slug": "sampaloc-santo-cristo"
+      },
+      {
+        "name": "Concepcion Banahaw",
+        "slug": "concepcion-banahaw"
+      },
+      {
+        "name": "Sampaloc Bogon",
+        "slug": "sampaloc-bogon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Concepcion Pinagbakuran Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Concepcion Pinagbakuran counted 3,050 people in the 2020 census, 1.88% of Sariaya. That was an increase of 8.08% from 2,822 in 2015, or 1.65% a year. PhilAtlas estimates a reference point at 502.7 m above sea level. In 2015 there were 664 households, about 4.23 people each, and the median age was 28.39. Households grew from 376 in 1990 to 664 in 2015. On the municipal land-area table it covers 714.9 hectares, 11th by area and 28th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/concepcion-pinagbakuran.html",
+    "image": null,
+    "gallery": []
+  },
+  "gibanga": {
+    "psgc": "0405645015",
+    "coordinates": {
+      "lat": 13.9663,
+      "lng": 121.5422
+    },
+    "elevationM": 179.1,
+    "population2015": 3460,
+    "populationChangePct": 8.44,
+    "annualGrowthPct": 1.72,
+    "populationSharePct": 2.32,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1455
+      },
+      {
+        "year": 1995,
+        "population": 1715
+      },
+      {
+        "year": 2000,
+        "population": 2183
+      },
+      {
+        "year": 2007,
+        "population": 3801
+      },
+      {
+        "year": 2010,
+        "population": 2973
+      },
+      {
+        "year": 2015,
+        "population": 3460
+      },
+      {
+        "year": 2020,
+        "population": 3752
+      }
+    ],
+    "households2015": 835,
+    "averageHouseholdSize2015": 4.13,
+    "households1990": 311,
+    "medianAge2015": 24.55,
+    "youthDependency2015": 50.88,
+    "oldAgeDependency2015": 6.03,
+    "areaRank": 21,
+    "populationRank": 19,
+    "densityPerKm2": 686,
+    "neighbors": [
+      {
+        "name": "Balubal",
+        "slug": "balubal"
+      },
+      {
+        "name": "Calumpang, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Isabang, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Gibanga, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Morong",
+        "slug": "morong"
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      },
+      {
+        "name": "Ilayang Talim, Lucena",
+        "slug": null
+      }
+    ],
+    "places": [
+      {
+        "name": "ACE Hospital",
+        "kind": "Health",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Ada's Garden Spa",
+        "kind": "Lodging",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Greenyard Hotel",
+        "kind": "Lodging",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "ACE Chapel",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Gibanga counted 3,752 people in the 2020 census, 2.32% of Sariaya. That was an increase of 8.44% from 3,460 in 2015, or 1.72% a year. PhilAtlas estimates a reference point at 179.1 m above sea level. In 2015 there were 835 households, about 4.13 people each, and the median age was 24.55. Households grew from 311 in 1990 to 835 in 2015. On the municipal land-area table it covers 546.7 hectares, 21st by area and 19th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/gibanga.html",
+    "image": null,
+    "gallery": []
+  },
+  "guisguis-san-roque": {
+    "psgc": "0405645016",
+    "coordinates": {
+      "lat": 13.8728,
+      "lng": 121.5194
+    },
+    "elevationM": 17.6,
+    "population2015": 2252,
+    "populationChangePct": 17.45,
+    "annualGrowthPct": 3.44,
+    "populationSharePct": 1.63,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1704
+      },
+      {
+        "year": 1995,
+        "population": 1920
+      },
+      {
+        "year": 2000,
+        "population": 2138
+      },
+      {
+        "year": 2007,
+        "population": 1989
+      },
+      {
+        "year": 2010,
+        "population": 2197
+      },
+      {
+        "year": 2015,
+        "population": 2252
+      },
+      {
+        "year": 2020,
+        "population": 2645
+      }
+    ],
+    "households2015": 570,
+    "averageHouseholdSize2015": 3.95,
+    "households1990": 363,
+    "medianAge2015": 25.13,
+    "youthDependency2015": 48.21,
+    "oldAgeDependency2015": 6.46,
+    "areaRank": 29,
+    "populationRank": 30,
+    "densityPerKm2": 590,
+    "neighbors": [
+      {
+        "name": "Janagdong 2",
+        "slug": "janagdong-2"
+      },
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Guisguis Talon",
+        "slug": "guisguis-talon"
+      },
+      {
+        "name": "Castañas",
+        "slug": "castanas"
+      },
+      {
+        "name": "Lutucan Bata",
+        "slug": "lutucan-bata"
+      }
+    ],
+    "places": [
+      {
+        "name": "San Roque Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Guisguis San Roque counted 2,645 people in the 2020 census, 1.63% of Sariaya. That was an increase of 17.45% from 2,252 in 2015, or 3.44% a year. PhilAtlas estimates a reference point at 17.6 m above sea level. In 2015 there were 570 households, about 3.95 people each, and the median age was 25.13. Households grew from 363 in 1990 to 570 in 2015. On the municipal land-area table it covers 448.54 hectares, 29th by area and 30th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/guisguis-san-roque.html",
+    "image": {
+      "src": "/images/barangays/sariaya-beach.jpg",
+      "alt": "Tayabas Bay beach in Sariaya, shown with Guisguis San Roque because the file does not name a barangay",
+      "credit": "Wikimedia Commons contributor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya_Beach.jpeg",
+      "scope": "coast",
+      "caption": "Tayabas Bay in Sariaya. The Commons file does not name the barangay, so this is a coast photograph, not a confirmed view of this barangay."
+    },
+    "gallery": []
+  },
+  "guisguis-talon": {
+    "psgc": "0405645017",
+    "coordinates": {
+      "lat": 13.8685,
+      "lng": 121.5022
+    },
+    "elevationM": 19.3,
+    "population2015": 3929,
+    "populationChangePct": 11.38,
+    "annualGrowthPct": 2.29,
+    "populationSharePct": 2.7,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2186
+      },
+      {
+        "year": 1995,
+        "population": 2758
+      },
+      {
+        "year": 2000,
+        "population": 2781
+      },
+      {
+        "year": 2007,
+        "population": 3066
+      },
+      {
+        "year": 2010,
+        "population": 3519
+      },
+      {
+        "year": 2015,
+        "population": 3929
+      },
+      {
+        "year": 2020,
+        "population": 4376
+      }
+    ],
+    "households2015": 910,
+    "averageHouseholdSize2015": 4.32,
+    "households1990": 408,
+    "medianAge2015": 24.22,
+    "youthDependency2015": 52,
+    "oldAgeDependency2015": 7.98,
+    "areaRank": 22,
+    "populationRank": 13,
+    "densityPerKm2": 825,
+    "neighbors": [
+      {
+        "name": "Guisguis San Roque",
+        "slug": "guisguis-san-roque"
+      },
+      {
+        "name": "Bignay 1",
+        "slug": "bignay-1"
+      },
+      {
+        "name": "Lutucan Bata",
+        "slug": "lutucan-bata"
+      }
+    ],
+    "places": [
+      {
+        "name": "Guisguis Talon Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Lutgarda Causapin Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Dalampasigan Beach Resort",
+        "kind": "Lodging",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Dream Beach Resort",
+        "kind": "Lodging",
+        "source": "Wander Era resort notes",
+        "note": "Listed at Sitio Silangan, Guisguis Talon."
+      },
+      {
+        "name": "Paraiso Beach Resort",
+        "kind": "Lodging",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Bible Fellowship Baptist Church",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Guisguis Talon counted 4,376 people in the 2020 census, 2.7% of Sariaya. That was an increase of 11.38% from 3,929 in 2015, or 2.29% a year. PhilAtlas estimates a reference point at 19.3 m above sea level. In 2015 there were 910 households, about 4.32 people each, and the median age was 24.22. Households grew from 408 in 1990 to 910 in 2015. On the municipal land-area table it covers 530.65 hectares, 22nd by area and 13th by 2020 population. Paraiso, Dalampasigan, and Dream Beach are listed along this coastal strip, including Sitio Silangan.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/guisguis-talon.html",
+    "image": {
+      "src": "/images/barangays/sariaya-beach.jpg",
+      "alt": "Tayabas Bay beach in Sariaya, shown with Guisguis Talon because the file does not name a barangay",
+      "credit": "Wikimedia Commons contributor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya_Beach.jpeg",
+      "scope": "coast",
+      "caption": "Tayabas Bay in Sariaya. The Commons file does not name the barangay, so this is a coast photograph, not a confirmed view of this barangay."
+    },
+    "gallery": []
+  },
+  "janagdong-1": {
+    "psgc": "0405645018",
+    "coordinates": {
+      "lat": 13.9256,
+      "lng": 121.5012
+    },
+    "elevationM": 89.6,
+    "population2015": 3405,
+    "populationChangePct": 15.57,
+    "annualGrowthPct": 3.09,
+    "populationSharePct": 2.43,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1938
+      },
+      {
+        "year": 1995,
+        "population": 2101
+      },
+      {
+        "year": 2000,
+        "population": 2621
+      },
+      {
+        "year": 2007,
+        "population": 2618
+      },
+      {
+        "year": 2010,
+        "population": 2870
+      },
+      {
+        "year": 2015,
+        "population": 3405
+      },
+      {
+        "year": 2020,
+        "population": 3935
+      }
+    ],
+    "households2015": 805,
+    "averageHouseholdSize2015": 4.23,
+    "households1990": 391,
+    "medianAge2015": 23.57,
+    "youthDependency2015": 49.91,
+    "oldAgeDependency2015": 6.57,
+    "areaRank": 23,
+    "populationRank": 17,
+    "densityPerKm2": 759,
+    "neighbors": [
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Janagdong 2",
+        "slug": "janagdong-2"
+      },
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Tumbaga 2",
+        "slug": "tumbaga-2"
+      },
+      {
+        "name": "Sampaloc Santo Cristo",
+        "slug": "sampaloc-santo-cristo"
+      },
+      {
+        "name": "Lutucan 1",
+        "slug": "lutucan-1"
+      }
+    ],
+    "places": [
+      {
+        "name": "Janagdong I Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Janagdong 1 counted 3,935 people in the 2020 census, 2.43% of Sariaya. That was an increase of 15.57% from 3,405 in 2015, or 3.09% a year. PhilAtlas estimates a reference point at 89.6 m above sea level. In 2015 there were 805 households, about 4.23 people each, and the median age was 23.57. Households grew from 391 in 1990 to 805 in 2015. On the municipal land-area table it covers 518.63 hectares, 23rd by area and 17th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/janagdong-1.html",
+    "image": null,
+    "gallery": []
+  },
+  "janagdong-2": {
+    "psgc": "0405645019",
+    "coordinates": {
+      "lat": 13.8956,
+      "lng": 121.5127
+    },
+    "elevationM": 35.4,
+    "population2015": 2935,
+    "populationChangePct": 10.46,
+    "annualGrowthPct": 2.12,
+    "populationSharePct": 2.0,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1748
+      },
+      {
+        "year": 1995,
+        "population": 1894
+      },
+      {
+        "year": 2000,
+        "population": 1812
+      },
+      {
+        "year": 2007,
+        "population": 2420
+      },
+      {
+        "year": 2010,
+        "population": 2770
+      },
+      {
+        "year": 2015,
+        "population": 2935
+      },
+      {
+        "year": 2020,
+        "population": 3242
+      }
+    ],
+    "households2015": 689,
+    "averageHouseholdSize2015": 4.26,
+    "households1990": 344,
+    "medianAge2015": 23.67,
+    "youthDependency2015": 55.57,
+    "oldAgeDependency2015": 6.4,
+    "areaRank": 12,
+    "populationRank": 23,
+    "densityPerKm2": 482,
+    "neighbors": [
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Janagdong 1",
+        "slug": "janagdong-1"
+      },
+      {
+        "name": "Guisguis San Roque",
+        "slug": "guisguis-san-roque"
+      },
+      {
+        "name": "Lutucan Bata",
+        "slug": "lutucan-bata"
+      },
+      {
+        "name": "Lutucan 1",
+        "slug": "lutucan-1"
+      }
+    ],
+    "places": [
+      {
+        "name": "Janagdong II Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Janagdong 2 counted 3,242 people in the 2020 census, 2.0% of Sariaya. That was an increase of 10.46% from 2,935 in 2015, or 2.12% a year. PhilAtlas estimates a reference point at 35.4 m above sea level. In 2015 there were 689 households, about 4.26 people each, and the median age was 23.67. Households grew from 344 in 1990 to 689 in 2015. On the municipal land-area table it covers 672.8 hectares, 12th by area and 23rd by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/janagdong-2.html",
+    "image": null,
+    "gallery": []
+  },
+  "limbon": {
+    "psgc": "0405645020",
+    "coordinates": {
+      "lat": 13.893,
+      "lng": 121.5439
+    },
+    "elevationM": 28.3,
+    "population2015": 1357,
+    "populationChangePct": 5.23,
+    "annualGrowthPct": 1.08,
+    "populationSharePct": 0.88,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 729
+      },
+      {
+        "year": 1995,
+        "population": 733
+      },
+      {
+        "year": 2000,
+        "population": 971
+      },
+      {
+        "year": 2007,
+        "population": 1110
+      },
+      {
+        "year": 2010,
+        "population": 1282
+      },
+      {
+        "year": 2015,
+        "population": 1357
+      },
+      {
+        "year": 2020,
+        "population": 1428
+      }
+    ],
+    "households2015": 308,
+    "averageHouseholdSize2015": 4.41,
+    "households1990": 159,
+    "medianAge2015": 24.46,
+    "youthDependency2015": 47.57,
+    "oldAgeDependency2015": 6.12,
+    "areaRank": 36,
+    "populationRank": 38,
+    "densityPerKm2": 509,
+    "neighbors": [
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Bucal",
+        "slug": "bucal"
+      },
+      {
+        "name": "Talaan Pantoc",
+        "slug": "talaan-pantoc"
+      },
+      {
+        "name": "Castañas",
+        "slug": "castanas"
+      },
+      {
+        "name": "Talaan Aplaya",
+        "slug": "talaan-aplaya"
+      }
+    ],
+    "places": [
+      {
+        "name": "San Miguel Marketplace",
+        "kind": "Market",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Lokal ng Limbon",
+        "kind": "Worship",
+        "source": "OpenStreetMap",
+        "note": "The place name points here. The mapped coordinate falls inside the Talaan Pantoc outline. Atlas boundaries are a guide, not a surveyed lot line."
+      }
+    ],
+    "summary": "Limbon counted 1,428 people in the 2020 census, 0.88% of Sariaya. That was an increase of 5.23% from 1,357 in 2015, or 1.08% a year. PhilAtlas estimates a reference point at 28.3 m above sea level. In 2015 there were 308 households, about 4.41 people each, and the median age was 24.46. Households grew from 159 in 1990 to 308 in 2015. On the municipal land-area table it covers 280.34 hectares, 36th by area and 38th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/limbon.html",
+    "image": null,
+    "gallery": []
+  },
+  "lutucan-1": {
+    "psgc": "0405645023",
+    "coordinates": {
+      "lat": 13.9169,
+      "lng": 121.4952
+    },
+    "elevationM": 77.6,
+    "population2015": 4602,
+    "populationChangePct": 7.8,
+    "annualGrowthPct": 1.59,
+    "populationSharePct": 3.06,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2713
+      },
+      {
+        "year": 1995,
+        "population": 3035
+      },
+      {
+        "year": 2000,
+        "population": 3417
+      },
+      {
+        "year": 2007,
+        "population": 3887
+      },
+      {
+        "year": 2010,
+        "population": 4021
+      },
+      {
+        "year": 2015,
+        "population": 4602
+      },
+      {
+        "year": 2020,
+        "population": 4961
+      }
+    ],
+    "households2015": 1046,
+    "averageHouseholdSize2015": 4.4,
+    "households1990": 509,
+    "medianAge2015": 25.1,
+    "youthDependency2015": 49.61,
+    "oldAgeDependency2015": 8.05,
+    "areaRank": 34,
+    "populationRank": 10,
+    "densityPerKm2": 1264,
+    "neighbors": [
+      {
+        "name": "Janagdong 2",
+        "slug": "janagdong-2"
+      },
+      {
+        "name": "Janagdong 1",
+        "slug": "janagdong-1"
+      },
+      {
+        "name": "Lutucan Bata",
+        "slug": "lutucan-bata"
+      },
+      {
+        "name": "Sampaloc Santo Cristo",
+        "slug": "sampaloc-santo-cristo"
+      },
+      {
+        "name": "Concepcion Palasan",
+        "slug": "concepcion-palasan"
+      },
+      {
+        "name": "Lutucan Malabag",
+        "slug": "lutucan-malabag"
+      }
+    ],
+    "places": [
+      {
+        "name": "Lutucan 1 Elementary School",
+        "kind": "School",
+        "source": "Wikipedia – Sariaya education",
+        "note": "Named in the municipal list of public elementary schools. It was not in the OpenStreetMap extract used here."
+      }
+    ],
+    "summary": "Lutucan 1 counted 4,961 people in the 2020 census, 3.06% of Sariaya. That was an increase of 7.80% from 4,602 in 2015, or 1.59% a year. PhilAtlas estimates a reference point at 77.6 m above sea level. In 2015 there were 1,046 households, about 4.4 people each, and the median age was 25.1. Households grew from 509 in 1990 to 1,046 in 2015. On the municipal land-area table it covers 392.5 hectares, 34th by area and 10th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/lutucan-1.html",
+    "image": null,
+    "gallery": []
+  },
+  "lutucan-bata": {
+    "psgc": "0405645021",
+    "coordinates": {
+      "lat": 13.8895,
+      "lng": 121.4959
+    },
+    "elevationM": 39.4,
+    "population2015": 2200,
+    "populationChangePct": 13.55,
+    "annualGrowthPct": 2.71,
+    "populationSharePct": 1.54,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1516
+      },
+      {
+        "year": 1995,
+        "population": 1643
+      },
+      {
+        "year": 2000,
+        "population": 1669
+      },
+      {
+        "year": 2007,
+        "population": 1747
+      },
+      {
+        "year": 2010,
+        "population": 2039
+      },
+      {
+        "year": 2015,
+        "population": 2200
+      },
+      {
+        "year": 2020,
+        "population": 2498
+      }
+    ],
+    "households2015": 526,
+    "averageHouseholdSize2015": 4.18,
+    "households1990": 291,
+    "medianAge2015": 25.08,
+    "youthDependency2015": 47.79,
+    "oldAgeDependency2015": 6.82,
+    "areaRank": 27,
+    "populationRank": 32,
+    "densityPerKm2": 509,
+    "neighbors": [
+      {
+        "name": "Janagdong 2",
+        "slug": "janagdong-2"
+      },
+      {
+        "name": "Guisguis Talon",
+        "slug": "guisguis-talon"
+      },
+      {
+        "name": "Guisguis San Roque",
+        "slug": "guisguis-san-roque"
+      },
+      {
+        "name": "Montecillo",
+        "slug": "montecillo"
+      },
+      {
+        "name": "Bignay 1",
+        "slug": "bignay-1"
+      },
+      {
+        "name": "Lutucan 1",
+        "slug": "lutucan-1"
+      },
+      {
+        "name": "Lutucan Malabag",
+        "slug": "lutucan-malabag"
+      }
+    ],
+    "places": [
+      {
+        "name": "Lutucan Bata Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Lutucan Bata counted 2,498 people in the 2020 census, 1.54% of Sariaya. That was an increase of 13.55% from 2,200 in 2015, or 2.71% a year. PhilAtlas estimates a reference point at 39.4 m above sea level. In 2015 there were 526 households, about 4.18 people each, and the median age was 25.08. Households grew from 291 in 1990 to 526 in 2015. On the municipal land-area table it covers 490.6 hectares, 27th by area and 32nd by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/lutucan-bata.html",
+    "image": null,
+    "gallery": []
+  },
+  "lutucan-malabag": {
+    "psgc": "0405645022",
+    "coordinates": {
+      "lat": 13.9084,
+      "lng": 121.4922
+    },
+    "elevationM": 68.0,
+    "population2015": 4218,
+    "populationChangePct": 14.91,
+    "annualGrowthPct": 2.97,
+    "populationSharePct": 2.99,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2538
+      },
+      {
+        "year": 1995,
+        "population": 2557
+      },
+      {
+        "year": 2000,
+        "population": 2939
+      },
+      {
+        "year": 2007,
+        "population": 3421
+      },
+      {
+        "year": 2010,
+        "population": 3853
+      },
+      {
+        "year": 2015,
+        "population": 4218
+      },
+      {
+        "year": 2020,
+        "population": 4847
+      }
+    ],
+    "households2015": 994,
+    "averageHouseholdSize2015": 4.24,
+    "households1990": 474,
+    "medianAge2015": 24.81,
+    "youthDependency2015": 51.41,
+    "oldAgeDependency2015": 7.46,
+    "areaRank": 26,
+    "populationRank": 12,
+    "densityPerKm2": 974,
+    "neighbors": [
+      {
+        "name": "Montecillo",
+        "slug": "montecillo"
+      },
+      {
+        "name": "Lutucan Bata",
+        "slug": "lutucan-bata"
+      },
+      {
+        "name": "Concepcion Palasan",
+        "slug": "concepcion-palasan"
+      },
+      {
+        "name": "Lutucan 1",
+        "slug": "lutucan-1"
+      }
+    ],
+    "places": [
+      {
+        "name": "Lutucan Central School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Lutucan National High School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Lutucan Malabag counted 4,847 people in the 2020 census, 2.99% of Sariaya. That was an increase of 14.91% from 4,218 in 2015, or 2.97% a year. PhilAtlas estimates a reference point at 68.0 m above sea level. In 2015 there were 994 households, about 4.24 people each, and the median age was 24.81. Households grew from 474 in 1990 to 994 in 2015. On the municipal land-area table it covers 497.6 hectares, 26th by area and 12th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/lutucan-malabag.html",
+    "image": null,
+    "gallery": []
+  },
+  "mamala-1": {
+    "psgc": "0405645024",
+    "coordinates": {
+      "lat": 14.0021,
+      "lng": 121.517
+    },
+    "elevationM": 482.1,
+    "population2015": 2932,
+    "populationChangePct": 8.7,
+    "annualGrowthPct": 1.77,
+    "populationSharePct": 1.97,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1445
+      },
+      {
+        "year": 1995,
+        "population": 1714
+      },
+      {
+        "year": 2000,
+        "population": 1934
+      },
+      {
+        "year": 2007,
+        "population": 2315
+      },
+      {
+        "year": 2010,
+        "population": 2607
+      },
+      {
+        "year": 2015,
+        "population": 2932
+      },
+      {
+        "year": 2020,
+        "population": 3187
+      }
+    ],
+    "households2015": 703,
+    "averageHouseholdSize2015": 4.17,
+    "households1990": 312,
+    "medianAge2015": 25.04,
+    "youthDependency2015": 48.85,
+    "oldAgeDependency2015": 8.19,
+    "areaRank": 32,
+    "populationRank": 25,
+    "densityPerKm2": 723,
+    "neighbors": [
+      {
+        "name": "Balubal",
+        "slug": "balubal"
+      },
+      {
+        "name": "Sampaloc 1",
+        "slug": "sampaloc-1"
+      },
+      {
+        "name": "Mamala 2",
+        "slug": "mamala-2"
+      },
+      {
+        "name": "Gibanga, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Sampaloc Bogon",
+        "slug": "sampaloc-bogon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Mamala Integrated School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Chapel",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Mamala 1 counted 3,187 people in the 2020 census, 1.97% of Sariaya. That was an increase of 8.70% from 2,932 in 2015, or 1.77% a year. PhilAtlas estimates a reference point at 482.1 m above sea level. In 2015 there were 703 households, about 4.17 people each, and the median age was 25.04. Households grew from 312 in 1990 to 703 in 2015. On the municipal land-area table it covers 441.07 hectares, 32nd by area and 25th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/mamala-i.html",
+    "image": {
+      "src": "/images/barangays/mamala-school.jpg",
+      "alt": "Mamala elementary schoolhouse, titled Mamala I by the photographer",
+      "credit": "JJ Carpio",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JC_Mamala_I.jpg",
+      "scope": "place",
+      "caption": "Photographer’s title: Mamala I Gabaldon schoolhouse. The sign on the building reads Mamala Elem. School."
+    },
+    "gallery": []
+  },
+  "mamala-2": {
+    "psgc": "0405645047",
+    "coordinates": {
+      "lat": 13.969,
+      "lng": 121.5246
+    },
+    "elevationM": 234.9,
+    "population2015": 5727,
+    "populationChangePct": 5.05,
+    "annualGrowthPct": 1.04,
+    "populationSharePct": 3.72,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2609
+      },
+      {
+        "year": 1995,
+        "population": 3342
+      },
+      {
+        "year": 2000,
+        "population": 4422
+      },
+      {
+        "year": 2007,
+        "population": 5221
+      },
+      {
+        "year": 2010,
+        "population": 5266
+      },
+      {
+        "year": 2015,
+        "population": 5727
+      },
+      {
+        "year": 2020,
+        "population": 6016
+      }
+    ],
+    "households2015": 1404,
+    "averageHouseholdSize2015": 4.08,
+    "households1990": 487,
+    "medianAge2015": 26.84,
+    "youthDependency2015": 43.21,
+    "oldAgeDependency2015": 8.78,
+    "areaRank": 31,
+    "populationRank": 7,
+    "densityPerKm2": 1361,
+    "neighbors": [
+      {
+        "name": "Balubal",
+        "slug": "balubal"
+      },
+      {
+        "name": "Barangay 2 (Poblacion)",
+        "slug": "barangay-2"
+      },
+      {
+        "name": "Barangay 3 (Poblacion)",
+        "slug": "barangay-3"
+      },
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Mamala 1",
+        "slug": "mamala-1"
+      },
+      {
+        "name": "Sampaloc 1",
+        "slug": "sampaloc-1"
+      }
+    ],
+    "places": [
+      {
+        "name": "Mamala 2 Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Living Word Christian Fellowship",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Mamala 2 counted 6,016 people in the 2020 census, 3.72% of Sariaya. That was an increase of 5.05% from 5,727 in 2015, or 1.04% a year. PhilAtlas estimates a reference point at 234.9 m above sea level. In 2015 there were 1,404 households, about 4.08 people each, and the median age was 26.84. Households grew from 487 in 1990 to 1,404 in 2015. On the municipal land-area table it covers 442.0 hectares, 31st by area and 7th by 2020 population. The municipal profile’s sub-urban barangay. Barangays 1 to 6 are the urban poblacion, and the rest of the municipality is classified rural.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/mamala-ii.html",
+    "image": null,
+    "gallery": []
+  },
+  "manggalang-1": {
+    "psgc": "0405645025",
+    "coordinates": {
+      "lat": 13.8785,
+      "lng": 121.4635
+    },
+    "elevationM": 35.8,
+    "population2015": 6893,
+    "populationChangePct": 1.06,
+    "annualGrowthPct": 0.22,
+    "populationSharePct": 4.3,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 4130
+      },
+      {
+        "year": 1995,
+        "population": 4745
+      },
+      {
+        "year": 2000,
+        "population": 5062
+      },
+      {
+        "year": 2007,
+        "population": 5580
+      },
+      {
+        "year": 2010,
+        "population": 6319
+      },
+      {
+        "year": 2015,
+        "population": 6893
+      },
+      {
+        "year": 2020,
+        "population": 6966
+      }
+    ],
+    "households2015": 1561,
+    "averageHouseholdSize2015": 4.42,
+    "households1990": 766,
+    "medianAge2015": 25.01,
+    "youthDependency2015": 48.87,
+    "oldAgeDependency2015": 7.89,
+    "areaRank": 3,
+    "populationRank": 4,
+    "densityPerKm2": 581,
+    "neighbors": [
+      {
+        "name": "Montecillo",
+        "slug": "montecillo"
+      },
+      {
+        "name": "Bignay 2",
+        "slug": "bignay-2"
+      },
+      {
+        "name": "Santa Catalina Sur, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Manggalang Tulo-Tulo",
+        "slug": "manggalang-tulo-tulo"
+      },
+      {
+        "name": "San Andres, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Concepcion Palasan",
+        "slug": "concepcion-palasan"
+      },
+      {
+        "name": "Manggalang Bantilan",
+        "slug": "manggalang-bantilan"
+      },
+      {
+        "name": "Manggalang Kiling",
+        "slug": "manggalang-kiling"
+      }
+    ],
+    "places": [
+      {
+        "name": "Manggalang I Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Manggalang 1 counted 6,966 people in the 2020 census, 4.3% of Sariaya. That was an increase of 1.06% from 6,893 in 2015, or 0.22% a year. PhilAtlas estimates a reference point at 35.8 m above sea level. In 2015 there were 1,561 households, about 4.42 people each, and the median age was 25.01. Households grew from 766 in 1990 to 1,561 in 2015. On the municipal land-area table it covers 1,198.43 hectares, 3rd by area and 4th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/manggalang-1.html",
+    "image": null,
+    "gallery": []
+  },
+  "manggalang-bantilan": {
+    "psgc": "0405645027",
+    "coordinates": {
+      "lat": 13.8384,
+      "lng": 121.4317
+    },
+    "elevationM": 12.1,
+    "population2015": 3750,
+    "populationChangePct": 8.61,
+    "annualGrowthPct": 1.75,
+    "populationSharePct": 2.52,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1906
+      },
+      {
+        "year": 1995,
+        "population": 2001
+      },
+      {
+        "year": 2000,
+        "population": 2493
+      },
+      {
+        "year": 2007,
+        "population": 2889
+      },
+      {
+        "year": 2010,
+        "population": 3234
+      },
+      {
+        "year": 2015,
+        "population": 3750
+      },
+      {
+        "year": 2020,
+        "population": 4073
+      }
+    ],
+    "households2015": 796,
+    "averageHouseholdSize2015": 4.71,
+    "households1990": 346,
+    "medianAge2015": 25.09,
+    "youthDependency2015": 47.2,
+    "oldAgeDependency2015": 6.3,
+    "areaRank": 12,
+    "populationRank": 16,
+    "densityPerKm2": 605,
+    "neighbors": [
+      {
+        "name": "Manggalang 1",
+        "slug": "manggalang-1"
+      },
+      {
+        "name": "San Isidro, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Santa Catalina Sur, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Manggalang Tulo-Tulo",
+        "slug": "manggalang-tulo-tulo"
+      },
+      {
+        "name": "Tipaz, San Juan, Batangas",
+        "slug": null
+      },
+      {
+        "name": "Poctol, San Juan, Batangas",
+        "slug": null
+      },
+      {
+        "name": "Manggalang Kiling",
+        "slug": "manggalang-kiling"
+      }
+    ],
+    "places": [
+      {
+        "name": "Door of Faith Camp Site Rasac",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Manggalang Bantilan counted 4,073 people in the 2020 census, 2.52% of Sariaya. That was an increase of 8.61% from 3,750 in 2015, or 1.75% a year. PhilAtlas estimates a reference point at 12.1 m above sea level. In 2015 there were 796 households, about 4.71 people each, and the median age was 25.09. Households grew from 346 in 1990 to 796 in 2015. On the municipal land-area table it covers 672.8 hectares, 12th by area and 16th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/manggalang-bantilan.html",
+    "image": null,
+    "gallery": []
+  },
+  "manggalang-kiling": {
+    "psgc": "0405645028",
+    "coordinates": {
+      "lat": 13.8388,
+      "lng": 121.4492
+    },
+    "elevationM": 11.5,
+    "population2015": 2649,
+    "populationChangePct": 17.97,
+    "annualGrowthPct": 3.54,
+    "populationSharePct": 1.93,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1695
+      },
+      {
+        "year": 1995,
+        "population": 2041
+      },
+      {
+        "year": 2000,
+        "population": 2240
+      },
+      {
+        "year": 2007,
+        "population": 2284
+      },
+      {
+        "year": 2010,
+        "population": 2538
+      },
+      {
+        "year": 2015,
+        "population": 2649
+      },
+      {
+        "year": 2020,
+        "population": 3125
+      }
+    ],
+    "households2015": 635,
+    "averageHouseholdSize2015": 4.17,
+    "households1990": 333,
+    "medianAge2015": 26.74,
+    "youthDependency2015": 48.72,
+    "oldAgeDependency2015": 8.49,
+    "areaRank": 17,
+    "populationRank": 26,
+    "densityPerKm2": 507,
+    "neighbors": [
+      {
+        "name": "Manggalang 1",
+        "slug": "manggalang-1"
+      },
+      {
+        "name": "Bignay 2",
+        "slug": "bignay-2"
+      },
+      {
+        "name": "Manggalang Tulo-Tulo",
+        "slug": "manggalang-tulo-tulo"
+      },
+      {
+        "name": "Manggalang Bantilan",
+        "slug": "manggalang-bantilan"
+      },
+      {
+        "name": "Poctol, San Juan, Batangas",
+        "slug": null
+      }
+    ],
+    "places": [
+      {
+        "name": "Kiling Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Manggalang Kiling counted 3,125 people in the 2020 census, 1.93% of Sariaya. That was an increase of 17.97% from 2,649 in 2015, or 3.54% a year. PhilAtlas estimates a reference point at 11.5 m above sea level. In 2015 there were 635 households, about 4.17 people each, and the median age was 26.74. Households grew from 333 in 1990 to 635 in 2015. On the municipal land-area table it covers 616.85 hectares, 17th by area and 26th by 2020 population. One of the coastal barangays on the municipal coastline list used by this site, along Tayabas Bay.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/manggalang-kiling.html",
+    "image": {
+      "src": "/images/barangays/sariaya-beach.jpg",
+      "alt": "Tayabas Bay beach in Sariaya, shown with Manggalang Kiling because the file does not name a barangay",
+      "credit": "Wikimedia Commons contributor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya_Beach.jpeg",
+      "scope": "coast",
+      "caption": "Tayabas Bay in Sariaya. The Commons file does not name the barangay, so this is a coast photograph, not a confirmed view of this barangay."
+    },
+    "gallery": []
+  },
+  "manggalang-tulo-tulo": {
+    "psgc": "0405645026",
+    "coordinates": {
+      "lat": 13.8909,
+      "lng": 121.4547
+    },
+    "elevationM": 36.4,
+    "population2015": 3112,
+    "populationChangePct": 3.12,
+    "annualGrowthPct": 0.65,
+    "populationSharePct": 1.98,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2084
+      },
+      {
+        "year": 1995,
+        "population": 2312
+      },
+      {
+        "year": 2000,
+        "population": 2357
+      },
+      {
+        "year": 2007,
+        "population": 2446
+      },
+      {
+        "year": 2010,
+        "population": 2769
+      },
+      {
+        "year": 2015,
+        "population": 3112
+      },
+      {
+        "year": 2020,
+        "population": 3209
+      }
+    ],
+    "households2015": 702,
+    "averageHouseholdSize2015": 4.43,
+    "households1990": 398,
+    "medianAge2015": 23.42,
+    "youthDependency2015": 55.07,
+    "oldAgeDependency2015": 6.76,
+    "areaRank": 16,
+    "populationRank": 24,
+    "densityPerKm2": 514,
+    "neighbors": [
+      {
+        "name": "Manggalang 1",
+        "slug": "manggalang-1"
+      },
+      {
+        "name": "Santa Catalina Sur, Candelaria",
+        "slug": null
+      },
+      {
+        "name": "Manggalang Bantilan",
+        "slug": "manggalang-bantilan"
+      },
+      {
+        "name": "Manggalang Kiling",
+        "slug": "manggalang-kiling"
+      }
+    ],
+    "places": [
+      {
+        "name": "Tulo-tulo Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Manggalang Tulo-Tulo counted 3,209 people in the 2020 census, 1.98% of Sariaya. That was an increase of 3.12% from 3,112 in 2015, or 0.65% a year. PhilAtlas estimates a reference point at 36.4 m above sea level. In 2015 there were 702 households, about 4.43 people each, and the median age was 23.42. Households grew from 398 in 1990 to 702 in 2015. On the municipal land-area table it covers 623.8 hectares, 16th by area and 24th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/manggalang-tulo-tulo.html",
+    "image": null,
+    "gallery": []
+  },
+  "montecillo": {
+    "psgc": "0405645029",
+    "coordinates": {
+      "lat": 13.8884,
+      "lng": 121.4764
+    },
+    "elevationM": 44.7,
+    "population2015": 4147,
+    "populationChangePct": 2.99,
+    "annualGrowthPct": 0.62,
+    "populationSharePct": 2.64,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2183
+      },
+      {
+        "year": 1995,
+        "population": 2583
+      },
+      {
+        "year": 2000,
+        "population": 2818
+      },
+      {
+        "year": 2007,
+        "population": 3366
+      },
+      {
+        "year": 2010,
+        "population": 3641
+      },
+      {
+        "year": 2015,
+        "population": 4147
+      },
+      {
+        "year": 2020,
+        "population": 4271
+      }
+    ],
+    "households2015": 908,
+    "averageHouseholdSize2015": 4.54,
+    "households1990": 391,
+    "medianAge2015": 24.03,
+    "youthDependency2015": 54.26,
+    "oldAgeDependency2015": 8.68,
+    "areaRank": 14,
+    "populationRank": 14,
+    "densityPerKm2": 648,
+    "neighbors": [
+      {
+        "name": "Manggalang 1",
+        "slug": "manggalang-1"
+      },
+      {
+        "name": "Bignay 2",
+        "slug": "bignay-2"
+      },
+      {
+        "name": "Bignay 1",
+        "slug": "bignay-1"
+      },
+      {
+        "name": "Lutucan Bata",
+        "slug": "lutucan-bata"
+      },
+      {
+        "name": "Concepcion Palasan",
+        "slug": "concepcion-palasan"
+      },
+      {
+        "name": "Lutucan Malabag",
+        "slug": "lutucan-malabag"
+      }
+    ],
+    "places": [
+      {
+        "name": "Montecillo Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Alice Guest House",
+        "kind": "Lodging",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Montecillo counted 4,271 people in the 2020 census, 2.64% of Sariaya. That was an increase of 2.99% from 4,147 in 2015, or 0.62% a year. PhilAtlas estimates a reference point at 44.7 m above sea level. In 2015 there were 908 households, about 4.54 people each, and the median age was 24.03. Households grew from 391 in 1990 to 908 in 2015. On the municipal land-area table it covers 658.79 hectares, 14th by area and 14th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/montecillo.html",
+    "image": null,
+    "gallery": []
+  },
+  "morong": {
+    "psgc": "0405645030",
+    "coordinates": {
+      "lat": 13.9328,
+      "lng": 121.549
+    },
+    "elevationM": 72.8,
+    "population2015": 1833,
+    "populationChangePct": 14.46,
+    "annualGrowthPct": 2.88,
+    "populationSharePct": 1.3,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1443
+      },
+      {
+        "year": 1995,
+        "population": 1429
+      },
+      {
+        "year": 2000,
+        "population": 1465
+      },
+      {
+        "year": 2007,
+        "population": 1594
+      },
+      {
+        "year": 2010,
+        "population": 1697
+      },
+      {
+        "year": 2015,
+        "population": 1833
+      },
+      {
+        "year": 2020,
+        "population": 2098
+      }
+    ],
+    "households2015": 490,
+    "averageHouseholdSize2015": 3.73,
+    "households1990": 278,
+    "medianAge2015": 25.06,
+    "youthDependency2015": 51.83,
+    "oldAgeDependency2015": 7.57,
+    "areaRank": 33,
+    "populationRank": 35,
+    "densityPerKm2": 483,
+    "neighbors": [
+      {
+        "name": "Gibanga",
+        "slug": "gibanga"
+      },
+      {
+        "name": "Isabang, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Antipolo",
+        "slug": "antipolo"
+      },
+      {
+        "name": "Bucal",
+        "slug": "bucal"
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      },
+      {
+        "name": "Talaan Pantoc",
+        "slug": "talaan-pantoc"
+      },
+      {
+        "name": "Ilayang Talim, Lucena",
+        "slug": null
+      }
+    ],
+    "places": [
+      {
+        "name": "Morong Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Morong counted 2,098 people in the 2020 census, 1.3% of Sariaya. That was an increase of 14.46% from 1,833 in 2015, or 2.88% a year. PhilAtlas estimates a reference point at 72.8 m above sea level. In 2015 there were 490 households, about 3.73 people each, and the median age was 25.06. Households grew from 278 in 1990 to 490 in 2015. On the municipal land-area table it covers 434.53 hectares, 33rd by area and 35th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/morong.html",
+    "image": {
+      "src": "/images/barangays/morong-school.jpg",
+      "alt": "Facade of the Morong Gabaldon schoolhouse",
+      "credit": "JJ Carpio",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JC_Morong_1.jpg",
+      "scope": "place",
+      "caption": "Morong Gabaldon-type schoolhouse."
+    },
+    "gallery": []
+  },
+  "pili": {
+    "psgc": "0405645032",
+    "coordinates": {
+      "lat": 13.9504,
+      "lng": 121.537
+    },
+    "elevationM": 128.9,
+    "population2015": 3949,
+    "populationChangePct": 6.25,
+    "annualGrowthPct": 1.29,
+    "populationSharePct": 2.59,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1747
+      },
+      {
+        "year": 1995,
+        "population": 2119
+      },
+      {
+        "year": 2000,
+        "population": 2670
+      },
+      {
+        "year": 2007,
+        "population": 3007
+      },
+      {
+        "year": 2010,
+        "population": 3070
+      },
+      {
+        "year": 2015,
+        "population": 3949
+      },
+      {
+        "year": 2020,
+        "population": 4196
+      }
+    ],
+    "households2015": 875,
+    "averageHouseholdSize2015": 4.51,
+    "households1990": 355,
+    "medianAge2015": 24.32,
+    "youthDependency2015": 49.72,
+    "oldAgeDependency2015": 6.74,
+    "areaRank": 29,
+    "populationRank": 15,
+    "densityPerKm2": 935,
+    "neighbors": [
+      {
+        "name": "Barangay 5 (Poblacion)",
+        "slug": "barangay-5"
+      },
+      {
+        "name": "Barangay 4 (Poblacion)",
+        "slug": "barangay-4"
+      },
+      {
+        "name": "Gibanga",
+        "slug": "gibanga"
+      },
+      {
+        "name": "Balubal",
+        "slug": "balubal"
+      },
+      {
+        "name": "Barangay 1 (Poblacion)",
+        "slug": "barangay-1"
+      },
+      {
+        "name": "Bucal",
+        "slug": "bucal"
+      },
+      {
+        "name": "Morong",
+        "slug": "morong"
+      },
+      {
+        "name": "Tumbaga 1",
+        "slug": "tumbaga-1"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pili Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Pili National High School",
+        "kind": "School",
+        "source": "OpenStreetMap",
+        "note": "The place name points here. The mapped coordinate falls inside the Morong outline. Atlas boundaries are a guide, not a surveyed lot line."
+      },
+      {
+        "name": "Jesus Empowered Family Church",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Pili counted 4,196 people in the 2020 census, 2.59% of Sariaya. That was an increase of 6.25% from 3,949 in 2015, or 1.29% a year. PhilAtlas estimates a reference point at 128.9 m above sea level. In 2015 there were 875 households, about 4.51 people each, and the median age was 24.32. Households grew from 355 in 1990 to 875 in 2015. On the municipal land-area table it covers 448.54 hectares, 29th by area and 15th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/pili.html",
+    "image": null,
+    "gallery": []
+  },
+  "sampaloc-1": {
+    "psgc": "0405645039",
+    "coordinates": {
+      "lat": 13.9905,
+      "lng": 121.5116
+    },
+    "elevationM": 393.6,
+    "population2015": 2608,
+    "populationChangePct": -0.19,
+    "annualGrowthPct": -0.04,
+    "populationSharePct": 1.61,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1472
+      },
+      {
+        "year": 1995,
+        "population": 1636
+      },
+      {
+        "year": 2000,
+        "population": 1681
+      },
+      {
+        "year": 2007,
+        "population": 1955
+      },
+      {
+        "year": 2010,
+        "population": 2705
+      },
+      {
+        "year": 2015,
+        "population": 2608
+      },
+      {
+        "year": 2020,
+        "population": 2603
+      }
+    ],
+    "households2015": 648,
+    "averageHouseholdSize2015": 4.02,
+    "households1990": 308,
+    "medianAge2015": 24.1,
+    "youthDependency2015": 54.4,
+    "oldAgeDependency2015": 7.38,
+    "areaRank": 4,
+    "populationRank": 31,
+    "densityPerKm2": 251,
+    "neighbors": [
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Mamala 1",
+        "slug": "mamala-1"
+      },
+      {
+        "name": "Mamala 2",
+        "slug": "mamala-2"
+      },
+      {
+        "name": "Sampaloc Bogon",
+        "slug": "sampaloc-bogon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Saint Francis High School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sampaloc I Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Sampaloc 1 counted 2,603 people in the 2020 census, 1.61% of Sariaya. That was a decrease of 0.19% from 2,608 in 2015, or -0.04% a year. PhilAtlas estimates a reference point at 393.6 m above sea level. In 2015 there were 648 households, about 4.02 people each, and the median age was 24.1. Households grew from 308 in 1990 to 648 in 2015. On the municipal land-area table it covers 1,037.26 hectares, 4th by area and 31st by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/sampaloc-1.html",
+    "image": null,
+    "gallery": []
+  },
+  "sampaloc-2": {
+    "psgc": "0405645040",
+    "coordinates": {
+      "lat": 13.9575,
+      "lng": 121.5091
+    },
+    "elevationM": 194.0,
+    "population2015": 6113,
+    "populationChangePct": 12.25,
+    "annualGrowthPct": 2.46,
+    "populationSharePct": 4.24,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 3835
+      },
+      {
+        "year": 1995,
+        "population": 2971
+      },
+      {
+        "year": 2000,
+        "population": 4078
+      },
+      {
+        "year": 2007,
+        "population": 5140
+      },
+      {
+        "year": 2010,
+        "population": 6420
+      },
+      {
+        "year": 2015,
+        "population": 6113
+      },
+      {
+        "year": 2020,
+        "population": 6862
+      }
+    ],
+    "households2015": 1450,
+    "averageHouseholdSize2015": 4.2,
+    "households1990": 723,
+    "medianAge2015": 24.53,
+    "youthDependency2015": 49.01,
+    "oldAgeDependency2015": 7.53,
+    "areaRank": 5,
+    "populationRank": 5,
+    "densityPerKm2": 671,
+    "neighbors": [
+      {
+        "name": "Barangay 2 (Poblacion)",
+        "slug": "barangay-2"
+      },
+      {
+        "name": "Barangay 1 (Poblacion)",
+        "slug": "barangay-1"
+      },
+      {
+        "name": "Sampaloc 1",
+        "slug": "sampaloc-1"
+      },
+      {
+        "name": "Mamala 2",
+        "slug": "mamala-2"
+      },
+      {
+        "name": "Janagdong 1",
+        "slug": "janagdong-1"
+      },
+      {
+        "name": "Tumbaga 1",
+        "slug": "tumbaga-1"
+      },
+      {
+        "name": "Tumbaga 2",
+        "slug": "tumbaga-2"
+      },
+      {
+        "name": "Sampaloc Santo Cristo",
+        "slug": "sampaloc-santo-cristo"
+      },
+      {
+        "name": "Sampaloc Bogon",
+        "slug": "sampaloc-bogon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sampaloc 2 Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Governor Natalio and Susana Enriquez Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Monastery of Saint Clare",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Sampaloc 2 counted 6,862 people in the 2020 census, 4.24% of Sariaya. That was an increase of 12.25% from 6,113 in 2015, or 2.46% a year. PhilAtlas estimates a reference point at 194.0 m above sea level. In 2015 there were 1,450 households, about 4.2 people each, and the median age was 24.53. Households grew from 723 in 1990 to 1,450 in 2015. On the municipal land-area table it covers 1,023.24 hectares, 5th by area and 5th by 2020 population. Local civic notes place the newer municipal hall complex in this area, separate from the 1930s Art Deco hall in the poblacion.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/sampaloc-2.html",
+    "image": null,
+    "gallery": []
+  },
+  "sampaloc-bogon": {
+    "psgc": "0405645038",
+    "coordinates": {
+      "lat": 14.0123,
+      "lng": 121.4994
+    },
+    "elevationM": 597.8,
+    "population2015": 1035,
+    "populationChangePct": 21.26,
+    "annualGrowthPct": 4.14,
+    "populationSharePct": 0.78,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 765
+      },
+      {
+        "year": 1995,
+        "population": 789
+      },
+      {
+        "year": 2000,
+        "population": 812
+      },
+      {
+        "year": 2007,
+        "population": 913
+      },
+      {
+        "year": 2010,
+        "population": 907
+      },
+      {
+        "year": 2015,
+        "population": 1035
+      },
+      {
+        "year": 2020,
+        "population": 1255
+      }
+    ],
+    "households2015": 272,
+    "averageHouseholdSize2015": 3.81,
+    "households1990": 159,
+    "medianAge2015": 26.88,
+    "youthDependency2015": 46.04,
+    "oldAgeDependency2015": 8.67,
+    "areaRank": 1,
+    "populationRank": 39,
+    "densityPerKm2": 75,
+    "neighbors": [
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Mamala 1",
+        "slug": "mamala-1"
+      },
+      {
+        "name": "Sampaloc 1",
+        "slug": "sampaloc-1"
+      },
+      {
+        "name": "Gibanga, Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Lita (Poblacion), Tayabas",
+        "slug": null
+      },
+      {
+        "name": "Sampaloc Santo Cristo",
+        "slug": "sampaloc-santo-cristo"
+      },
+      {
+        "name": "Concepcion Banahaw",
+        "slug": "concepcion-banahaw"
+      },
+      {
+        "name": "Concepcion Pinagbakuran",
+        "slug": "concepcion-pinagbakuran"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bogon Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Sampaloc Bogon counted 1,255 people in the 2020 census, 0.78% of Sariaya. That was an increase of 21.26% from 1,035 in 2015, or 4.14% a year. PhilAtlas estimates a reference point at 597.8 m above sea level. In 2015 there were 272 households, about 3.81 people each, and the median age was 26.88. Households grew from 159 in 1990 to 272 in 2015. On the municipal land-area table it covers 1,675.03 hectares, 1st by area and 39th by 2020 population. Largest barangay on the municipal land-area table, at 1,675.03 hectares, sharing the Banahaw high country with Concepcion Banahaw. PhilAtlas’s reference point is estimated at 597.8 m.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/sampaloc-bogon.html",
+    "image": {
+      "src": "/images/barangays/banahaw-range.jpg",
+      "alt": "Mount Banahaw and Mount San Cristobal protected landscape",
+      "credit": "Floro granada",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Banahaw_and_Mount_San_Cristobal.jpg",
+      "scope": "range",
+      "caption": "Mount Banahaw and Mount San Cristobal. This is the protected landscape, not a street view inside the barangay. Wikipedia places the town’s highest ground, about 1,200 m, in Concepcion Banahaw and Sampaloc Bogon."
+    },
+    "gallery": []
+  },
+  "sampaloc-santo-cristo": {
+    "psgc": "0405645041",
+    "coordinates": {
+      "lat": 13.9423,
+      "lng": 121.4934
+    },
+    "elevationM": 140.4,
+    "population2015": 8953,
+    "populationChangePct": 0.6,
+    "annualGrowthPct": 0.13,
+    "populationSharePct": 5.56,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 4405
+      },
+      {
+        "year": 1995,
+        "population": 5245
+      },
+      {
+        "year": 2000,
+        "population": 6086
+      },
+      {
+        "year": 2007,
+        "population": 7109
+      },
+      {
+        "year": 2010,
+        "population": 8054
+      },
+      {
+        "year": 2015,
+        "population": 8953
+      },
+      {
+        "year": 2020,
+        "population": 9007
+      }
+    ],
+    "households2015": 1932,
+    "averageHouseholdSize2015": 4.63,
+    "households1990": 813,
+    "medianAge2015": 24.04,
+    "youthDependency2015": 51.64,
+    "oldAgeDependency2015": 5.57,
+    "areaRank": 7,
+    "populationRank": 1,
+    "densityPerKm2": 989,
+    "neighbors": [
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Janagdong 1",
+        "slug": "janagdong-1"
+      },
+      {
+        "name": "Concepcion 1",
+        "slug": "concepcion-1"
+      },
+      {
+        "name": "Concepcion Palasan",
+        "slug": "concepcion-palasan"
+      },
+      {
+        "name": "Lutucan 1",
+        "slug": "lutucan-1"
+      },
+      {
+        "name": "Concepcion Pinagbakuran",
+        "slug": "concepcion-pinagbakuran"
+      },
+      {
+        "name": "Sampaloc Bogon",
+        "slug": "sampaloc-bogon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Santo Cristo Barangay Hall",
+        "kind": "Civic",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Santo Cristo Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Santo Cristo Police Assistance Center",
+        "kind": "Safety",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Virgin Mary Santa Cecilia Chapel",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Sampaloc Santo Cristo counted 9,007 people in the 2020 census, 5.56% of Sariaya. That was an increase of 0.60% from 8,953 in 2015, or 0.13% a year. PhilAtlas estimates a reference point at 140.4 m above sea level. In 2015 there were 1,932 households, about 4.63 people each, and the median age was 24.04. Households grew from 813 in 1990 to 1,932 in 2015. On the municipal land-area table it covers 911.11 hectares, 7th by area and 1st by 2020 population. Most populous barangay in the 2020 census, with 9,007 people.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/sampaloc-santo-cristo.html",
+    "image": null,
+    "gallery": []
+  },
+  "talaan-aplaya": {
+    "psgc": "0405645042",
+    "coordinates": {
+      "lat": 13.8872,
+      "lng": 121.5656
+    },
+    "elevationM": 16.0,
+    "population2015": 2980,
+    "populationChangePct": 1.04,
+    "annualGrowthPct": 0.22,
+    "populationSharePct": 1.86,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2245
+      },
+      {
+        "year": 1995,
+        "population": 2319
+      },
+      {
+        "year": 2000,
+        "population": 2547
+      },
+      {
+        "year": 2007,
+        "population": 2882
+      },
+      {
+        "year": 2010,
+        "population": 3164
+      },
+      {
+        "year": 2015,
+        "population": 2980
+      },
+      {
+        "year": 2020,
+        "population": 3011
+      }
+    ],
+    "households2015": 646,
+    "averageHouseholdSize2015": 4.61,
+    "households1990": 409,
+    "medianAge2015": 24.42,
+    "youthDependency2015": 53.37,
+    "oldAgeDependency2015": 8.41,
+    "areaRank": 20,
+    "populationRank": 29,
+    "densityPerKm2": 544,
+    "neighbors": [
+      {
+        "name": "Talaan Pantoc",
+        "slug": "talaan-pantoc"
+      },
+      {
+        "name": "Ransohan, Lucena",
+        "slug": null
+      },
+      {
+        "name": "Castañas",
+        "slug": "castanas"
+      },
+      {
+        "name": "Limbon",
+        "slug": "limbon"
+      }
+    ],
+    "places": [
+      {
+        "name": "Balai Loreta Resort",
+        "kind": "Heritage",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Talaan Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "CasadoR Beach Resort",
+        "kind": "Lodging",
+        "source": "Wander Era resort notes",
+        "note": "Listed at Sitio Kanluran, Talaan Aplaya."
+      }
+    ],
+    "summary": "Talaan Aplaya counted 3,011 people in the 2020 census, 1.86% of Sariaya. That was an increase of 1.04% from 2,980 in 2015, or 0.22% a year. PhilAtlas estimates a reference point at 16.0 m above sea level. In 2015 there were 646 households, about 4.61 people each, and the median age was 24.42. Households grew from 409 in 1990 to 646 in 2015. On the municipal land-area table it covers 553.67 hectares, 20th by area and 29th by 2020 population. CasadoR Beach Resort is listed at Sitio Kanluran, reached by the Eco-Tourism Road.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/talaan-aplaya.html",
+    "image": {
+      "src": "/images/barangays/sariaya-beach.jpg",
+      "alt": "Tayabas Bay beach in Sariaya, shown with Talaan Aplaya because the file does not name a barangay",
+      "credit": "Wikimedia Commons contributor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sariaya_Beach.jpeg",
+      "scope": "coast",
+      "caption": "Tayabas Bay in Sariaya. The Commons file does not name the barangay, so this is a coast photograph, not a confirmed view of this barangay."
+    },
+    "gallery": []
+  },
+  "talaan-pantoc": {
+    "psgc": "0405645043",
+    "coordinates": {
+      "lat": 13.9035,
+      "lng": 121.552
+    },
+    "elevationM": 27.2,
+    "population2015": 2185,
+    "populationChangePct": 6.27,
+    "annualGrowthPct": 1.29,
+    "populationSharePct": 1.43,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1318
+      },
+      {
+        "year": 1995,
+        "population": 1577
+      },
+      {
+        "year": 2000,
+        "population": 1800
+      },
+      {
+        "year": 2007,
+        "population": 1841
+      },
+      {
+        "year": 2010,
+        "population": 2089
+      },
+      {
+        "year": 2015,
+        "population": 2185
+      },
+      {
+        "year": 2020,
+        "population": 2322
+      }
+    ],
+    "households2015": 486,
+    "averageHouseholdSize2015": 4.5,
+    "households1990": 250,
+    "medianAge2015": 24.54,
+    "youthDependency2015": 48.64,
+    "oldAgeDependency2015": 7.65,
+    "areaRank": 37,
+    "populationRank": 34,
+    "densityPerKm2": 850,
+    "neighbors": [
+      {
+        "name": "Antipolo",
+        "slug": "antipolo"
+      },
+      {
+        "name": "Bucal",
+        "slug": "bucal"
+      },
+      {
+        "name": "Morong",
+        "slug": "morong"
+      },
+      {
+        "name": "Salinas, Lucena",
+        "slug": null
+      },
+      {
+        "name": "Ransohan, Lucena",
+        "slug": null
+      },
+      {
+        "name": "Limbon",
+        "slug": "limbon"
+      },
+      {
+        "name": "Talaan Aplaya",
+        "slug": "talaan-aplaya"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pantoc Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Talaan pantoc",
+        "kind": "Park",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Talaan Pantoc counted 2,322 people in the 2020 census, 1.43% of Sariaya. That was an increase of 6.27% from 2,185 in 2015, or 1.29% a year. PhilAtlas estimates a reference point at 27.2 m above sea level. In 2015 there were 486 households, about 4.5 people each, and the median age was 24.54. Households grew from 250 in 1990 to 486 in 2015. On the municipal land-area table it covers 273.33 hectares, 37th by area and 34th by 2020 population.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/talaanpantoc.html",
+    "image": {
+      "src": "/images/barangays/alcala-pantoc.jpg",
+      "alt": "Alcala Ancestral House in Barangay Pantoc, Sariaya",
+      "credit": "Jun pasa",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcala_Ancestral_House,_Brgy_Pantoc,_Sariaya.jpg",
+      "scope": "place",
+      "caption": "Alcala Ancestral House. The file title names Barangay Pantoc."
+    },
+    "gallery": []
+  },
+  "tumbaga-1": {
+    "psgc": "0405645044",
+    "coordinates": {
+      "lat": 13.9433,
+      "lng": 121.5237
+    },
+    "elevationM": 119.9,
+    "population2015": 4425,
+    "populationChangePct": 10.8,
+    "annualGrowthPct": 2.18,
+    "populationSharePct": 3.03,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 2217
+      },
+      {
+        "year": 1995,
+        "population": 2766
+      },
+      {
+        "year": 2000,
+        "population": 3130
+      },
+      {
+        "year": 2007,
+        "population": 3721
+      },
+      {
+        "year": 2010,
+        "population": 4213
+      },
+      {
+        "year": 2015,
+        "population": 4425
+      },
+      {
+        "year": 2020,
+        "population": 4903
+      }
+    ],
+    "households2015": 991,
+    "averageHouseholdSize2015": 4.4,
+    "households1990": 435,
+    "medianAge2015": 25.01,
+    "youthDependency2015": 50.43,
+    "oldAgeDependency2015": 7.83,
+    "areaRank": 23,
+    "populationRank": 11,
+    "densityPerKm2": 945,
+    "neighbors": [
+      {
+        "name": "Barangay 1 (Poblacion)",
+        "slug": "barangay-1"
+      },
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Bucal",
+        "slug": "bucal"
+      },
+      {
+        "name": "Pili",
+        "slug": "pili"
+      },
+      {
+        "name": "Tumbaga 2",
+        "slug": "tumbaga-2"
+      }
+    ],
+    "places": [
+      {
+        "name": "Tumbaga church ruins",
+        "kind": "Heritage",
+        "source": "Wikipedia – Sariaya tourism",
+        "note": "Extant wall of the early-18th-century church at the old Lumangbayan townsite."
+      },
+      {
+        "name": "Tumbaga I Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Sentrong Pamilihan ng Produktong Agrikultura sa Quezon",
+        "kind": "Market",
+        "source": "Wikipedia – Sariaya",
+        "note": "Agricultural bagsakan listed for Tumbaga 1."
+      },
+      {
+        "name": "Tumbaga 1 Brgy Outpost",
+        "kind": "Safety",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Franciscan Missionaries of Mary",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      },
+      {
+        "name": "Our Lady of Mount Carmel",
+        "kind": "Worship",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Tumbaga 1 counted 4,903 people in the 2020 census, 3.03% of Sariaya. That was an increase of 10.80% from 4,425 in 2015, or 2.18% a year. PhilAtlas estimates a reference point at 119.9 m above sea level. In 2015 there were 991 households, about 4.4 people each, and the median age was 25.01. Households grew from 435 in 1990 to 991 in 2015. On the municipal land-area table it covers 518.63 hectares, 23rd by area and 11th by 2020 population. The 1703 stone church and the Lumangbayan townsite are placed here. A 1743 earthquake brought down the belfry, and the Banahaw crater-lake wall then failed, destroying the settlement. The Sentrong Pamilihan bagsakan is the agricultural trading landmark listed for this barangay.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/tumbaga-1.html",
+    "image": {
+      "src": "/images/barangays/tumbaga-ruins.jpg",
+      "alt": "Extant wall of the Tumbaga church ruins in Sariaya",
+      "credit": "JJ Carpio",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tumbaga_Church_ruins_in_Sariaya,_Quezon_by_JC.jpg",
+      "scope": "place",
+      "caption": "Extant wall of the Tumbaga church ruins."
+    },
+    "gallery": [
+      {
+        "src": "/images/barangays/bagsakan.jpg",
+        "alt": "Sentrong Pamilihan ng Produktong Agrikultura in Sariaya",
+        "credit": "Ralff Nestor Nacor",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sentrong_Pamilihan_ng_Produktong_Agrikultura,_Sariaya,_Quezon,_Feb_2024.jpg",
+        "scope": "place",
+        "caption": "Sentrong Pamilihan agricultural trading center, listed with Tumbaga 1."
+      }
+    ]
+  },
+  "tumbaga-2": {
+    "psgc": "0405645045",
+    "coordinates": {
+      "lat": 13.9321,
+      "lng": 121.5139
+    },
+    "elevationM": 101.0,
+    "population2015": 1936,
+    "populationChangePct": 23.71,
+    "annualGrowthPct": 4.58,
+    "populationSharePct": 1.48,
+    "populationSeries": [
+      {
+        "year": 1990,
+        "population": 1181
+      },
+      {
+        "year": 1995,
+        "population": 1255
+      },
+      {
+        "year": 2000,
+        "population": 1452
+      },
+      {
+        "year": 2007,
+        "population": 1862
+      },
+      {
+        "year": 2010,
+        "population": 1670
+      },
+      {
+        "year": 2015,
+        "population": 1936
+      },
+      {
+        "year": 2020,
+        "population": 2395
+      }
+    ],
+    "households2015": 478,
+    "averageHouseholdSize2015": 4.05,
+    "households1990": 227,
+    "medianAge2015": 24.16,
+    "youthDependency2015": 49.76,
+    "oldAgeDependency2015": 5.62,
+    "areaRank": 35,
+    "populationRank": 33,
+    "densityPerKm2": 712,
+    "neighbors": [
+      {
+        "name": "Sampaloc 2",
+        "slug": "sampaloc-2"
+      },
+      {
+        "name": "Canda",
+        "slug": "canda"
+      },
+      {
+        "name": "Janagdong 1",
+        "slug": "janagdong-1"
+      },
+      {
+        "name": "Tumbaga 1",
+        "slug": "tumbaga-1"
+      }
+    ],
+    "places": [
+      {
+        "name": "Tumbaga II Elementary School",
+        "kind": "School",
+        "source": "OpenStreetMap"
+      }
+    ],
+    "summary": "Tumbaga 2 counted 2,395 people in the 2020 census, 1.48% of Sariaya. That was an increase of 23.71% from 1,936 in 2015, or 4.58% a year. PhilAtlas estimates a reference point at 101.0 m above sea level. In 2015 there were 478 households, about 4.05 people each, and the median age was 24.16. Households grew from 227 in 1990 to 478 in 2015. On the municipal land-area table it covers 336.41 hectares, 35th by area and 33rd by 2020 population. PhilAtlas records 2,395 residents in the 2020 census. Wikipedia’s barangay table still prints the 2015 count of 1,936 in this row.",
+    "philatlasUrl": "https://www.philatlas.com/luzon/r04a/quezon/sariaya/tumbaga-2.html",
+    "image": null,
+    "gallery": []
+  }
+}

@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "sariaya-glorietta",
+    "name": "Sariaya Glorietta",
+    "description": "Sariaya Gloretta, inaugurated on 30 December 1924 by Eusebio Cortez",
+    "address": "Sariaya Park",
+    "kind": "plaza",
+    "lat": 13.962751,
+    "lng": 121.524346
+  },
+  {
+    "id": "matilde-alcala-house",
+    "name": "Matilde Alcala House",
+    "description": "Built on 25 August 1932",
+    "address": "43 Magdami St.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "teodorico-raymunda-house",
+    "name": "Teodorico Raymunda House",
+    "description": "Built in the 1950s",
+    "address": "38 Argente St. cor. Magdami St.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "salvador-aba-o-house",
+    "name": "Salvador Abaño House",
+    "description": "",
+    "address": "Quezon Ave.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "delfin-and-pacing-emralinan-house",
+    "name": "Delfin and Pacing Emralinan House",
+    "description": "Built in the 1930s",
+    "address": "Quezon Ave.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "eulalio-and-elena-de-castro-house",
+    "name": "Eulalio and Elena de Castro House",
+    "description": "Built in the 1930s",
+    "address": "24 Quezon Ave.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "solis-oca-house",
+    "name": "Solis-Oca House",
+    "description": "Built in 1910; adaptive reuse as library",
+    "address": "37 Quezon Ave. cor. P. Gomez St.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "larry-baylen-house",
+    "name": "Larry Baylen House",
+    "description": "Built in the 1950s and formerly known as Dr. Rufino Oreta House",
+    "address": "P. Gomez cor. Magdami St.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "danila-rama-house",
+    "name": "Danila Rama House",
+    "description": "",
+    "address": "28 Magdami St.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "susan-cansanay-house",
+    "name": "Susan Cansanay House",
+    "description": "Built in the 1950s and formerly known as Doning Villocillo House",
+    "address": "31 Magdami St.",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "dr-jose-rizal-monument",
+    "name": "Dr Jose Rizal Monument",
+    "description": "Dr Jose Rizal Monument, inaugurated on 30 December 1924 by Eusebio Cortez",
+    "address": "Sariaya Park",
+    "kind": "plaza",
+    "lat": 13.962838,
+    "lng": 121.524036
+  },
+  {
+    "id": "municipio-de-sariaya",
+    "name": "Municipio de Sariaya",
+    "description": "Sariaya Municipal Town Hall, built in 1931 in Art Deco Style by Juan Arellano",
+    "address": "Rizal St.",
+    "kind": "civic",
+    "lat": 13.962785,
+    "lng": 121.523658
+  },
+  {
+    "id": "alcala-ancestral-house",
+    "name": "Alcala Ancestral House",
+    "description": "",
+    "address": "",
+    "kind": "house",
+    "lat": 13.873833,
+    "lng": 121.552306
+  },
+  {
+    "id": "emralino-rodriguez-ancestral-house",
+    "name": "Emralino-Rodriguez Ancestral House",
+    "description": "",
+    "address": "Mabini St.",
+    "kind": "house",
+    "lat": 13.962399,
+    "lng": 121.523642
+  },
+  {
+    "id": "dr-luis-b-manese-ancestral-house",
+    "name": "Dr. Luis B. Manese Ancestral House",
+    "description": "",
+    "address": "#1 Mabini cor. Daliz St.",
+    "kind": "house",
+    "lat": 13.962472,
+    "lng": 121.523986
+  },
+  {
+    "id": "isidro-palabrica-ancestral-house",
+    "name": "Isidro Palabrica Ancestral House",
+    "description": "",
+    "address": "Bonifacio St.",
+    "kind": "house",
+    "lat": 13.962364,
+    "lng": 121.524082
+  },
+  {
+    "id": "francisco-rodriguez-ancestral-house",
+    "name": "Francisco Rodriguez Ancestral House",
+    "description": "",
+    "address": "Bonifacio cor. Daliz Sts.",
+    "kind": "house",
+    "lat": 13.962583,
+    "lng": 121.524304
+  },
+  {
+    "id": "don-cayo-gala-ancestral-house",
+    "name": "Don Cayo Gala Ancestral House",
+    "description": "Don Cayo Gala Ancestral House, built after the 1950s",
+    "address": "Rizal cor. Daliz Sts.",
+    "kind": "house",
+    "lat": 13.962651,
+    "lng": 121.524747
+  },
+  {
+    "id": "gala-enriquez-ancestral-house",
+    "name": "Gala-Enriquez Ancestral House",
+    "description": "Gala-Enriquez Ancestral House, built after World War II",
+    "address": "Rizal cor. P. Gomez Sts.",
+    "kind": "house",
+    "lat": 13.962408,
+    "lng": 121.524784
+  },
+  {
+    "id": "algenio-house",
+    "name": "Algenio House",
+    "description": "Algenio House, built in the 1950s",
+    "address": "#43 P. Gomez St.",
+    "kind": "house",
+    "lat": 13.962213,
+    "lng": 121.524526
+  },
+  {
+    "id": "sariaya-bread-house-reception-hall",
+    "name": "Sariaya Bread House Reception Hall",
+    "description": "Sariaya Bread House Reception Hall, formerly Joseph Theater, built in 1950s",
+    "address": "Bonifacio cor. P. Gomez St.",
+    "kind": "house",
+    "lat": 13.962012,
+    "lng": 121.524366
+  },
+  {
+    "id": "ruins-of-gobernadorcillo-roman-reynoso-house",
+    "name": "Ruins of Gobernadorcillo Roman Reynoso House",
+    "description": "Ruins of Gobernadorcillo Roman Reynoso House, burned in 1944",
+    "address": "Argente cor. Bonifacio Sts.",
+    "kind": "ruins",
+    "lat": 13.96151,
+    "lng": 121.524513
+  },
+  {
+    "id": "de-torres-house",
+    "name": "De Torres House",
+    "description": "",
+    "address": "#20 Bonifacio St.",
+    "kind": "house",
+    "lat": 13.96117,
+    "lng": 121.524401
+  },
+  {
+    "id": "cita-de-la-torre-house",
+    "name": "Cita de la Torre House",
+    "description": "Cita de la Torre House, built in 1961",
+    "address": "Bonifacio Street",
+    "kind": "house",
+    "lat": 13.96089,
+    "lng": 121.524715
+  },
+  {
+    "id": "fructoso-alcala-house",
+    "name": "Fructoso Alcala House",
+    "description": "Fructoso Alcala House, owned by Crispulo Vargas",
+    "address": "Bonifacio cor. De la Cruz St.",
+    "kind": "house",
+    "lat": 13.960688,
+    "lng": 121.524694
+  },
+  {
+    "id": "gala-rodriguez-nhi-heritage-house",
+    "name": "Gala-Rodriguez NHI Heritage House",
+    "description": "Gala-Rodriguez Ancestral House, built in 1935 by Juan Nakpil, declared a National Heritage House by the National Historical Institute",
+    "address": "Rizal and Bonifacio Sts.",
+    "kind": "house",
+    "lat": 13.961968,
+    "lng": 121.524812
+  },
+  {
+    "id": "belarmino-lacandola-house",
+    "name": "Belarmino-Lacandola House",
+    "description": "Belarmino-Lacandola House, built in the 1950s",
+    "address": "#63 Mabini St.",
+    "kind": "house",
+    "lat": 13.962182,
+    "lng": 121.523739
+  },
+  {
+    "id": "obordo-house",
+    "name": "Obordo House",
+    "description": "Obordo House, built in the 1950s",
+    "address": "#64 Mabini Street",
+    "kind": "house",
+    "lat": 13.962064,
+    "lng": 121.523785
+  },
+  {
+    "id": "don-benito-cadiz-ancestral-house",
+    "name": "Don Benito Cadiz Ancestral House",
+    "description": "Don Benito Cadiz Ancestral House, built in the 1950s",
+    "address": "#71 Mabini Street",
+    "kind": "house",
+    "lat": 13.961763,
+    "lng": 121.524045
+  },
+  {
+    "id": "villadiego-ancestral-house",
+    "name": "Villadiego Ancestral House",
+    "description": "Villadiego Ancestral House, owned by Francis Buenafe",
+    "address": "#79 Mabini cor. Argente Street",
+    "kind": "house",
+    "lat": 13.960733,
+    "lng": 121.524148
+  },
+  {
+    "id": "baladad-valdeavilla-ancestral-house-sariaya-jpg",
+    "name": "Baladad-Valdeavilla Ancestral House Sariaya.JPG",
+    "description": "Baladad-Valdeavilla Ancestral House",
+    "address": "79 Mabini cor. Argente Streets",
+    "kind": "house",
+    "lat": 13.9611,
+    "lng": 121.524
+  },
+  {
+    "id": "religioso-de-villa-ancestral-house",
+    "name": "Religioso-De Villa Ancestral House",
+    "description": "Religioso-De Villa Ancestral House, beaux-art house built in the 1910s or 1920s",
+    "address": "#66 Rizal Street",
+    "kind": "house",
+    "lat": 13.960949,
+    "lng": 121.525213
+  },
+  {
+    "id": "mamala-i-elementary-school",
+    "name": "Mamala I Elementary School",
+    "description": "Gabaldon type schoolhouse",
+    "address": "Quezon Ave., Brgy. Mamala I",
+    "kind": "school",
+    "lat": 13.9939,
+    "lng": 121.5182
+  },
+  {
+    "id": "morong-elementary-school",
+    "name": "Morong Elementary School",
+    "description": "Gabaldon type schoolhouse",
+    "address": "Brgy. Morong",
+    "kind": "school",
+    "lat": 13.926379,
+    "lng": 121.553577
+  },
+  {
+    "id": "saint-francis-of-assisi-parish-church",
+    "name": "Saint Francis of Assisi Parish Church",
+    "description": "Saint Francis of Assisi Parish Church, built in 1748",
+    "address": "4322 Maharlika Highway, Sariaya, Quezon",
+    "kind": "church",
+    "lat": 13.9636,
+    "lng": 121.5235
+  },
+  {
+    "id": "st-joseph-academy-of-sariaya-quezon",
+    "name": "St. Joseph Academy of Sariaya Quezon",
+    "description": "St. Joseph Academy of Sariaya Quezon, built in 1921",
+    "address": "4322 Maharlika Highway, Sariaya, Quezon",
+    "kind": "school",
+    "lat": 13.9636,
+    "lng": 121.5235
+  },
+  {
+    "id": "parish-of-saint-joseph",
+    "name": "Parish of Saint Joseph",
+    "description": "Aglipayan Church (Iglesia Filipina Independiente)",
+    "address": "Rodriguez cor. Valderas Streets",
+    "kind": "church",
+    "lat": 13.964211,
+    "lng": 121.525739
+  },
+  {
+    "id": "sariaya-institute-main-building",
+    "name": "Sariaya Institute Main Building",
+    "description": "",
+    "address": "Rodriguez del Pilar/Gala Streets",
+    "kind": "school",
+    "lat": 13.965086,
+    "lng": 121.526037
+  },
+  {
+    "id": "silvi-o-valderas-ancestral-house",
+    "name": "Silviño Valderas Ancestral House",
+    "description": "",
+    "address": "Rodriguez Street",
+    "kind": "house",
+    "lat": 13.965087,
+    "lng": 121.525515
+  },
+  {
+    "id": "gregorio-luna-bitong-ancestral-house",
+    "name": "Gregorio Luna-Bitong Ancestral House",
+    "description": "",
+    "address": "Magdami cor. del Pilar Streets",
+    "kind": "house",
+    "lat": 13.965126,
+    "lng": 121.525177
+  },
+  {
+    "id": "lucinio-mendoza-ancestral-house",
+    "name": "Lucinio Mendoza Ancestral House",
+    "description": "",
+    "address": "del Pilar Street",
+    "kind": "house",
+    "lat": 13.965331,
+    "lng": 121.525259
+  },
+  {
+    "id": "ester-aldea-ancestral-house",
+    "name": "Ester Aldea Ancestral House",
+    "description": "",
+    "address": "Rodriguez Street",
+    "kind": "house",
+    "lat": 13.965173,
+    "lng": 121.525495
+  },
+  {
+    "id": "elenita-de-los-reyes-castillo-ancestral-house",
+    "name": "Elenita de los Reyes-Castillo Ancestral House",
+    "description": "",
+    "address": "#14 Gala Street",
+    "kind": "house",
+    "lat": 13.964786,
+    "lng": 121.52634
+  },
+  {
+    "id": "doring-alvarez-ancestral-house",
+    "name": "Doring Alvarez Ancestral House",
+    "description": "",
+    "address": "Valderas cor. Gala Streets",
+    "kind": "house",
+    "lat": 13.964124,
+    "lng": 121.526325
+  },
+  {
+    "id": "gloria-de-luna-ancestral-house",
+    "name": "Gloria de Luna Ancestral House",
+    "description": "",
+    "address": "Gala cor. General Luna Streets",
+    "kind": "house",
+    "lat": 13.963973,
+    "lng": 121.526583
+  },
+  {
+    "id": "panganiban-ancestral-house",
+    "name": "Panganiban Ancestral House",
+    "description": "",
+    "address": "Valderas Street",
+    "kind": "house",
+    "lat": 13.964349,
+    "lng": 121.527099
+  },
+  {
+    "id": "julieta-barradas-ancestral-house",
+    "name": "Julieta Barradas Ancestral House",
+    "description": "",
+    "address": "#17 Pablo Street",
+    "kind": "house",
+    "lat": 13.964847,
+    "lng": 121.526768
+  },
+  {
+    "id": "dra-felisa-luna-ancestral-house",
+    "name": "Dra. Felisa Luna Ancestral House",
+    "description": "",
+    "address": "Dr. Simeon Rodriguez Street",
+    "kind": "house",
+    "lat": 13.964902,
+    "lng": 121.526965
+  },
+  {
+    "id": "juliana-rama-ancestral-house",
+    "name": "Juliana Rama Ancestral House",
+    "description": "",
+    "address": "#5255 Dr. Simeon Rodriguez Street",
+    "kind": "house",
+    "lat": 13.965307,
+    "lng": 121.526856
+  },
+  {
+    "id": "estela-alcaneses-ancestral-house",
+    "name": "Estela Alcaneses Ancestral House",
+    "description": "",
+    "address": "Dr. Simeon Rodriguez Street",
+    "kind": "house",
+    "lat": 13.964794,
+    "lng": 121.527205
+  },
+  {
+    "id": "boy-dimacali-ancestral-house",
+    "name": "Boy Dimacali Ancestral House",
+    "description": "",
+    "address": "Aguas Street",
+    "kind": "house",
+    "lat": 13.964372,
+    "lng": 121.527595
+  },
+  {
+    "id": "nemesio-de-castro-ancestral-house",
+    "name": "Nemesio de Castro Ancestral House",
+    "description": "",
+    "address": "Aguas Street cor. Gen. Luna Streets",
+    "kind": "house",
+    "lat": 13.964228,
+    "lng": 121.527664
+  },
+  {
+    "id": "quevada-ancestral-house",
+    "name": "Quevada Ancestral House",
+    "description": "",
+    "address": "#113 Gen. Luna Street",
+    "kind": "house",
+    "lat": 13.964096,
+    "lng": 121.527337
+  },
+  {
+    "id": "diamante-ancestral-house",
+    "name": "Diamante Ancestral House",
+    "description": "",
+    "address": "#33 Gen. Luna Street",
+    "kind": "house",
+    "lat": 13.96461,
+    "lng": 121.529012
+  },
+  {
+    "id": "anastacia-pasahol-ancestral-house",
+    "name": "Anastacia Pasahol Ancestral House",
+    "description": "",
+    "address": "Gen. Luna Street",
+    "kind": "house",
+    "lat": 13.964729,
+    "lng": 121.529288
+  },
+  {
+    "id": "felisa-lacopia-ancestral-house",
+    "name": "Felisa Lacopia Ancestral House",
+    "description": "",
+    "address": "Gen. Luna cor. Caponpon Streets",
+    "kind": "house",
+    "lat": 13.964773,
+    "lng": 121.529417
+  },
+  {
+    "id": "sofia-mabulay-ancestral-house",
+    "name": "Sofia Mabulay Ancestral House",
+    "description": "",
+    "address": "Gen. Luna cor. Caponpon Streets",
+    "kind": "house",
+    "lat": 13.964815,
+    "lng": 121.529599
+  },
+  {
+    "id": "pedrito-laguartilla-ancestral-house",
+    "name": "Pedrito Laguartilla Ancestral House",
+    "description": "",
+    "address": "de Chavez cor. Caponpon Streets",
+    "kind": "house",
+    "lat": 13.965142,
+    "lng": 121.52908
+  },
+  {
+    "id": "pining-de-la-pe-a-simeon-gabiola-ancestral-house",
+    "name": "Pining de la Peña (Simeon Gabiola) Ancestral House",
+    "description": "",
+    "address": "#82 Caponpon Street",
+    "kind": "house",
+    "lat": 13.966084,
+    "lng": 121.528865
+  },
+  {
+    "id": "emang-villocillo-ancestral-house",
+    "name": "Emang Villocillo Ancestral House",
+    "description": "",
+    "address": "Arellano cor. de Chavez Streets",
+    "kind": "house",
+    "lat": 13.965039,
+    "lng": 121.528709
+  },
+  {
+    "id": "resurreccion-ancestral-house",
+    "name": "Resurreccion Ancestral House",
+    "description": "",
+    "address": "Arellano Street",
+    "kind": "house",
+    "lat": 13.965158,
+    "lng": 121.528622
+  },
+  {
+    "id": "avelino-and-jocelyn-ibarrola-ancestral-house",
+    "name": "Avelino and Jocelyn Ibarrola Ancestral House",
+    "description": "",
+    "address": "Gen. Luna Street",
+    "kind": "house",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "arturo-ella-ancestral-house",
+    "name": "Arturo Ella Ancestral House",
+    "description": "",
+    "address": "Valderas Street",
+    "kind": "house",
+    "lat": 13.964412,
+    "lng": 121.527358
+  },
+  {
+    "id": "familia-rodriguez-mausoleums",
+    "name": "Familia Rodriguez Mausoleums",
+    "description": "Mausoleums built for the Rodriguez family in 1914 and 1926.",
+    "address": "General Luna Street, Sariaya, Quezon Province",
+    "kind": "cemetery",
+    "lat": 13.96106,
+    "lng": 121.51955
+  },
+  {
+    "id": "municipal-cemetery",
+    "name": "Municipal Cemetery",
+    "description": "Sariaya's Municipal Cemetery near the town's Roman Catholic Cemetery.",
+    "address": "General Luna Street, Sariaya, Quezon Province",
+    "kind": "cemetery",
+    "lat": 13.96156,
+    "lng": 121.519546
+  },
+  {
+    "id": "roman-catholic-cemetery",
+    "name": "Roman Catholic Cemetery",
+    "description": "",
+    "address": "General Luna Street, Sariaya, Quezon Province",
+    "kind": "cemetery",
+    "lat": 13.961807,
+    "lng": 121.520122
+  },
+  {
+    "id": "old-town-cemetery",
+    "name": "Old Town Cemetery",
+    "description": "",
+    "address": "General Luna Street, Sariaya, Quezon Province",
+    "kind": "cemetery",
+    "lat": 13.961058,
+    "lng": 121.519582
+  },
+  {
+    "id": "asuncion-villota-house",
+    "name": "Asuncion Villota House",
+    "description": "Built in 1955.",
+    "address": "General Luna Street, Sariaya, Quezon Province",
+    "kind": "house",
+    "lat": 13.963059,
+    "lng": 121.522792
+  },
+  {
+    "id": "sonny-lacandalo-house",
+    "name": "Sonny Lacandalo House",
+    "description": "According to an inscription on the house, it was built on 11 April 1958.",
+    "address": "Reynoso Street, Sariaya, Quezon Province",
+    "kind": "house",
+    "lat": 13.963034,
+    "lng": 121.522305
+  },
+  {
+    "id": "elita-rama-vendiola-house",
+    "name": "Elita Rama Vendiola House",
+    "description": "",
+    "address": "Reynoso Street, Sariaya, Quezon Province",
+    "kind": "house",
+    "lat": 13.9632,
+    "lng": 121.522301
+  },
+  {
+    "id": "francisco-de-castro-house",
+    "name": "Francisco De Castro House",
+    "description": "",
+    "address": "006 Felino Street",
+    "kind": "house",
+    "lat": 13.963366,
+    "lng": 121.521693
+  },
+  {
+    "id": "maning-gagasa-house",
+    "name": "Maning Gagasa House",
+    "description": "",
+    "address": "68 P. Burgos Street",
+    "kind": "house",
+    "lat": 13.963712,
+    "lng": 121.520815
+  },
+  {
+    "id": "alca-eses-cadiz-ancestral-house",
+    "name": "Alcañeses-Cadiz Ancestral House",
+    "description": "Constructed in 1933.",
+    "address": "General Luna Corner P. Burgos Street",
+    "kind": "house",
+    "lat": 13.962571,
+    "lng": 121.521332
+  },
+  {
+    "id": "sariaya-credit-cooperative-corp-multi-purpose-building",
+    "name": "Sariaya Credit Cooperative Corp. Multi-Purpose Building",
+    "description": "Formerly Maximo Rodriguez Soils Laboratory",
+    "address": "General Luna Street",
+    "kind": "house",
+    "lat": 13.962633,
+    "lng": 121.521567
+  },
+  {
+    "id": "deogracias-alcala-ancestral-house",
+    "name": "Deogracias Alcala Ancestral House",
+    "description": "",
+    "address": "17 General Luna Street",
+    "kind": "house",
+    "lat": 13.962645,
+    "lng": 121.521661
+  },
+  {
+    "id": "dondon-rondollo-house",
+    "name": "Dondon Rondollo House",
+    "description": "",
+    "address": "General Luna Street",
+    "kind": "house",
+    "lat": 13.962696,
+    "lng": 121.521899
+  },
+  {
+    "id": "froilan-galera-ancestral-house",
+    "name": "Froilan Galera Ancestral House",
+    "description": "",
+    "address": "029 General Luna Street",
+    "kind": "house",
+    "lat": 13.962746,
+    "lng": 121.522156
+  },
+  {
+    "id": "gov-natalio-enriquez-house",
+    "name": "Gov. Natalio Enriquez House",
+    "description": "1932 Art Deco by Andres Luna de San Pedro",
+    "address": "General Luna corner Rizal Street",
+    "kind": "house",
+    "lat": 13.963395,
+    "lng": 121.524412
+  },
+  {
+    "id": "de-luna-house",
+    "name": "De Luna House",
+    "description": "",
+    "address": "Rizal corner Valderas Street",
+    "kind": "house",
+    "lat": 13.963672,
+    "lng": 121.524479
+  },
+  {
+    "id": "umilin-family-house",
+    "name": "Umilin Family House",
+    "description": "",
+    "address": "#22 Rizal Street",
+    "kind": "house",
+    "lat": 13.964168,
+    "lng": 121.524362
+  },
+  {
+    "id": "velasco-house",
+    "name": "Velasco House",
+    "description": "",
+    "address": "#20 Velasco Street",
+    "kind": "house",
+    "lat": 13.964249,
+    "lng": 121.524362
+  },
+  {
+    "id": "fransico-titic-house",
+    "name": "Fransico Titic House",
+    "description": "",
+    "address": "Rizal Street",
+    "kind": "house",
+    "lat": 13.964416,
+    "lng": 121.524293
+  },
+  {
+    "id": "dr-simeon-rodriguez-house",
+    "name": "Dr. Simeon Rodriguez House",
+    "description": "",
+    "address": "Rizal corner Valderas Streets",
+    "kind": "house",
+    "lat": 13.964603,
+    "lng": 121.524612
+  },
+  {
+    "id": "gregorio-cadiz-house",
+    "name": "Gregorio Cadiz House",
+    "description": "",
+    "address": "Rizal Street",
+    "kind": "house",
+    "lat": 13.964603,
+    "lng": 121.524462
+  },
+  {
+    "id": "felisa-quinto-house",
+    "name": "Felisa Quinto House",
+    "description": "",
+    "address": "Rizal Street",
+    "kind": "house",
+    "lat": 13.964697,
+    "lng": 121.52444
+  },
+  {
+    "id": "maaliw-family-house",
+    "name": "Maaliw Family House",
+    "description": "",
+    "address": "Rizal Street",
+    "kind": "house",
+    "lat": 13.964788,
+    "lng": 121.524405
+  },
+  {
+    "id": "auring-debuyo-torres-house",
+    "name": "Auring Debuyo Torres House",
+    "description": "",
+    "address": "Rizal corner Del Pilar Street",
+    "kind": "house",
+    "lat": 13.964895,
+    "lng": 121.524365
+  },
+  {
+    "id": "elandia-maleon",
+    "name": "Elandia Maleon",
+    "description": "",
+    "address": "",
+    "kind": "house",
+    "lat": 13.965025,
+    "lng": 121.52433
+  },
+  {
+    "id": "leonardo-de-guzman-house",
+    "name": "Leonardo de Guzman House",
+    "description": "",
+    "address": "# 60 Quezon Avenue",
+    "kind": "house",
+    "lat": 13.964994,
+    "lng": 121.524663
+  },
+  {
+    "id": "fortunato-fegalquin",
+    "name": "Fortunato Fegalquin",
+    "description": "# 52 Quezon Avenue",
+    "address": "# 60 Quezon Avenue",
+    "kind": "house",
+    "lat": 13.964994,
+    "lng": 121.524663
+  },
+  {
+    "id": "leonora-remojo-house",
+    "name": "Leonora Remojo House",
+    "description": "",
+    "address": "# 44 Quezon Avenue",
+    "kind": "house",
+    "lat": 13.96445,
+    "lng": 121.52468
+  },
+  {
+    "id": "don-lorenzo-de-villa-house",
+    "name": "Don Lorenzo de Villa House",
+    "description": "Formerly Don Manuel de Villa House",
+    "address": "#88 Quezon Avenue",
+    "kind": "house",
+    "lat": 13.964257,
+    "lng": 121.524739
+  },
+  {
+    "id": "deogeilo-de-la-torre-house",
+    "name": "Deogeilo de la Torre House",
+    "description": "",
+    "address": "Quezon Avenue",
+    "kind": "house",
+    "lat": 13.964145,
+    "lng": 121.52478
+  },
+  {
+    "id": "myra-tantay-house",
+    "name": "Myra Tantay House",
+    "description": "",
+    "address": "Quezon Avenue",
+    "kind": "house",
+    "lat": 13.964245,
+    "lng": 121.524956
+  },
+  {
+    "id": "colegio-de-santo-cristo-de-burgos",
+    "name": "Colegio de Santo Cristo de Burgos",
+    "description": "Formerly Felino de Luna House",
+    "address": "Quezon Avenue corner Velderas Street",
+    "kind": "school",
+    "lat": 13.964,
+    "lng": 121.525077
+  },
+  {
+    "id": "gloria-o-obuya-house",
+    "name": "Gloria O Obuya House",
+    "description": "Formerly Dionisio Dedace House",
+    "address": "Quezon Avenue corner Valderas Street",
+    "kind": "house",
+    "lat": 13.96395,
+    "lng": 121.524844
+  },
+  {
+    "id": "jaime-and-agnes-lim-house",
+    "name": "Jaime and Agnes Lim House",
+    "description": "Formerly Buendia Family house",
+    "address": "Quezon Avenue corner Valderas",
+    "kind": "house",
+    "lat": 13.963779,
+    "lng": 121.524873
+  },
+  {
+    "id": "nemesis-cell-phone-store",
+    "name": "Nemesis Cell Phone Store",
+    "description": "",
+    "address": "General Luna Street",
+    "kind": "house",
+    "lat": 13.963547,
+    "lng": 121.525308
+  },
+  {
+    "id": "orendain-family-house",
+    "name": "Orendain Family House",
+    "description": "",
+    "address": "General Luna street",
+    "kind": "house",
+    "lat": 13.963589,
+    "lng": 121.52538
+  },
+  {
+    "id": "pablo-manongsong-house",
+    "name": "Pablo Manongsong House",
+    "description": "Formerly Trillana Family House",
+    "address": "General Luna Street corner Magdami",
+    "kind": "house",
+    "lat": 13.963612,
+    "lng": 121.525482
+  },
+  {
+    "id": "united-church-of-christ-in-the-philippines",
+    "name": "United Church of Christ in the Philippines",
+    "description": "",
+    "address": "Magdami corner Valderas",
+    "kind": "church",
+    "lat": 13.964104,
+    "lng": 121.525324
+  },
+  {
+    "id": "gagolinan-house",
+    "name": "Gagolinan House",
+    "description": "",
+    "address": "# 14 Magdami Street",
+    "kind": "house",
+    "lat": 13.964326,
+    "lng": 121.525271
+  },
+  {
+    "id": "emerson-albiol-house",
+    "name": "Emerson Albiol House",
+    "description": "",
+    "address": "Magdami Street",
+    "kind": "house",
+    "lat": 13.96507,
+    "lng": 121.52503
+  },
+  {
+    "id": "jumawan-pabulayan-house",
+    "name": "Jumawan - Pabulayan House",
+    "description": "",
+    "address": "Magdami Street",
+    "kind": "house",
+    "lat": 13.965034,
+    "lng": 121.525043
+  },
+  {
+    "id": "ireneo-de-guzman-house",
+    "name": "Ireneo de Guzman House",
+    "description": "",
+    "address": "Magdami Street",
+    "kind": "house",
+    "lat": 13.96488,
+    "lng": 121.52507
+  },
+  {
+    "id": "romulo-relavito-house",
+    "name": "Romulo Relavito House",
+    "description": "",
+    "address": "Magdami Street",
+    "kind": "house",
+    "lat": 13.965039,
+    "lng": 121.524777
+  },
+  {
+    "id": "luisita-guardino-house",
+    "name": "Luisita Guardino House",
+    "description": "",
+    "address": "Del Pilar Street",
+    "kind": "house",
+    "lat": 13.96514,
+    "lng": 121.524756
+  },
+  {
+    "id": "amado-mendoza-house",
+    "name": "Amado Mendoza House",
+    "description": "",
+    "address": "#19 del Pilar Street",
+    "kind": "house",
+    "lat": 13.965348,
+    "lng": 121.525274
+  },
+  {
+    "id": "driz-ancestral-house",
+    "name": "Driz Ancestral House",
+    "description": "Constructed in 1950s",
+    "address": "92 Mabini cor. Dela Cruz Streets",
+    "kind": "house",
+    "lat": 13.9604,
+    "lng": 121.524
+  },
+  {
+    "id": "carlos-ancestral-house",
+    "name": "Carlos Ancestral House",
+    "description": "Constructed in 1940s",
+    "address": "30 Bonifacio cor. Argente Streets",
+    "kind": "house",
+    "lat": 13.9612,
+    "lng": 121.5244
+  },
+  {
+    "id": "cadiz-ancestral-house",
+    "name": "Cadiz Ancestral House",
+    "description": "Constructed in 1947 or 1949",
+    "address": "86 Mabini Street",
+    "kind": "house",
+    "lat": 13.9611,
+    "lng": 121.524
+  },
+  {
+    "id": "delos-reyes-family-ancestral-house",
+    "name": "Delos Reyes Family Ancestral House",
+    "description": "Constructed in early 1900s",
+    "address": "58 Mabini Street",
+    "kind": "house",
+    "lat": 13.9598,
+    "lng": 121.524
+  },
+  {
+    "id": "fernando-carlos-ancestral-house",
+    "name": "Fernando Carlos Ancestral House",
+    "description": "Constructed in 1949",
+    "address": "56 Mabini Street",
+    "kind": "house",
+    "lat": 13.9601,
+    "lng": 121.5243
+  },
+  {
+    "id": "palomado-house",
+    "name": "Palomado House",
+    "description": "Constructed in 1930s",
+    "address": "25 Bonifacio Street",
+    "kind": "house",
+    "lat": 13.9602,
+    "lng": 121.5248
+  },
+  {
+    "id": "severina-venal-ancestral-house",
+    "name": "Severina Venal Ancestral House",
+    "description": "Constructed in 1925",
+    "address": "8 Dela Cruz Street",
+    "kind": "house",
+    "lat": 13.9612,
+    "lng": 121.5266
+  },
+  {
+    "id": "rosendo-venal-house",
+    "name": "Rosendo Venal House",
+    "description": "Constructed in 1800s",
+    "address": "66 Rizal Street",
+    "kind": "house",
+    "lat": 13.9609,
+    "lng": 121.5252
+  },
+  {
+    "id": "attorney-abanilla-ancestral-house",
+    "name": "Attorney Abanilla Ancestral House",
+    "description": "Constructed sometime between 1930s and 1940s",
+    "address": "26 Bonifacio Street",
+    "kind": "house",
+    "lat": 13.96,
+    "lng": 121.5246
+  },
+  {
+    "id": "jose-anselmo-salameda-ancestral-house",
+    "name": "Jose Anselmo Salameda Ancestral House",
+    "description": "Constructed sometime between 1940s and 1960s",
+    "address": "82 Rizal Street",
+    "kind": "house",
+    "lat": 13.9605,
+    "lng": 121.5252
+  },
+  {
+    "id": "mameng-castillo-ancestral-house",
+    "name": "Mameng Castillo Ancestral House",
+    "description": "Constructed in 1912",
+    "address": "34-B Mabini cor. Kasadya Streets",
+    "kind": "house",
+    "lat": 13.9596,
+    "lng": 121.5242
+  },
+  {
+    "id": "dr-erlinda-salagoste",
+    "name": "Dr. Erlinda Salagoste",
+    "description": "Constructed in 1920s",
+    "address": "29 Kasadya Street",
+    "kind": "house",
+    "lat": 13.9598,
+    "lng": 121.5246
+  },
+  {
+    "id": "auring-maleon-ancestral-house",
+    "name": "Auring Maleon Ancestral House",
+    "description": "",
+    "address": "Dela Cruz Street",
+    "kind": "house",
+    "lat": 13.9606,
+    "lng": 121.5252
+  },
+  {
+    "id": "belen-tan-ancestral-house",
+    "name": "Belen Tan Ancestral House",
+    "description": "",
+    "address": "Rizal cor. Argente Streets",
+    "kind": "house",
+    "lat": 13.9614,
+    "lng": 121.5251
+  },
+  {
+    "id": "abrihan-anccestral-house",
+    "name": "Abrihan Anccestral House",
+    "description": "Constructed sometime between 1940s and 1950s",
+    "address": "60-A Mabini Street",
+    "kind": "house",
+    "lat": 13.9597,
+    "lng": 121.524
+  },
+  {
+    "id": "ramos-ancestral-house",
+    "name": "Ramos Ancestral House",
+    "description": "Constructed in 1950s",
+    "address": "10 Dela Cruz Street",
+    "kind": "house",
+    "lat": 13.9608,
+    "lng": 121.5249
+  },
+  {
+    "id": "gabaldon-building-sariaya-east-elementary-school",
+    "name": "Gabaldon Building, Sariaya East Elementary School",
+    "description": "Built in 1917",
+    "address": "Rodriguez and Argente Streets",
+    "kind": "school",
+    "lat": 13.96178,
+    "lng": 121.527171
+  },
+  {
+    "id": "home-economics-building-sariaya-east-elementary-school",
+    "name": "Home Economics Building, Sariaya East Elementary School",
+    "description": "Built in 1940",
+    "address": "Gala corner Argente Streets",
+    "kind": "school",
+    "lat": 13.962257,
+    "lng": 121.527316
+  },
+  {
+    "id": "flagpole-sariaya-east-elementary-school",
+    "name": "Flagpole, Sariaya East Elementary School",
+    "description": "Built in 1925",
+    "address": "Gala Street",
+    "kind": "school",
+    "lat": 13.961896,
+    "lng": 121.527136
+  },
+  {
+    "id": "two-old-fountains-sariaya-east-elementary-school",
+    "name": "Two Old Fountains, Sariaya East Elementary School",
+    "description": "",
+    "address": "Gala Street",
+    "kind": "school",
+    "lat": 13.961934,
+    "lng": 121.527049
+  },
+  {
+    "id": "old-fence-sariaya-east-elementary-school",
+    "name": "Old Fence, Sariaya East Elementary School",
+    "description": "",
+    "address": "Argente and Rodriguez Street",
+    "kind": "school",
+    "lat": 13.961972,
+    "lng": 121.527032
+  },
+  {
+    "id": "administration-building-sariaya-east-elementary-school",
+    "name": "Administration Building, Sariaya East Elementary School",
+    "description": "Built in 1917",
+    "address": "Argente and Rodriguez Street",
+    "kind": "school",
+    "lat": 13.962103,
+    "lng": 121.526817
+  },
+  {
+    "id": "trade-building-sariaya-east-elementary-school",
+    "name": "Trade Building, Sariaya East Elementary School",
+    "description": "Built in 1917",
+    "address": "Argente and Rodriguez Street",
+    "kind": "school",
+    "lat": 13.962505,
+    "lng": 121.527259
+  },
+  {
+    "id": "intermediate-building-sariaya-east-elementary-school",
+    "name": "Intermediate Building, Sariaya East Elementary School",
+    "description": "Built during the postwar years",
+    "address": "Argente and Rodriguez Streets",
+    "kind": "school",
+    "lat": 13.962525,
+    "lng": 121.526707
+  },
+  {
+    "id": "annex-building-sariaya-east-elementary-school",
+    "name": "Annex Building, Sariaya East Elementary School",
+    "description": "Built during the postwar years",
+    "address": "P. Gomez Street",
+    "kind": "school",
+    "lat": 13.962669,
+    "lng": 121.526645
+  },
+  {
+    "id": "godofredo-labitoria-ancestral-house",
+    "name": "Godofredo Labitoria Ancestral House",
+    "description": "",
+    "address": "Daliz cor. Gala Streets",
+    "kind": "house",
+    "lat": 13.963217,
+    "lng": 121.526099
+  },
+  {
+    "id": "milena-luna-magadia-ancestral-house",
+    "name": "Milena Luna Magadia Ancestral House",
+    "description": "Built in the 1960s",
+    "address": "Daliz cor. Gala Streets",
+    "kind": "house",
+    "lat": 13.963228,
+    "lng": 121.526143
+  },
+  {
+    "id": "pury-palomera-ancestral-house",
+    "name": "Pury Palomera Ancestral House",
+    "description": "Built in the 1920s",
+    "address": "Daliz Street",
+    "kind": "house",
+    "lat": 13.963297,
+    "lng": 121.526937
+  },
+  {
+    "id": "salvador-salcedo-ancestral-house",
+    "name": "Salvador Salcedo Ancestral House",
+    "description": "",
+    "address": "Daliz Street",
+    "kind": "house",
+    "lat": 13.963452,
+    "lng": 121.526932
+  },
+  {
+    "id": "unknown-ancestral-house-in-22-pablo-street",
+    "name": "Unknown Ancestral House in #22 Pablo Street",
+    "description": "Built during the postwar years",
+    "address": "#22 Pablo Street",
+    "kind": "house",
+    "lat": 13.963452,
+    "lng": 121.526932
+  },
+  {
+    "id": "baysa-villoso-family-ancestral-house",
+    "name": "Baysa-Villoso Family Ancestral House",
+    "description": "Built in 1927",
+    "address": "General Luna Street",
+    "kind": "house",
+    "lat": 13.963935,
+    "lng": 121.527284
+  },
+  {
+    "id": "manolito-cerrudo-ancestral-house",
+    "name": "Manolito Cerrudo Ancestral House",
+    "description": "Built in 1930s",
+    "address": "#122 General Luna Street",
+    "kind": "house",
+    "lat": 13.963941,
+    "lng": 121.527681
+  },
+  {
+    "id": "juliana-de-luna-ancestral-house",
+    "name": "Juliana de Luna Ancestral House",
+    "description": "",
+    "address": "General Luna Street",
+    "kind": "house",
+    "lat": 13.963687,
+    "lng": 121.52638
+  },
+  {
+    "id": "juanito-and-rexie-manigbas-ancestral-house",
+    "name": "Juanito and Rexie Manigbas Ancestral House",
+    "description": "Built in the early 1960s",
+    "address": "Daliz Street",
+    "kind": "house",
+    "lat": 13.963681,
+    "lng": 121.528357
+  },
+  {
+    "id": "angelita-rama-ancestral-house",
+    "name": "Angelita Rama Ancestral House",
+    "description": "Built in the 1940s",
+    "address": "Rodriguez corner Daliz Street",
+    "kind": "house",
+    "lat": 13.962961,
+    "lng": 121.525875
+  },
+  {
+    "id": "biscocho-gala-ancestral-house",
+    "name": "Biscocho-Gala Ancestral House",
+    "description": "Built in the 1950s",
+    "address": "Rodriguez Street",
+    "kind": "house",
+    "lat": 13.962882,
+    "lng": 121.52593
+  },
+  {
+    "id": "pabling-sia-ancestral-house",
+    "name": "Pabling Sia Ancestral House",
+    "description": "Built in the 1930s",
+    "address": "#87 General Luna Street",
+    "kind": "house",
+    "lat": 13.963645,
+    "lng": 121.526248
+  },
+  {
+    "id": "dr-restituto-palomera-ancestral-house",
+    "name": "Dr. Restituto Palomera Ancestral House",
+    "description": "Built in the 1950s",
+    "address": "General Luna Street",
+    "kind": "house",
+    "lat": 13.963703,
+    "lng": 121.526462
+  },
+  {
+    "id": "tumbaga-ruins",
+    "name": "Tumbaga Ruins",
+    "description": "Ruins of the Tumbaga church circa 1703. Abandoned due to frequent Moro raids and an earthquake in 1743",
+    "address": "Mabini Street",
+    "kind": "church",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "id": "our-lady-of-mount-carmel-seminary",
+    "name": "Our Lady of Mount Carmel Seminary",
+    "description": "Established in 1942 by Bishop Alfredo Versoza. Notable alumni include Cardinal Ricardo Vidal and Archbishop Angel Lagdameo <sup>[1]</sup>",
+    "address": "Mabini Street",
+    "kind": "church",
+    "lat": 13.954776,
+    "lng": 121.523977
+  },
+  {
+    "id": "do-a-margarita-rodriguez-house",
+    "name": "Doña Margarita Rodriguez House",
+    "description": "Beaux style architecture house built around the 1950s",
+    "address": "Rizal St.",
+    "kind": "house",
+    "lat": 13.963109,
+    "lng": 121.524867
+  },
+  {
+    "id": "don-lucio-rodriguez-house",
+    "name": "Don Lucio Rodriguez House",
+    "description": "Built in 1910s",
+    "address": "Rizal St.",
+    "kind": "house",
+    "lat": 13.963012,
+    "lng": 121.524902
+  },
+  {
+    "id": "don-catalino-rodriguez-house",
+    "name": "Don Catalino Rodriguez House",
+    "description": "Declared by the National Historical Commission of the Philippines as a Heritage House; built in 1922",
+    "address": "Rizal St. cor. Daliz St. cor. Quezon Ave.",
+    "kind": "house",
+    "lat": 13.96293,
+    "lng": 121.524988
+  },
+  {
+    "id": "mariano-enriquez-house",
+    "name": "Mariano Enriquez House",
+    "description": "Built in the 1930s",
+    "address": "Rizal St.",
+    "kind": "house",
+    "lat": 13.961296,
+    "lng": 121.525348
+  },
+  {
+    "id": "carlos-tan-house",
+    "name": "Carlos Tan House",
+    "description": "",
+    "address": "Rizal St.",
+    "kind": "house",
+    "lat": 13.96105,
+    "lng": 121.5254
+  },
+  {
+    "id": "florencio-enriquez-house",
+    "name": "Florencio Enriquez House",
+    "description": "Built in the 1930s",
+    "address": "Rizal cor. Dela Cruz Sts.",
+    "kind": "house",
+    "lat": 13.960895,
+    "lng": 121.525416
+  },
+  {
+    "id": "filomena-lagustan-house",
+    "name": "Filomena Lagustan House",
+    "description": "Modernist architecture house built in the 1950s",
+    "address": "10 Dela Cruz cor. Geronimo St.",
+    "kind": "house",
+    "lat": 13.960945,
+    "lng": 121.525604
+  },
+  {
+    "id": "belen-espinas-house",
+    "name": "Belen Espinas House",
+    "description": "Built in the 1950s",
+    "address": "Argente cor. Geronimo Sts.",
+    "kind": "house",
+    "lat": 13.961449,
+    "lng": 121.52548
+  },
+  {
+    "id": "ester-dedace-alcala-house",
+    "name": "Ester Dedace-Alcala House",
+    "description": "Built in the 1950s",
+    "address": "Argente St. cor. Quezon Ave.",
+    "kind": "house",
+    "lat": 13.961493,
+    "lng": 121.525711
+  },
+  {
+    "id": "clemente-and-ofelia-jumawan-house",
+    "name": "Clemente and Ofelia Jumawan House",
+    "description": "Built in the 1950s",
+    "address": "20 Quezon Ave.",
+    "kind": "house",
+    "lat": 13.961229,
+    "lng": 121.525798
+  },
+  {
+    "id": "julita-vendiola-house",
+    "name": "Julita Vendiola House",
+    "description": "Built in the 1930s",
+    "address": "13 De La Cruz St.",
+    "kind": "house",
+    "lat": 13.960817,
+    "lng": 121.525823
+  },
+  {
+    "id": "zenaida-alcance-valderas-house",
+    "name": "Zenaida Alcance Valderas House",
+    "description": "",
+    "address": "17 De La Cruz St. cor. Quezon Ave.",
+    "kind": "house",
+    "lat": 13.961014,
+    "lng": 121.525881
+  },
+  {
+    "id": "belen-obispo-house",
+    "name": "Belen Obispo House",
+    "description": "Built in the 1930s",
+    "address": "21 De La Cruz St.",
+    "kind": "house",
+    "lat": 13.960956,
+    "lng": 121.526227
+  },
+  {
+    "id": "paulina-lardizabal-lontok-house",
+    "name": "Paulina Lardizabal Lontok House",
+    "description": "Built in the 1930s",
+    "address": "De La Cruz cor. Magdami Sts.",
+    "kind": "house",
+    "lat": 13.961153,
+    "lng": 121.526322
+  },
+  {
+    "id": "belen-sedenio-house",
+    "name": "Belen Sedenio House",
+    "description": "Built in the 1950s",
+    "address": "29 De La Cruz St.",
+    "kind": "house",
+    "lat": 13.961092,
+    "lng": 121.52621
+  },
+  {
+    "id": "villareal-house",
+    "name": "Villareal House",
+    "description": "Built in the 1930s",
+    "address": "De La Cruz St. cor. Quezon Ave.",
+    "kind": "house",
+    "lat": 13.9609,
+    "lng": 121.526112
+  },
+  {
+    "id": "federico-obnial-house",
+    "name": "Federico Obnial House",
+    "description": "Built in the 1950s",
+    "address": "9 Quezon Ave.",
+    "kind": "house",
+    "lat": 13.960678,
+    "lng": 121.526168
+  },
+  {
+    "id": "freddie-rodriguez-house",
+    "name": "Freddie Rodriguez House",
+    "description": "",
+    "address": "5 Quezon Ave.",
+    "kind": "house",
+    "lat": 13.960481,
+    "lng": 121.526252
+  },
+  {
+    "id": "victoriano-armamento-house",
+    "name": "Victoriano Armamento House",
+    "description": "Built in the 1950s",
+    "address": "Magdami St.",
+    "kind": "house",
+    "lat": 13.960654,
+    "lng": 121.526657
+  },
+  {
+    "id": "samor-obleno-house",
+    "name": "Samor Obleno House",
+    "description": "",
+    "address": "55 Magdami St.",
+    "kind": "house",
+    "lat": 13.960749,
+    "lng": 121.526638
+  }
+]

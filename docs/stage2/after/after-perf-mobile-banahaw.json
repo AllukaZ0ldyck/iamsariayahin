@@ -1,0 +1,23 @@
+{
+  "viewport": [
+    390,
+    844
+  ],
+  "scene": "Banahaw",
+  "fps": {
+    "fps": 60.66935203160856,
+    "frames": 122,
+    "ms": 2010.8999999940388
+  },
+  "perf": {
+    "calls": 18,
+    "frame": 738,
+    "geometries": 86,
+    "textures": 10,
+    "triangles": 142232
+  },
+  "memory": {
+    "totalJSHeapSize": 83788828,
+    "usedJSHeapSize": 64348800
+  }
+}

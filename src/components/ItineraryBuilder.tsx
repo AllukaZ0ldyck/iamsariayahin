@@ -1,13 +1,20 @@
 "use client";
 
-import { useState } from "react";
+import Link from "next/link";
+import { useMemo, useState } from "react";
 import { buildItinerary, vibeOptions } from "@/lib/itinerary";
 import type { ItineraryVibe } from "@/types/content";
 import { Clock3 } from "lucide-react";
 
 export function ItineraryBuilder() {
   const [vibe, setVibe] = useState<ItineraryVibe>("heritage-food");
-  const plan = buildItinerary(vibe);
+  const [hours, setHours] = useState<"half" | "full">("full");
+  const [start, setStart] = useState<"lucena" | "poblacion">("poblacion");
+  const [rain, setRain] = useState(false);
+  const plan = useMemo(
+    () => buildItinerary({ vibe, hours, start, rain }),
+    [vibe, hours, start, rain],
+  );
 
   return (
     <div className="space-y-6">
@@ -29,6 +36,41 @@ export function ItineraryBuilder() {
         ))}
       </div>
 
+      <div className="glass-card grid gap-4 p-4 sm:grid-cols-3">
+        <label className="text-sm">
+          Hours
+          <select
+            value={hours}
+            onChange={(event) => setHours(event.target.value as "half" | "full")}
+            className="mt-1 w-full rounded-full border border-hairline bg-white px-3 py-2 text-base"
+          >
+            <option value="full">Full day</option>
+            <option value="half">Half day</option>
+          </select>
+        </label>
+        <label className="text-sm">
+          Start
+          <select
+            value={start}
+            onChange={(event) =>
+              setStart(event.target.value as "lucena" | "poblacion")
+            }
+            className="mt-1 w-full rounded-full border border-hairline bg-white px-3 py-2 text-base"
+          >
+            <option value="poblacion">Already in poblacion</option>
+            <option value="lucena">Lucena Grand Terminal</option>
+          </select>
+        </label>
+        <label className="flex items-end gap-2 text-sm">
+          <input
+            type="checkbox"
+            checked={rain}
+            onChange={(event) => setRain(event.target.checked)}
+          />
+          Include a rain swap
+        </label>
+      </div>
+
       <div className="rounded-2xl border border-coconut/10 bg-card p-5 shadow-sm">
         <p className="text-xs font-semibold tracking-wider text-terracotta uppercase">
           Your Sariaya day-trip
@@ -46,8 +88,41 @@ export function ItineraryBuilder() {
                 </span>
               </div>
               <div className="border-l border-coconut/15 pl-4">
-                <p className="font-semibold text-ink">{stop.title}</p>
+                {stop.href ? (
+                  <Link
+                    href={stop.href}
+                    className="font-semibold text-ink hover:text-terracotta"
+                  >
+                    {stop.title}
+                  </Link>
+                ) : (
+                  <p className="font-semibold text-ink">{stop.title}</p>
+                )}
+                {stop.location ? (
+                  <p className="mt-1 text-xs text-muted">{stop.location}</p>
+                ) : null}
                 <p className="mt-1 text-sm text-muted">{stop.detail}</p>
+                {stop.href || stop.links?.length ? (
+                  <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-sm">
+                    {stop.href ? (
+                      <Link
+                        href={stop.href}
+                        className="font-semibold text-terracotta hover:underline"
+                      >
+                        {stop.hrefLabel ?? "Open this stop"}
+                      </Link>
+                    ) : null}
+                    {stop.links?.map((link) => (
+                      <Link
+                        key={link.href + link.label}
+                        href={link.href}
+                        className="text-terracotta hover:underline"
+                      >
+                        {link.label}
+                      </Link>
+                    ))}
+                  </p>
+                ) : null}
               </div>
             </li>
           ))}

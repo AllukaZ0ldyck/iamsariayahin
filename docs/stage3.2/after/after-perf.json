@@ -1,0 +1,60 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "scene": "Town overview",
+    "fps": {
+      "fps": 60.0913786254366,
+      "frames": 121,
+      "ms": 2013.599999997019
+    },
+    "perf": {
+      "calls": 203,
+      "frame": 782,
+      "geometries": 175,
+      "textures": 12,
+      "triangles": 1724321
+    },
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)"
+  },
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "scene": "Poblacion",
+    "fps": {
+      "fps": 60.325057333911424,
+      "frames": 121,
+      "ms": 2005.7999999940403
+    },
+    "perf": {
+      "calls": 100,
+      "frame": 1083,
+      "geometries": 175,
+      "textures": 12,
+      "triangles": 1721291
+    }
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "scene": "Poblacion mobile",
+    "fps": {
+      "fps": 60.21398357818304,
+      "frames": 121,
+      "ms": 2009.499999994041
+    },
+    "perf": {
+      "calls": 65,
+      "frame": 780,
+      "geometries": 169,
+      "textures": 10,
+      "triangles": 467624
+    }
+  }
+]

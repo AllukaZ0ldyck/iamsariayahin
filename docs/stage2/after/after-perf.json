@@ -1,0 +1,49 @@
+[
+  {
+    "viewport": [1440, 900],
+    "scene": "Town",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": { "fps": 60.4093859212981, "frames": 121, "ms": 2002.9999999940392 },
+    "perf": { "calls": 116, "frame": 150, "geometries": 86, "textures": 12, "triangles": 390502 },
+    "memory": { "totalJSHeapSize": 71983841, "usedJSHeapSize": 54454545 }
+  },
+  {
+    "viewport": [1440, 900],
+    "scene": "Banahaw",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": { "fps": 60.219977106544306, "frames": 121, "ms": 2009.2999999970198 },
+    "perf": { "calls": 44, "frame": 741, "geometries": 86, "textures": 12, "triangles": 387244 },
+    "memory": { "totalJSHeapSize": 79086996, "usedJSHeapSize": 57928636 }
+  },
+  {
+    "viewport": [1920, 1080],
+    "scene": "Town",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": { "fps": 60.44257954969799, "frames": 121, "ms": 2001.8999999910593 },
+    "perf": { "calls": 116, "frame": 543, "geometries": 86, "textures": 12, "triangles": 390502 },
+    "memory": { "totalJSHeapSize": 78518545, "usedJSHeapSize": 53890113 }
+  },
+  {
+    "viewport": [1920, 1080],
+    "scene": "Banahaw",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": { "fps": 60.2319677435412, "frames": 121, "ms": 2008.9000000000015 },
+    "perf": { "calls": 44, "frame": 739, "geometries": 86, "textures": 12, "triangles": 387244 },
+    "memory": { "totalJSHeapSize": 79067815, "usedJSHeapSize": 57207695 }
+  },
+  {
+    "viewport": [390, 844],
+    "scene": "Town",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+    "fps": { "fps": 60.19002138975307, "frames": 121, "ms": 2010.3000000029806 },
+    "perf": { "calls": 88, "frame": 542, "geometries": 86, "textures": 10, "triangles": 145466 },
+    "memory": { "totalJSHeapSize": 77559415, "usedJSHeapSize": 55086995 }
+  },
+  {
+    "viewport": [390, 844],
+    "scene": "Banahaw",
+    "fps": { "fps": 60.66935203160856, "frames": 122, "ms": 2010.8999999940388 },
+    "perf": { "calls": 18, "frame": 738, "geometries": 86, "textures": 10, "triangles": 142232 },
+    "memory": { "totalJSHeapSize": 83788828, "usedJSHeapSize": 64348800 }
+  }
+]

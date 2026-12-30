@@ -1,0 +1,31 @@
+{
+  "chips": [
+    "Town",
+    "Heritage",
+    "Agawan",
+    "Banahaw",
+    "Coast",
+    "Community"
+  ],
+  "overviewPinsVisible": 8,
+  "churchPinPressed": "true",
+  "churchPinCloseClass": true,
+  "cameras": {
+    "facade": {
+      "position": [15.058501658906613, 46.28722381591797, 68.36111122406295],
+      "target": [1.562539685121439, 44.98722381591797, -0.3441943236321512],
+      "fov": 40
+    },
+    "side": {
+      "position": [50.550336778205725, 46.28722381591797, -2.943374187897529],
+      "target": [1.464880954801349, 41.98722381591797, -1.8226821784051417],
+      "fov": 44
+    },
+    "note": "Screenshot-only cameras aligned to the revised OSM facade heading. Scene navigation cameras were not changed."
+  },
+  "orientation": {
+    "previousYawDeg": 66.3212359125829,
+    "revisedYawDeg": 12.422652737699286,
+    "basis": "OSM way 315181529 south facade outward normal"
+  }
+}
